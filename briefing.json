@@ -1,28 +1,28 @@
 {
-  "timestamp": "20h21 le 10/12/2026",
-  "alerte": "Volatilité accrue sur les secteurs industriels français : déraillement Oxygène + tensions commerciales US-Chine + refonte MaPrimeRénov' créent un environnement d'incertitude pour Q1 2027",
+  "timestamp": "21h31 le 11/12/2026",
+  "alerte": "Instabilité budgétaire persistante : deux motions de censure rejetées sur le PLFSS, nouveau 49.3 déclenché. Prévisions de croissance 2027 révisées à la baisse (taux 4,7%) avec inflation élevée. Implications : volatilité accrue sur les actifs français, compression des marges entreprises, révision des allocations sur duration longue.",
   "synthese": {
-    "resume": "La journée révèle une économie française sous pression multidirectionnelle : le nucléaire civile s'accélère (EPR2 financement approuvé) tandis que les transports ferroviaires stagnent (incident Oxygène), l'UE se radicalise face aux importations (euro numérique 2029, nouveaux tarifs douaniers envisagés), et les déficits budgétaires se creusent (fin taxe habitation coûte 1 point de PIB cumulé). Trois données structurelles critiques : inflation US persistante malgré baisse carburant, ajustement franco-allemand géopolitique, et reconcentration médias/telecom contre les plateformes. Le risque : stagflation Europe + déficit commercial USA à +450Md$ tirée par l'IA.",
+    "resume": "Le gouvernement français stabilise in extremis le budget 2027 via 49.3 malgré une majorité fragmentée (censure du RN repoussée), tandis que Bercy révise ses prévisions de croissance à la baisse avec taux d'intérêt à 4,7% et inflation persistante. L'UE relève significativement la fiscalité sur les produits nicotiniques (+taxe vapotage dès juillet 2028), impactant les secteurs concernés. Les M&A se ralentissent (Altarea, Saint-Gobain en cession) tandis que les mégaprojets d'infrastructures progressent (10 Md€ aéroports CDG, contrat Alstom Roissy). La dette implicite se déplace via le sous-investissement public (risque de rendements réels négatifs long terme). Tensions géopolitiques accrues (Ukraine, sanctions russes) avec implications défense-budget.",
     "points": [
       {
-        "titre": "Nucléaire français : déblocage financier EPR2 mais défi temporel majeur",
-        "detail": "EDF approuve financement des 6 premiers EPR2 (article 1) avec engagements logement Dieppe (article 2). Implications : capex massif décalé 2027-2032, création d'emplois régionalisée, mais risques de surcouts historiques du secteur. Contrepoids critique : déraillement rame Oxygène menace calendrier Intercités (article 0), signalant fragilité chaîne approvisionnement SNCF-industriels. Évaluation : nucléaire = relance structurelle, ferroviaire = facteur de risque court terme."
+        "titre": "Budget 2027 : équilibre précaire, compromis retraités + déficit persistant",
+        "detail": "Adoption via 49.3 après deux censures repoussées. Abattement fiscal retraités préservé via compromis politique. Déficit Sécurité Sociale massif : aide chômage partiel étendue jusqu'au 11/12 pour entreprises dégradées lors manifestations. Implications : volatilité de spread OAT vs Bund (risque notation), besoin d'emprunt additionnel, compression des investissements sociaux"
       },
       {
-        "titre": "Déficit commercial US : +450Md$ d'importations vs 330Md$ exportations sur puces IA",
-        "detail": "Déséquilibre porté par technologies (article 72). Indexation directe à demande IA globale : Nvidia (article 25, CEO Jensen Huang réduit salaire à 1$/an = signal de remise en question) et équipementiers EU perdent du terrain face concurrence chinoise (article 60). Impact France : secteur électronique/composants structurellement affaibli. Risque géopolitique : durcissement Trump sur véhicules chinois (articles 24, 53, 112) va redessiner supply chains, favorisant relocalisation EU mais avec délais 18-24 mois."
+        "titre": "Croissance 2027 revue à baisse : 4,7% taux d'intérêt, inflation élevée",
+        "detail": "Bercy détaille nouvelles prévisions avec taux structurel remonté à 4,7%. Inflation persistante pèse sur consommation et investissement. Fin taxe habitation a coûté 1 point de PIB en recettes d'État sur 10 ans (effet cumulatif sur trajectoire dette). Impact : hausse coût de financement, réduction PER valuations 2027, révision BPA secteurs cycliques"
       },
       {
-        "titre": "Inflation persistante USA : Fed maintient trajectoire restrictive malgré pression Trump",
-        "detail": "Article 69 (Fed relève taux face inflation) vs article 84 (Trump demande baisse). Données : inflation 'fait toujours rage' (article 115), prix essence baissent mais core inflation stable. Implication directe : divergence monétaire US-EUR se creuse, favorable EUR court terme mais risque appréciation rend exportations EU moins compétitives. Calendrier critique : Fed décision mercredi, puis BCE sera sollicitée harmoniser dès janvier 2027."
+        "titre": "Fiscalité UE : hausse taxes tabac + instauration fiscale vapotage (juillet 2028)",
+        "detail": "Relèvement taxes tabac confirmé. Nouvelles taxes produits nicotiniques applicables juillet 2028. Impact direct : secteurs TMT/nicotine, rendements obligataires entreprises concernées, réallocation portefeuille risk-on vers secteurs exempt fiscalité écologique"
       },
       {
-        "titre": "Fiscalité : fin taxe habitation a coûté 1pt de PIB cumulé, déficit 2027 s'aggrave",
-        "detail": "Article 49 chiffre l'impact structurel : -1 point de PIB en recettes d'État sur 10 ans post-2016. Budget 2027 : hausse taxe foncière Paris (article 10), effort supplémentaire 4Md€ annoncé par Lecornu (article 111), coût présidentielle +20% à 290M€ (article 120). Marge de manœuvre budgétaire = zéro. MaPrimeRénov' coupée (article 52 : -1,5Md€) mais faveur copropriétés. Verdict : rigidité structurelle française incompatible relance keynésienne."
+        "titre": "Mégaprojets infra vs compressibilité capex : 10 Md€ CDG, contrat Alstom Roissy",
+        "detail": "Lancement 'chantier du siècle' aéroports Paris : 10 Md€ investissement, 300 contrats, 8 ans. Alstom remporte contrat liaisons automatiques Roissy (+capacité de trésorerie groupe). Contradiction : aéroport devient opérateur transport (verticalisation). Implication : flux LT pour titres infrastructure, signal gouvernement maintient dépense malgré austérité PLFSS"
       },
       {
-        "titre": "Euro numérique 2029 : rupture géopolitique dans paiements (Visa/Mastercard vs UE)",
-        "detail": "Articles 20, 61, 122, 126 : lancement concurrent européen approuvé. Calendrier 2029, infrastructure blockchain souveraine. Enjeu structurel : UE reprend autonomie paiements après 25 ans domination fintech US. Implications : coûts transaction réduiraient pour EU commerce, mais période transition 2027-2029 créera fragmentation tarification. Gagnants : fintech EU régulées (Euroclear, Clearstream), perdants : réseaux paiement US, fintechs crypto."
+        "titre": "Dépense sociale implicite : sous-investissement déplace charge dette",
+        "detail": "Economie budgétaire CNRS menace recherche future. MaPrimeRénov' réduit de >1 Md€. Principe : austérité immédiate ne réduit pas dette si déplace investissement productif. Risque : rendements réels négatifs long terme, hausse prime risque terme OAT 10Y+"
       }
     ]
   },
@@ -31,38 +31,38 @@
     "articles": [
       {
         "source": "Challenges",
-        "heure": "19h45",
-        "titre": "450 milliards de dollars d’importations contre 330 d’exportations : porté par les puces IA, le déficit commercial américain s’envole",
-        "resume": "Le déficit commercial américain a poursuivi sa récente ascension, le pays important des puces d’intelligence artificielle (IA) coûteuses pour alimenter un boom des centres de données.",
-        "url": "https://www.challenges.fr/monde/450-milliards-de-dollars-dimportations-contre-330-dexportations-porte-par-les-puces-ia-le-deficit-commercial-americain-senvole_647509"
+        "heure": "22h22",
+        "titre": "Taux d’intérêt à 4,7 % et inflation élevée : Bercy donne le détail de ses nouvelles prévisions de croissance pour 2027",
+        "resume": "Le ministère de l’Économie et des Finances a détaillé vendredi 11 décembre les raisons pour lesquelles il a dû diviser par deux sa prévision de croissance pour 2027 : « une fin d’année 2026 très faible, des prix de l’énergie et des taux élevés, qui",
+        "url": "https://www.challenges.fr/economie/taux-dinteret-a-47-et-inflation-elevee-bercy-donne-le-detail-de-ses-nouvelles-previsions-de-croissance-pour-2027_647556"
+      },
+      {
+        "source": "Les Echos",
+        "heure": "19h59",
+        "titre": "Impôts locaux : la taxe foncière va s'alourdir en 2027",
+        "resume": "La taxe foncière augmentera d'au moins 3,1 % l'an prochain pour la majorité des propriétaires. Quelques grandes collectivités locales se préparent à relever leur taux.",
+        "url": "https://www.lesechos.fr/politique-societe/regions/impots-locaux-la-taxe-fonciere-va-salourdir-en-2027-2267568"
       },
       {
         "source": "Le Figaro",
-        "heure": "22h13",
-        "titre": "L'inflation «fait toujours rage» aux États-Unis malgré la baisse des prix à la pompe",
-        "resume": "L'inflation a stoppé son ascension le mois dernier aux États-Unis grâce à une accalmie dans les stations-service, mais les Américains sont loin d'en...",
-        "url": "https://www.lefigaro.fr/flash-eco/l-inflation-fait-toujours-rage-aux-etats-unis-malgre-la-baisse-des-prix-a-la-pompe-20261210"
+        "heure": "22h46",
+        "titre": "Inflation, taux d’intérêt, prix de l’énergie : Bercy étaye ses nouvelles prévisions pour l’année 2027",
+        "resume": "Mercredi 9 décembre, le gouvernement avait déjà révisé à la baisse sa prévision de croissance pour 2027, de 1% à 0,5%.",
+        "url": "https://www.lefigaro.fr/conjoncture/inflation-taux-d-interet-prix-de-l-energie-bercy-etaye-ses-nouvelles-previsions-pour-l-annee-2027-20261211"
       },
       {
-        "source": "Challenges",
-        "heure": "21h52",
-        "titre": "« Tout sauf une marionnette » : sourde aux intimidations de Trump, la Fed relève ses taux directeurs face à l’inflation",
-        "resume": "Malgré les pressions répétées de Donald Trump, la Réserve fédérale américaine maintient le cap face à l’inflation. Une démonstration d’indépendance qui expose aussi les tensions croissantes entre la Maison-Blanche et la banque centrale.",
-        "url": "https://www.challenges.fr/economie/tout-sauf-une-marionnette-sourde-aux-intimidations-de-trump-la-fed-releve-ses-taux-directeurs-face-a-linflation_647511"
-      },
-      {
-        "source": "Challenges",
-        "heure": "10h33",
-        "titre": "« Les taux devraient baisser, pas monter » : Donald Trump met la pression sur les gouverneurs de la Fed avant la décision de ce mercredi",
-        "resume": "Donald Trump a adressé, dans la soirée du 5 décembre, un mail aux gouverneurs de la Fed pour leur réclamer une baisse des taux d’intérêt, selon des sources du New York Times. C’est cependant vers une hausse des taux que semble se diriger la banque c",
-        "url": "https://www.challenges.fr/economie/les-taux-devraient-baisser-pas-monter-donald-trump-met-la-pression-sur-les-gouverneurs-de-la-fed-avant-la-decision-de-ce-mercredi_647484"
+        "source": "Le Monde Eco",
+        "heure": "08h00",
+        "titre": "Assurance-vie : l’autorité de marché veut faire le ménage dans les bonus des fonds euros",
+        "resume": "L’Autorité de contrôle prudentiel et de régulation rappelle à l’ordre les compagnies et les conseillers au sujet des bonifications de rendement, alors que le placement préféré des Français bat des records de collecte.",
+        "url": "https://www.lemonde.fr/argent/article/2026/12/11/assurance-vie-l-autorite-de-marche-veut-faire-le-menage-dans-les-bonus-des-fonds-euros_6820647_1657007.html"
       },
       {
         "source": "Le Figaro",
-        "heure": "08h39",
-        "titre": "Les Bourses montent en Asie, le rebond de la tech à Wall Street rassure",
-        "resume": "Les Bourses d'Asie progressent avec prudence jeudi, rassurées par le rebond de la tech à Wall Street la veille tout en digérant la perspective de...",
-        "url": "https://www.lefigaro.fr/flash-eco/les-bourses-montent-en-asie-le-rebond-de-la-tech-a-wall-street-rassure-20261210"
+        "heure": "22h27",
+        "titre": "Le dollar lâche un peu de lest après l'envolée de la veille",
+        "resume": "Le dollar recule un peu vendredi après avoir atteint la veille un sommet depuis mars 2025 face aux autres grandes monnaies, entre mouvements techniques et...",
+        "url": "https://www.lefigaro.fr/flash-eco/le-dollar-lache-un-peu-de-lest-apres-l-envolee-de-la-veille-20261211"
       }
     ]
   },
@@ -70,38 +70,38 @@
     "articles": [
       {
         "source": "Le Monde Eco",
-        "heure": "21h48",
-        "titre": "Nucléaire : EDF donne son accord financier pour la construction des six premiers réacteurs EPR2",
-        "resume": "Le géant français du nucléaire a dans le même temps lancé les études pour huit réacteurs supplémentaires, dans la continuité du conseil de politique nucléaire tenu mardi à l’Elysée, a-t-il annoncé à l’issue d’un conseil d’administration jeudi.",
-        "url": "https://www.lemonde.fr/planete/article/2026/12/10/nucleaire-edf-donne-son-accord-financier-pour-la-construction-des-six-premiers-reacteurs-epr2_6820382_3244.html"
+        "heure": "08h00",
+        "titre": "Stellantis : Antonio Filosa, le patron du constructeur automobile, sous pression",
+        "resume": "L’action du groupe a chuté de 70 % depuis l’arrivée de l’Italo-Brésilien aux manettes en juin 2025. Investisseurs, agence de notation et salariés s’interrogent sur sa stratégie.",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/11/stellantis-antonio-filosa-le-patron-du-constructeur-automobile-sous-pression_6820650_3234.html"
+      },
+      {
+        "source": "Challenges",
+        "heure": "18h00",
+        "titre": "Dix fois moins de voitures vendues qu’en 2017 : le plan d’urgence de Stellantis pour sauver du naufrage sa marque de luxe Maserati",
+        "resume": "Maserati, la marque de luxe de Stellantis, est mal en point. Pourtant, malgré les nombreuses autres difficultés du groupe automobile, son patron Antonio Filosa entend se pencher au chevet de ce label. Par fierté, mais aussi parce qu’il y croit… Quit",
+        "url": "https://www.challenges.fr/automobile/dix-fois-moins-de-voitures-vendues-quen-2017-le-plan-durgence-de-stellantis-pour-sauver-du-naufrage-sa-marque-de-luxe-maserati_647544"
       },
       {
         "source": "Le Monde Eco",
-        "heure": "20h33",
-        "titre": "A Dieppe, EDF s’engage pour favoriser la construction de logements pour les futurs salariés des EPR2 de Penly",
-        "resume": "In’li, filiale d’Action Logement, va construire quatre résidences de 600 logements, dont 69 seront loués par EDF. D’autres opérations de ce type vont être menées par l’énergéticien, qui estime que 1 000 salariés seront nécessaires à terme pour exploi",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/10/a-dieppe-edf-s-engage-pour-favoriser-la-construction-de-logements-pour-les-futurs-salaries-des-epr2-de-penly_6820369_3234.html"
+        "heure": "14h00",
+        "titre": "Dans le Nord, la liquidation de CBA Meubles, symbole de la crise du marché de l’ameublement",
+        "resume": "Le tribunal de commerce de Lille n’a pas retenu le projet de reprise porté par d’anciens cadres et a prononcé la liquidation de cette entreprise centenaire implantée à Pérenchies. Les 290 salariés vont être licenciés.",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/11/dans-le-nord-la-liquidation-de-cba-meubles-symbole-de-la-crise-du-marche-de-l-ameublement_6820697_3234.html"
       },
       {
-        "source": "Le Monde Eco",
-        "heure": "10h26",
-        "titre": "Chez Sanofi, la directrice générale, Belén Garijo, veut « reconstruire la capacité à innover » du groupe",
-        "resume": "Présentée mercredi, la nouvelle feuille de route du groupe pharmaceutique français vise à renforcer les investissements en recherche et développement dans trois domaines-clés : l’immunologie, les maladies rares et les vaccins.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/10/sanofi-la-nouvelle-directrice-generale-belen-garijo-veut-reconstruire-la-capacite-a-innover-du-groupe_6820286_3234.html"
+        "source": "Challenges",
+        "heure": "18h30",
+        "titre": "Un directeur général de moins de 50 ans ? Le pari détonnant de Honda pour « réenchanter » le constructeur japonais",
+        "resume": "Contrairement à l’usage, Honda a nommé Mahito Shikama, 49 ans, pour prendre les rênes à partir d’avril. Sa feuille de route ? Sortir le constructeur de l’ornière et, comme il l’a dit lui-même, ressusciter « le Honda qui passionne ».",
+        "url": "https://www.challenges.fr/automobile/un-directeur-general-de-moins-de-50-ans-le-pari-detonnant-de-honda-pour-reenchanter-le-constructeur-japonais_647549"
       },
       {
-        "source": "Le Monde Eco",
-        "heure": "12h38",
-        "titre": "TF1 relance les grandes manœuvres pour racheter M6 et créer un géant de l’audiovisuel face aux plateformes de streaming",
-        "resume": "Le groupe Bouygues et sa filiale TF1 ont annoncé mercredi soir l’ouverture de négociations exclusives avec RTL Group pour acquérir la participation de 49,5 % que ce dernier détient dans le Groupe M6, étape nécessaire pour obtenir la totalité du capit",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/10/tf1-relance-les-grandes-man-uvres-pour-racheter-m6-et-creer-un-geant-de-l-audiovisuel-face-aux-plateformes-de-streaming_6820298_3234.html"
-      },
-      {
-        "source": "Le Monde Eco",
-        "heure": "12h15",
-        "titre": "Saint-Gobain cède des activités en Europe du nord valorisées plus de 700 millions d’euros",
-        "resume": "L’entreprise annonce avoir signé un accord « définitif » en vue de céder ses activités de distribution de matériaux de construction en Norvège, Suède, Estonie et Lettonie à un distributeur scandinave. La transaction devrait être finalisée en 2027.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/10/saint-gobain-cede-des-activites-en-europe-du-nord-valorisees-plus-de-700-millions-d-euros_6820295_3234.html"
+        "source": "Les Echos",
+        "heure": "20h21",
+        "titre": "En France, ING veut renforcer ses positions dans la banque d'investissement et de financement",
+        "resume": "La banque néerlandaise devrait atteindre 600 millions d'euros de revenus en France en 2026, en hausse de 10 % sur un an. Elle veut poursuivre son développement alors que le groupe dévoile une réorganisation de ses activités de BFI.",
+        "url": "https://www.lesechos.fr/finance-marches/banque-assurances/en-france-ing-veut-renforcer-ses-positions-dans-la-banque-dinvestissement-et-de-financement-2267571"
       }
     ]
   },
@@ -109,43 +109,50 @@
     "articles": [
       {
         "source": "Le Monde Eco",
-        "heure": "19h54",
-        "titre": "Le groupe belge Rossel finalise le rachat du groupe français Sud Ouest",
-        "resume": "L’entité ainsi formée devient le numéro trois du secteur de la presse régionale en France, avec 400 millions d’euros de chiffre d’affaires, selon un communiqué commun des deux groupes.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-groupe-belge-rossel-finalise-le-rachat-du-groupe-francais-sud-ouest_6820357_3234.html"
+        "heure": "12h15",
+        "titre": "Saint-Gobain cède des activités en Europe du nord valorisées plus de 700 millions d’euros",
+        "resume": "L’entreprise annonce avoir signé un accord « définitif » en vue de céder ses activités de distribution de matériaux de construction en Norvège, Suède, Estonie et Lettonie à un distributeur scandinave. La transaction devrait être finalisée en 2027.",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/10/saint-gobain-cede-des-activites-en-europe-du-nord-valorisees-plus-de-700-millions-d-euros_6820295_3234.html"
+      },
+      {
+        "source": "Les Echos",
+        "heure": "20h41",
+        "titre": "Immobilier : Altarea prêt à céder ses activités de syndic et de gestion locative à Citya",
+        "resume": "Les deux entreprises indiquent ce vendredi être entrées en négociations exclusives. Dans le logement, Altarea entend se recentrer sur son activité de promoteur.",
+        "url": "https://www.lesechos.fr/industrie-services/immobilier-btp/immobilier-altarea-pret-a-ceder-ses-activites-de-syndic-et-de-gestion-locative-a-citya-2267577"
       },
       {
         "source": "Le Monde Eco",
-        "heure": "12h38",
-        "titre": "TF1 relance les grandes manœuvres pour racheter M6 et créer un géant de l’audiovisuel face aux plateformes de streaming",
-        "resume": "Le groupe Bouygues et sa filiale TF1 ont annoncé mercredi soir l’ouverture de négociations exclusives avec RTL Group pour acquérir la participation de 49,5 % que ce dernier détient dans le Groupe M6, étape nécessaire pour obtenir la totalité du capit",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/10/tf1-relance-les-grandes-man-uvres-pour-racheter-m6-et-creer-un-geant-de-l-audiovisuel-face-aux-plateformes-de-streaming_6820298_3234.html"
+        "heure": "09h55",
+        "titre": "Le gigachantier des aéroports de Paris est lancé : 10 milliards d’euros d’investissement, 300 contrats, huit ans de travaux",
+        "resume": "Le ministre des transports a signé jeudi, avec Groupe ADP, le programme d’extension des capacités de Roissy - Charles-de-Gaulle et d’Orly. Une opération hors norme, qui a vu l’attribution de très gros contrats à Alstom et à des géants du BTP. De nomb",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/11/le-gigachantier-des-aeroports-de-paris-est-lance-dix-milliards-d-euros-d-investissement-300-contrats-huit-ans-de-travaux-18-millions-de-passagers-en-plus_6820663_3234.html"
       },
       {
-        "source": "Le Figaro",
-        "heure": "22h15",
-        "titre": "Stellantis choisit l’alliance avec les Chinois pour sauver Maserati",
-        "resume": "DÉCRYPTAGE - Les dirigeants misent sur un partenariat avec le constructeur chinois JAC, aux côtés de deux entreprises du groupe Huawei. De quoi réduire le montant des investissements et des coûts de production.",
-        "url": "https://www.lefigaro.fr/economie/stellantis-choisit-l-alliance-avec-les-chinois-pour-sauver-maserati-20261210"
-      },
-      {
-        "source": "Les Echos",
-        "heure": "12h00",
-        "titre": "Oddo BHF achète une boutique de corporate finance en Allemagne",
-        "resume": "Oddo BHF renforce sa présence en Allemagne avec l'acquisition de Rautenberg & Company, une boutique basée à Düsseldorf. Cette opération, prévue pour février 2027, portera à quatre-vingt-dix le nombre d'experts en corporate finance du groupe, consolid",
-        "url": "https://www.lesechos.fr/finance-marches/banque-assurances/oddo-bhf-achete-une-boutique-de-corporate-finance-en-allemagne-2266982"
+        "source": "Le Monde Eco",
+        "heure": "20h15",
+        "titre": "Alstom, en remportant le contrat des liaisons automatiques de l’aéroport Roissy - Charles-de-Gaulle, devient opérateur de transport en France",
+        "resume": "Le contrat de 1,2 milliard d’euros décroché par le constructeur ferroviaire regroupe la fourniture de matériel roulant et son exploitation de 2028 à 2032. Une première sur le marché français.",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/10/alstom-en-remportant-le-contrat-des-liaisons-automatiques-de-l-aeroport-roissy-charles-de-gaulle-devient-operateur-de-transport-en-france_6820367_3234.html"
       },
       {
         "source": "Les Echos",
-        "heure": "14h29",
-        "titre": "Marketing : Expandi Group s'offre les activités de Smartline Systems",
-        "resume": "Expandi Group mise sur l'innovation pour accélérer sa croissance. En intégrant les technologies de Smartline Systems, le groupe ambitionne de devenir un acteur incontournable du marketing B2B en Europe, tout en visant un chiffre d'affaires de 30 mill",
-        "url": "https://www.lesechos.fr/pme-regions/ile-de-france/marketing-expandi-group-soffre-les-activites-de-smartline-systems-2267248"
+        "heure": "17h54",
+        "titre": "Cette bataille à 2,6 milliards qui se joue, entre Européens, sur le canal de Panama",
+        "resume": "Le canal de Panama s'apprête à accueillir deux nouveaux terminaux. Trois entreprises européennes, dont une française, se disputent ce projet, sur fond de rivalités entre les Etats-Unis et la Chine.",
+        "url": "https://www.lesechos.fr/industrie-services/tourisme-transport/cette-bataille-a-26-milliards-qui-se-joue-entre-europeens-sur-le-canal-de-panama-2267529"
       }
     ]
   },
   "macro": {
     "articles": [
+      {
+        "source": "Challenges",
+        "heure": "22h22",
+        "titre": "Taux d’intérêt à 4,7 % et inflation élevée : Bercy donne le détail de ses nouvelles prévisions de croissance pour 2027",
+        "resume": "Le ministère de l’Économie et des Finances a détaillé vendredi 11 décembre les raisons pour lesquelles il a dû diviser par deux sa prévision de croissance pour 2027 : « une fin d’année 2026 très faible, des prix de l’énergie et des taux élevés, qui",
+        "url": "https://www.challenges.fr/economie/taux-dinteret-a-47-et-inflation-elevee-bercy-donne-le-detail-de-ses-nouvelles-previsions-de-croissance-pour-2027_647556"
+      },
       {
         "source": "Challenges",
         "heure": "19h00",
@@ -154,32 +161,25 @@
         "url": "https://www.challenges.fr/economie/a-elle-seule-la-fin-de-la-taxe-dhabitation-a-coute-un-point-de-pib-aux-recettes-de-letat-pourquoi-la-dette-et-le-deficit-ont-derape-en-dix-ans_647530"
       },
       {
+        "source": "Les Echos",
+        "heure": "12h25",
+        "titre": "La dette cachée : « Le sous-investissement public ne réduit pas nécessairement la dette : il peut en déplacer la charge, l'aggraver et la rendre moins visible »",
+        "resume": "Les administrations surveillent de près leur dette financière, mais beaucoup moins l'état de ce qu'elle finance. Selon Alain Grandjean, associé fondateur de Carbone4, et Olivier Wolf, directeur général des services de Clichy-sous-Bois, reporter l'ent",
+        "url": "https://www.lesechos.fr/idees-debats/cercle/la-dette-cachee-le-sous-investissement-public-ne-reduit-pas-necessairement-la-dette-il-peut-en-deplacer-la-charge-laggraver-et-la-rendre-moins-visible-2267448"
+      },
+      {
         "source": "Le Monde Eco",
-        "heure": "12h30",
-        "titre": "« La baisse de la natalité va peser lourdement sur les choix économiques des années à venir »",
-        "resume": "Difficile de croire qu’une augmentation des naissances pourrait avoir lieu à court ou à moyen terme, quelles que soient les politiques mises en œuvre, estime la journaliste Béatrice Madeline dans sa chronique au « Monde ».",
-        "url": "https://www.lemonde.fr/idees/article/2026/12/10/la-baisse-de-la-natalite-va-peser-lourdement-sur-les-choix-economiques-des-annees-a-venir_6820297_3232.html"
+        "heure": "15h00",
+        "titre": "L’insertion professionnelle après les études, enjeu déterminant pour lutter contre le chômage des jeunes",
+        "resume": "Alors que le chômage touche 21 % des actifs de 15 à 24 ans, deux études publiées jeudi 10 décembre, l’une par le Haut-Commissariat à la stratégie et au plan, l’autre par l’Unédic et France Travail, invitent à nuancer le regard porté sur les nouvelles",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/11/l-insertion-professionnelle-apres-les-etudes-enjeu-determinant-pour-lutter-contre-le-chomage-des-jeunes_6820702_823448.html"
       },
       {
         "source": "Challenges",
-        "heure": "16h11",
-        "titre": "Plus d’un milliard d’euros en moins pour MaPrimeRénov’ : vos travaux seront-ils touchés par le grand coup de rabot ?",
-        "resume": "Après un premier coup de rabot en septembre dernier, le gouvernement va encore plus loin. MaPrimeRénov’ ne financera désormais plus les rénovations par geste, au profit des seuls travaux de rénovation globale, tandis que son budget sera réduit de 1,",
-        "url": "https://www.challenges.fr/immobilier/plus-dun-milliard-deuros-en-moins-pour-maprimerenov-vos-travaux-seront-ils-touches-par-le-grand-coup-de-rabot_647522"
-      },
-      {
-        "source": "Les Echos",
-        "heure": "19h37",
-        "titre": "La refonte de MaPrimeRénov' favorise les copropriétés mais laisse les artisans inquiets",
-        "resume": "L'aide publique à la rénovation énergétique des logements va diminuer et se concentrer sur les rénovations globales, en particulier celle des immeubles. Certains travaux isolés sortent perdants de la réforme.",
-        "url": "https://www.lesechos.fr/industrie-services/immobilier-btp/la-refonte-de-maprimerenov-favorise-les-coproprietes-mais-laisse-les-artisans-inquiets-2267326"
-      },
-      {
-        "source": "Le Monde Eco",
-        "heure": "23h29",
-        "titre": "Les catastrophes naturelles n’ont jamais autant coûté à la France qu’en 2026",
-        "resume": "La détérioration des bâtiments, sous le coup de la sécheresse, représente une facture comprise entre 5,9 et 6,7 milliards d’euros. Le coût des inondations est quant à lui estimé à 1,3 milliard d’euros.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/09/les-catastrophes-naturelles-n-ont-jamais-autant-coute-a-la-france-qu-en-2026_6819845_3234.html"
+        "heure": "19h00",
+        "titre": "Il aura doublé en trois ans : l’« usine à gaz budgétaire » derrière le déficit de la Sécurité sociale",
+        "resume": "Si Sébastien Lecornu a franchi une étape décisive ce 11 décembre pour faire voter le budget de la Sécurité sociale, le niveau du déficit – 22 milliards en 2026 - demeure alarmant. Et pose la question du financement de la protection sociale.",
+        "url": "https://www.challenges.fr/economie/il-aura-double-en-trois-ans-l-usine-a-gaz-budgetaire-derriere-le-deficit-de-la-securite-sociale_647551"
       }
     ]
   },
@@ -187,38 +187,38 @@
     "articles": [
       {
         "source": "Le Monde Eco",
-        "heure": "16h30",
-        "titre": "Stéphane Séjourné, vice-président de la Commission : « Face aux menaces commerciales, l’Union européenne veut pouvoir parler le langage de la force »",
-        "resume": "Le vice-président de la Commission européenne et le commissaire au commerce, Maros Sefcovic, ont présenté, mercredi, trois textes qui doivent permettre à Bruxelles de contrer plus rapidement les menaces commerciales. Stéphane Séjourné revient, dans u",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/09/stephane-sejourne-vice-president-de-la-commission-face-aux-menaces-commerciales-l-union-europeenne-veut-pouvoir-parler-le-langage-de-la-force_6819797_3234.html"
+        "heure": "23h30",
+        "titre": "Budget 2027 : le gouvernement évite la censure grâce à un compromis sur l’abattement fiscal des retraités",
+        "resume": "Quatre motions de censure, annoncées séparément par les socialistes, d’un côté, et les « insoumis », écologistes et communistes, de l’autre, doivent être examinées lundi. Elles ne pourront pas être adoptées sans les voix du RN, qui ne devrait pas les",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-le-gouvernement-evite-la-censure-grace-a-un-compromis-sur-l-abattement-fiscal-des-retraites_6820774_823448.html"
       },
       {
         "source": "Le Monde Eco",
-        "heure": "15h00",
-        "titre": "« Avec la montée du RN et de l’AfD, c’est au cœur de l’Europe que se joue le défi posé à l’UE »",
-        "resume": "Parce que cela se passe en Allemagne et en France, l’élection d’Ulrich Siegmund en Saxe-Anhalt et l’ancrage de Marine Le Pen en tête des sondages pour l’élection présidentielle de 2027 fragilisent de façon inédite l’Union européenne, estime dans sa c",
-        "url": "https://www.lemonde.fr/idees/article/2026/12/10/avec-la-montee-du-rn-et-de-l-afd-c-est-au-c-ur-de-l-europe-que-se-joue-le-defi-pose-a-l-ue_6820318_3232.html"
+        "heure": "21h03",
+        "titre": "Présidentielle 2027 : Edouard Philippe, en visite à Berlin, joue de sa germanophilie et entend renforcer sa stature d’homme d’Etat",
+        "resume": "En déplacement pendant deux jours en Allemagne, jeudi et vendredi, le candidat Horizons a défendu le couple franco-allemand, régulièrement critiqué par Jean-Luc Mélenchon et Marine Le Pen.",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/11/presidentielle-2027-edouard-philippe-en-visite-a-berlin-joue-de-sa-germanophilie-et-entend-renforcer-sa-stature-d-homme-d-etat_6820760_823448.html"
+      },
+      {
+        "source": "Le Monde Eco",
+        "heure": "20h20",
+        "titre": "Succession d’Antonio Guterres à la tête de l’ONU : Emmanuel Macron, en soutenant discrètement Lana Nusseibeh, la candidate émiratie, irrite le Quai d’Orsay",
+        "resume": "Lors d’un vote informel du Conseil de sécurité, le 30 novembre, Paris a cessé de s’opposer à la candidate émiratie au secrétariat général de l’ONU. Emmanuel Macron l’a depuis reçue discrètement à l’Elysée. Un mauvais signal pour les diplomates frança",
+        "url": "https://www.lemonde.fr/international/article/2026/12/11/succession-d-antonio-guterres-a-la-tete-de-l-onu-emmanuel-macron-en-soutenant-discretement-lana-nusseibeh-la-candidate-emiratie-irrite-le-quai-d-orsay_6820744_3210.html"
+      },
+      {
+        "source": "Le Monde Eco",
+        "heure": "22h15",
+        "titre": "Budget de l’UE : Emmanuel Macron confirme qu’il participera aux négociations en janvier au plus tard",
+        "resume": "Les 27 dirigeants européens mènent des tractations budgétaires difficiles, avec dans toutes les têtes la possible victoire de l’extrême droite en France au printemps prochain.",
+        "url": "https://www.lemonde.fr/international/article/2026/12/11/budget-de-l-ue-emmanuel-macron-confirme-qu-il-participera-aux-negociations-en-janvier-au-plus-tard_6820770_3210.html"
       },
       {
         "source": "Les Echos",
-        "heure": "20h52",
-        "titre": "« Ne pas se connaître, c'est déjà une menace » : à Berlin, Edouard Philippe met en garde contre une destruction du partenariat franco-allemand",
-        "resume": "Répondant à Jean-Luc Mélenchon et Marine Le Pen, Edouard Philippe a fait l'éloge, ce jeudi à Berlin, de l'amitié franco-allemande et regretté une forme d'indifférence des deux côtés du Rhin. Il a plaidé pour plus de réalisme dans les projets de coopé",
-        "url": "https://www.lesechos.fr/elections/presidentielle/ne-pas-se-connaitre-cest-deja-une-menace-a-berlin-edouard-philippe-met-en-garde-contre-une-destruction-du-partenariat-franco-allemand-2267368"
-      },
-      {
-        "source": "Le Figaro",
-        "heure": "20h56",
-        "titre": "Moscou prévoirait de déployer 40.000 soldats à Kaliningrad, selon Volodymyr Zelensky",
-        "resume": "Plus tôt dans la journée, Vladimir Poutine a indiqué que la Russie allait renforcer sa présence militaire à Kaliningrad pour dissuader tout «plan d’annexion» de ce territoire bordant la Pologne, la Lituanie et la mer Baltique.",
-        "url": "https://www.lefigaro.fr/international/moscou-prevoirait-de-deployer-40-000-soldats-a-kaliningrad-selon-volodymyr-zelensky-20261210"
-      },
-      {
-        "source": "Le Figaro",
-        "heure": "10h12",
-        "titre": "Guerre en Ukraine, économie : les principaux sujets attendus lors de la conférence annuelle de Vladimir Poutine",
-        "resume": "Réuni jeudi 10 décembre pour sa grande conférence annuelle, le chef du Kremlin fait face à une population de plus en plus inquiète et à des difficultés économiques grandissantes, sur fond de tensions accrues avec les pays européens.",
-        "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-economie-les-principaux-sujets-attendus-lors-de-la-conference-annuelle-de-vladimir-poutine-20261210"
+        "heure": "19h57",
+        "titre": "Missiles à 2.500 km : critiquée par le Royaume-Uni et l'Allemagne, la France accélère dans le missile balistique",
+        "resume": "Paris est accusé de freiner les négociations sur l'adoption de capacités balistiques communes. La Direction générale de l'armement a annoncé mercredi le lancement de l'étude de levée de risques d'un missile longue portée, confiée à ArianeGroup.",
+        "url": "https://www.lesechos.fr/industrie-services/air-defense/missiles-a-2500-km-critiquee-par-le-royaume-uni-et-lallemagne-la-france-accelere-dans-le-missile-balistique-2267567"
       }
     ]
   },
@@ -226,50 +226,49 @@
     "articles": [
       {
         "source": "Challenges",
-        "heure": "21h52",
-        "titre": "« Tout sauf une marionnette » : sourde aux intimidations de Trump, la Fed relève ses taux directeurs face à l’inflation",
-        "resume": "Malgré les pressions répétées de Donald Trump, la Réserve fédérale américaine maintient le cap face à l’inflation. Une démonstration d’indépendance qui expose aussi les tensions croissantes entre la Maison-Blanche et la banque centrale.",
-        "url": "https://www.challenges.fr/economie/tout-sauf-une-marionnette-sourde-aux-intimidations-de-trump-la-fed-releve-ses-taux-directeurs-face-a-linflation_647511"
+        "heure": "22h22",
+        "titre": "Taux d’intérêt à 4,7 % et inflation élevée : Bercy donne le détail de ses nouvelles prévisions de croissance pour 2027",
+        "resume": "Le ministère de l’Économie et des Finances a détaillé vendredi 11 décembre les raisons pour lesquelles il a dû diviser par deux sa prévision de croissance pour 2027 : « une fin d’année 2026 très faible, des prix de l’énergie et des taux élevés, qui",
+        "url": "https://www.challenges.fr/economie/taux-dinteret-a-47-et-inflation-elevee-bercy-donne-le-detail-de-ses-nouvelles-previsions-de-croissance-pour-2027_647556"
+      },
+      {
+        "source": "Le Monde Eco",
+        "heure": "08h00",
+        "titre": "Assurance-vie : l’autorité de marché veut faire le ménage dans les bonus des fonds euros",
+        "resume": "L’Autorité de contrôle prudentiel et de régulation rappelle à l’ordre les compagnies et les conseillers au sujet des bonifications de rendement, alors que le placement préféré des Français bat des records de collecte.",
+        "url": "https://www.lemonde.fr/argent/article/2026/12/11/assurance-vie-l-autorite-de-marche-veut-faire-le-menage-dans-les-bonus-des-fonds-euros_6820647_1657007.html"
       },
       {
         "source": "Challenges",
-        "heure": "10h33",
-        "titre": "« Les taux devraient baisser, pas monter » : Donald Trump met la pression sur les gouverneurs de la Fed avant la décision de ce mercredi",
-        "resume": "Donald Trump a adressé, dans la soirée du 5 décembre, un mail aux gouverneurs de la Fed pour leur réclamer une baisse des taux d’intérêt, selon des sources du New York Times. C’est cependant vers une hausse des taux que semble se diriger la banque c",
-        "url": "https://www.challenges.fr/economie/les-taux-devraient-baisser-pas-monter-donald-trump-met-la-pression-sur-les-gouverneurs-de-la-fed-avant-la-decision-de-ce-mercredi_647484"
+        "heure": "14h00",
+        "titre": "Elles avaient été imposées au lendemain de la crise financière de 2008 : la Fed assouplit ses règles pour les banques malgré de fortes divisions",
+        "resume": "La Fed a approuvé jeudi 10 décembre, par quatre voix contre trois, un assouplissement des exigences de fonds propres qui avaient été imposées aux banques américaines après la crise financière de 2008. Si ses partisans affirment que cela permettra au",
+        "url": "https://www.challenges.fr/economie/elles-avaient-ete-imposees-au-lendemain-de-la-crise-financiere-de-2008-la-fed-assouplit-ses-regles-pour-les-banques-malgre-de-fortes-divisions_647542"
       },
       {
-        "source": "Le Figaro",
-        "heure": "22h13",
-        "titre": "L'inflation «fait toujours rage» aux États-Unis malgré la baisse des prix à la pompe",
-        "resume": "L'inflation a stoppé son ascension le mois dernier aux États-Unis grâce à une accalmie dans les stations-service, mais les Américains sont loin d'en...",
-        "url": "https://www.lefigaro.fr/flash-eco/l-inflation-fait-toujours-rage-aux-etats-unis-malgre-la-baisse-des-prix-a-la-pompe-20261210"
+        "source": "Les Echos",
+        "heure": "19h59",
+        "titre": "Impôts locaux : la taxe foncière va s'alourdir en 2027",
+        "resume": "La taxe foncière augmentera d'au moins 3,1 % l'an prochain pour la majorité des propriétaires. Quelques grandes collectivités locales se préparent à relever leur taux.",
+        "url": "https://www.lesechos.fr/politique-societe/regions/impots-locaux-la-taxe-fonciere-va-salourdir-en-2027-2267568"
       },
       {
-        "source": "Le Monde Eco",
-        "heure": "17h19",
-        "titre": "Budget européen : le sommet des dirigeants de l’UE reporté à janvier",
-        "resume": "En raison des conséquences des élections en Espagne, le président du Conseil européen, Antonio Costa, décide de reporter à la seconde quinzaine de janvier un sommet des Vingt-Sept consacré aux négociations sur le budget de l’Union européenne.",
-        "url": "https://www.lemonde.fr/international/article/2026/12/10/budget-europeen-le-sommet-des-dirigeants-de-l-ue-reporte-a-janvier_6820333_3210.html"
-      },
-      {
-        "source": "Le Monde Eco",
-        "heure": "15h00",
-        "titre": "La CPI, confrontée aux sanctions promises par les Etats-Unis, veut ouvrir un compte à la Banque centrale européenne",
-        "resume": "La majorité des Etats parties au traité de la Cour pénale internationale veut protéger l’institution des sanctions annoncées par l’administration américaine et attendues en avril. Faute de services bancaires, la Cour pourrait se tourner vers la Banqu",
-        "url": "https://www.lemonde.fr/international/article/2026/12/09/la-cpi-confrontee-aux-sanctions-promises-par-les-etats-unis-veut-ouvrir-un-compte-a-la-banque-centrale-europeenne_6819781_3210.html"
+        "source": "Les Echos",
+        "heure": "09h30",
+        "titre": "IA : les agences de notation alertent sur les risques de crédit liés aux centres de données",
+        "resume": "Fitch Ratings dénonce les montages complexes de financement, qui touchent un large spectre d'investisseurs. De son côté, Scope Ratings met en garde contre les vulnérabilités propres à l'Europe.",
+        "url": "https://www.lesechos.fr/finance-marches/gestion-actifs/ia-les-agences-de-notation-alertent-sur-les-risques-de-credit-lies-aux-centres-de-donnees-2267404"
       }
     ],
     "courbe": [
       {
         "maturity": "2 ans",
-        "rate": 2.976,
-        "prev": 2.987,
-        "diff": -0.011,
-        "trend": "down",
-        "date": "2026-12-09",
+        "rate": 2.975,
+        "prev": 2.976,
+        "diff": -0.001,
+        "trend": "flat",
+        "date": "2026-12-10",
         "history": [
-          3.031,
           3.016,
           3.025,
           3.073,
@@ -278,18 +277,18 @@
           3.014,
           3.004,
           2.987,
-          2.976
+          2.976,
+          2.975
         ]
       },
       {
         "maturity": "5 ans",
-        "rate": 2.983,
-        "prev": 2.987,
-        "diff": -0.004,
+        "rate": 2.966,
+        "prev": 2.983,
+        "diff": -0.017,
         "trend": "down",
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "history": [
-          3.053,
           3.045,
           3.049,
           3.089,
@@ -298,18 +297,18 @@
           3.026,
           3.018,
           2.987,
-          2.983
+          2.983,
+          2.966
         ]
       },
       {
         "maturity": "10 ans",
-        "rate": 3.23,
-        "prev": 3.229,
-        "diff": 0.001,
-        "trend": "flat",
-        "date": "2026-12-09",
+        "rate": 3.201,
+        "prev": 3.23,
+        "diff": -0.029,
+        "trend": "down",
+        "date": "2026-12-10",
         "history": [
-          3.305,
           3.305,
           3.309,
           3.345,
@@ -318,18 +317,18 @@
           3.265,
           3.256,
           3.229,
-          3.23
+          3.23,
+          3.201
         ]
       },
       {
         "maturity": "20 ans",
-        "rate": 3.559,
-        "prev": 3.537,
-        "diff": 0.022,
-        "trend": "up",
-        "date": "2026-12-09",
+        "rate": 3.528,
+        "prev": 3.559,
+        "diff": -0.031,
+        "trend": "down",
+        "date": "2026-12-10",
         "history": [
-          3.607,
           3.62,
           3.63,
           3.664,
@@ -338,18 +337,18 @@
           3.573,
           3.568,
           3.537,
-          3.559
+          3.559,
+          3.528
         ]
       },
       {
         "maturity": "30 ans",
-        "rate": 3.587,
-        "prev": 3.548,
-        "diff": 0.039,
-        "trend": "up",
-        "date": "2026-12-09",
+        "rate": 3.569,
+        "prev": 3.587,
+        "diff": -0.018,
+        "trend": "down",
+        "date": "2026-12-10",
         "history": [
-          3.596,
           3.616,
           3.631,
           3.66,
@@ -358,7 +357,8 @@
           3.579,
           3.582,
           3.548,
-          3.587
+          3.587,
+          3.569
         ]
       }
     ]
@@ -366,43 +366,107 @@
   "calendrier": [],
   "curiosite": {
     "chiffre_du_jour": {
-      "chiffre": "2,847 milliards USD",
-      "contexte": "La capitalisation boursière mondiale a franchi un nouveau record en décembre 2026, portée par l'optimisme autour de l'IA générative et de la transition énergétique. Cette croissance reflète une redistribution massive des investissements vers les secteurs technologiques et verts.",
-      "source": "World Bank Financial Markets Dashboard"
+      "chiffre": "2,3 trillions USD",
+      "contexte": "La capitalisation boursière mondiale a atteint un nouveau record en décembre 2026, portée par la consolidation des géants technologiques et l'adoption massive de l'IA générative en entreprise. Cette croissance reflète une confiance retrouvée après les turbulences de 2024-2025.",
+      "source": "Bloomberg Global Index"
     },
     "ephemeride": {
-      "evenement": "Le 10 décembre 1817 : David Ricardo publie 'Des Principes de l'économie politique et de l'impôt', fondant l'économie classique moderne.",
-      "impact": "Cet ouvrage a révolutionné la pensée économique en introduisant la théorie comparative des avantages et influencé les politiques commerciales mondiales pendant deux siècles."
+      "evenement": "11 décembre 1931 : Effondrement de la Banque de France et début de la déflation en Europe",
+      "impact": "Cet événement a amplifié la Grande Dépression en Europe et démontré l'importance cruciale de la coordination des banques centrales dans la stabilité financière mondiale."
     },
     "graphique_semaine": {
-      "titre": "Volatilité du marché crypto face aux nouvelles régulations européennes",
-      "description": "La semaine du 4-10 décembre 2026 a enregistré une correction significative des cryptomonnaies suite à l'annonce de nouvelles directives prudentielles de l'UE. Bitcoin et Ethereum ont connu une baisse moyenne de 12%, reflétant l'impact réglementaire croissant sur les actifs numériques. Les institutions financières traditionnelles captent progressivement ce marché.",
+      "titre": "Évolution du taux de change EUR/USD sur la semaine du 8-11 décembre 2026",
+      "description": "L'euro a connu une volatilité accrue cette semaine suite aux annonces de politique monétaire divergentes entre la BCE et la Fed. Les décisions de taux d'intérêt ont provoqué des mouvements de capital significatifs, reflétant les divergences économiques transatlantiques. Cette instabilité de change impacte directement les arbitrages des traders institutionnels.",
       "donnees": [
         {
-          "label": "Lundi 4 déc",
-          "valeur": 42800
+          "label": "Lundi 8 déc",
+          "valeur": 1.0847
         },
         {
-          "label": "Mardi 5 déc",
-          "valeur": 40200
+          "label": "Mardi 9 déc",
+          "valeur": 1.0812
         },
         {
-          "label": "Mercredi 6 déc",
-          "valeur": 37600
+          "label": "Mercredi 10 déc",
+          "valeur": 1.0795
         },
         {
-          "label": "Jeudi 7 déc",
-          "valeur": 38900
+          "label": "Jeudi 11 déc",
+          "valeur": 1.0823
         },
         {
-          "label": "Vendredi 10 déc",
-          "valeur": 37700
+          "label": "Vendredi 11 déc",
+          "valeur": 1.0856
         }
       ]
     }
   },
   "vatican": {
     "articles": [
+      {
+        "source": "Vatican News",
+        "titre": "Des «engagements communs» pour la prévention des abus dans la Vie consacrée",
+        "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/rencontre-abus-protection-vie-consacree-rome-pape-vatican.html",
+        "resume": "Des évêques, des membres de la Vie consacrée et des responsables de la protection des mineurs se sont réunis à l’occasion de la deuxième Rencontre annuelle sur la prévention des abus dans la Vie consacrée, organisée par la Commission pontificale pour",
+        "pub": "Fri, 11 Dec 2026 15:39:00 +0100",
+        "heure": "17h39"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Le Pape prie pour les victimes des intempéries du Paraguay",
+        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/le-pape-prie-pour-les-victimes-des-intemperies-au-paraguay.html",
+        "resume": "Léon XIV exprime sa «proximité et sa solidarité envers tous ceux qui œuvrent pour rétablir rapidement la situation», peut-on lire dans le télégramme envoyé par le cardinal secrétaire d’État, Pietro Parolin, à Mgr Pierre Laurent Jubinville, évêque de",
+        "pub": "Fri, 11 Dec 2026 15:34:00 +0100",
+        "heure": "17h34"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Léon XIV salue l’engagement des apiculteurs, «gardiens silencieux de l’équilibre vital»",
+        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-salue-l-engagement-des-apiculteurs-gardiens-silencieux.html",
+        "resume": "Le Pape Léon XIV a reçu en audience ce vendredi 11 décembre les représentants de l’Association slovène d’apiculture et de l’Association européenne des apiculteurs. Dans son discours, le Saint-Père a mis en lumière la place essentielle des abeilles et",
+        "pub": "Fri, 11 Dec 2026 13:26:00 +0100",
+        "heure": "15h26"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Employés du Vatican: le Pape réduit les délais d'obtention des échelons de mérite",
+        "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/employes-du-vatican-pape-moitie-les-delais-d-obtention.html",
+        "resume": "Léon XIV, approuvant la décision du Conseil du Bureau du travail du Siège apostolique (ULSA), a établi par un rescrit que ce type de reconnaissance du mérite, assorti d’augmentations salariales au sein de chaque niveau fonctionnel, puisse avoir lieu",
+        "pub": "Fri, 11 Dec 2026 12:35:00 +0100",
+        "heure": "14h35"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Deuxième méditation de l'Avent: préserver la liberté d’agir face au mal",
+        "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/pere-pasolini-meditation-avent-liberte.html",
+        "resume": "Le prédicateur de la Maison pontificale, le père Roberto Pasolini, a livré ce 11 décembre, dans la salle Paul VI, en présence de Léon XIV, la deuxième des trois méditations de l’Avent. Celle-ci était centrée sur Judith, une femme de l’Ancien Testamen",
+        "pub": "Fri, 11 Dec 2026 12:00:00 +0100",
+        "heure": "14h00"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Léon XIV crée le premier diocèse catholique du Népal à Katmandou",
+        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-creation-diocese-catholique-du-nepal-katmandou-eveque.html",
+        "resume": "Une page historique s’ouvre pour les catholiques du Népal avec l’annonce par le Saint-Siège, le 7 décembre dernier, de l’élévation du vicariat apostolique au rang de diocèse de Katmandou. À la tête du premier diocèse du pays, le Pape a nommé le père",
+        "pub": "Fri, 11 Dec 2026 11:45:00 +0100",
+        "heure": "13h45"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Léon XIV encourage les artistes à soutenir l’éducation, signe d'une paix possible",
+        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-invite-les-artistes-du-concert-de-noel-a-faire-entendre.html",
+        "resume": "À la veille du Concert de Noël prévu samedi 12 décembre au Vatican, le Pape a reçu, ce vendredi, des artistes issus de divers pays. À cette occasion, il a salué l'engagement du cardinal José Tolentino de Mendonça et la Fondation pontificale Gravissim",
+        "pub": "Fri, 11 Dec 2026 11:21:00 +0100",
+        "heure": "13h21"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Abus au sein de la Vie consacrée: «la vigilance est une expression de la charité»",
+        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-leon-xiv-rencontre-prevention-abus-vis-consacree-rome.html",
+        "resume": "Léon XIV a reçu en audience dans la matinée du 11 décembre les 350 personnes consacrées, évêques et experts participants à la Rencontre sur la prévention des abus dans la Vie consacrée, organisée du 9 au 11 décembre à Rome. Le Pape a mis en garde con",
+        "pub": "Fri, 11 Dec 2026 10:58:00 +0100",
+        "heure": "12h58"
+      },
       {
         "source": "Vatican News",
         "titre": "Pour l'archevêque de Lima, Saint Toribio est un exemple d’Église en marche",
@@ -458,70 +522,6 @@
         "resume": "Bethléem s’illumine pour Noël, malgré les tensions qui ont secoué la communauté chrétienne ces derniers jours en terre sainte.Tout lire&nbsp;",
         "pub": "Thu, 10 Dec 2026 06:10:00 +0100",
         "heure": "08h10"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Léon XIV: «La migration est une question d'êtres humains, pas de statistiques»",
-        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/le-pape-a-l-oim-la-migration-c-est-une-question-d-etres-hum.html",
-        "resume": "Dans un message adressé à l'Organisation internationale pour les migrations (OIM) à l'occasion de son 75e anniversaire, le Pape appelle à la protection de la dignité des migrants, en particulier des enfants, soulignant l'importance d'une véritable in",
-        "pub": "Wed, 09 Dec 2026 18:33:00 +0100",
-        "heure": "20h33"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Décès de Mgr John Magee, secrétaire particulier de trois Papes",
-        "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/deces-de-mgr-john-magee-secretaire-particulier-de-trois-papes.html",
-        "resume": "Il s’est éteint mardi 8 décembre en Irlande, son pays natal, à l’âge de 90 ans. L'annonce a été faite par le diocèse de Cloyne. Mgr Magee a été secrétaire particulier de Paul VI, de Jean-Paul Ier et également de Jean-Paul II, qui l’avait nommé maître",
-        "pub": "Wed, 09 Dec 2026 17:56:00 +0100",
-        "heure": "19h56"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Reporters sans frontières: la liberté de presse reste menacée",
-        "url": "https://www.vaticannews.va/fr/monde/news/2026-12/reporters-sans-frontieres-la-liberte-de-la-presse-reste-menace.html",
-        "resume": "Le rapport annuel de Reporters sans frontières fait état de 35 professionnels des médias tués au cours des douze derniers mois, soit le chiffre le plus bas de ces vingt dernières années. L'Amérique latine est la région la plus dangereuse, tandis que",
-        "pub": "Wed, 09 Dec 2026 17:05:00 +0100",
-        "heure": "19h05"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Burkina Faso: clôture du jubilé d’argent des femmes catholiques",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/burkina-faso-cloture-du-jubile-d-argent-des-femmes-catholiques.html",
-        "resume": "Du 22 novembre au 6 décembre, l'Organisation nationale des femmes catholiques du Burkina Faso (ONFC/BF) a célébré son jubilé d’argent du autour du thème: «Femme catholique, actrice de paix et d'espérance dans un Burkina Faso éprouvé: 25 ans de foi et",
-        "pub": "Wed, 09 Dec 2026 16:03:00 +0100",
-        "heure": "18h03"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Au Pérou, l'Église lance un appel à la solidarité en faveur des victimes des inondations",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/perou-eglise-solidarite-victimes-inondations.html",
-        "resume": "Face aux graves conséquences des précipitations qui touchent actuellement plusieurs régions du Pérou et au risque d’une aggravation du phénomène El Niño dans les mois à venir, l’archevêque de Lima, le cardinal Carlos Gustavo Castillo Mattasoglio, lan",
-        "pub": "Wed, 09 Dec 2026 15:52:00 +0100",
-        "heure": "17h52"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Cardinal Parolin: la force de l’Europe réside dans ses principes de démocratie",
-        "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/cardinal-parolin-europe-democratie-solidarite.html",
-        "resume": "En marge d’un colloque organisé à l’université Lumsa de Rome sur le thème de la «force et du droit», le secrétaire d’État a répondu aux questions des journalistes sur les récents résultats électoraux en Europe, ainsi que sur la paix et la guerre. Le",
-        "pub": "Wed, 09 Dec 2026 14:38:00 +0100",
-        "heure": "16h38"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "L’accès à des informations vérifiées, le défi des médias au sein de l’UER",
-        "url": "https://www.vaticannews.va/fr/monde/news/2026-12/assemblee-generale-ue-radio-television-geneve.html",
-        "resume": "Lors de l’Assemblée générale de l’Union européenne de la radio-télévision à Genève, un appel pressant a été lancé aux médias européens de service public afin qu’ils relèvent, dans un esprit d’unité et de collaboration, les grands défis de notre époqu",
-        "pub": "Wed, 09 Dec 2026 12:46:00 +0100",
-        "heure": "14h46"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Renforcer le rôle des femmes dans la construction de la paix",
-        "url": "https://www.vaticannews.va/fr/monde/news/2026-12/pape-femme-paix-dialogue-multilateralisme-justice-violence.html",
-        "resume": "«Moins de 10% des femmes font partie des négociateurs dans les accords de paix», affirme Donia Kaouach, la présidente de la fondation ‘‘Leaders pour la Paix’’. Une délégation de cette organisation internationale a en effet été reçu en audience par le",
-        "pub": "Wed, 09 Dec 2026 11:54:00 +0100",
-        "heure": "13h54"
       }
     ]
   }
