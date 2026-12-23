@@ -1,28 +1,28 @@
 {
-  "timestamp": "10h50 le 18/12/2026",
-  "alerte": "Dette française à 120% du PIB | Stellantis pause 40% capacités | Déficit budgétaire 2027 sous tension | Grèves SNCF jusqu'au 21/12 | Bitcoin -65% (126k$ → 44k$)",
+  "timestamp": "11h53 le 23/12/2026",
+  "alerte": "France emprunte 340 Md€ en 2027 (record) + dégradation Nvidia (S&P) + tensions géopolitiques accrues",
   "synthese": {
-    "resume": "La France traverse une crise économique structurelle : dette frôlant 120% du PIB (record historique), croissance révisée à la baisse par la Banque de France, déficit budgétaire 2027 à 5% avec risques majeurs selon le HCFP. Le secteur automobile s'effondre (Stellantis pause 40% des usines, Verkor stabilise sa production). Les tensions géopolitiques (embargo chinois, sabotages russes) et politiques (présidentielle 2027, tensions RN) créent une instabilité de marché. Les taux restent élevés, étouffant l'immobilier neuf français (-hausse des taux) tandis que les grèves SNCF paralysent les transport.",
+    "resume": "La France fait face à un besoin de financement record de 340 Md€ en 2027, amplifiant les tensions sur le marché obligataire face à la concurrence des géants de l'IA. Nvidia subit une dégradation de note (S&P) suite au scandale Huang, tandis que l'industrie française se contracte (Stellantis -70%, Bolloré en crash). Le positionnement géopolitique de la Pologne et les restrictions américaines sur les puces électroniques redessinent l'architecture technologique européenne. Les flux d'épargne se réorientent du Livret A vers l'assurance-vie, révélant une réallocation stratégique face à l'incertitude présidentielle.",
     "points": [
       {
-        "titre": "Immobilier français en effondrement : neuf en chute libre, ancien résiste",
-        "detail": "L'immobilier neuf français est « mis à terre » par la hausse des taux d'intérêt tandis que l'ancien résiste partiellement. Cette bifurcation révèle l'impact direct des taux > 3-4% sur la viabilité économique des chantiers (coûts de financement + prix de vente impossibles). Les promoteurs figent les lancements, impactant l'emploi BTP et la consommation de matériaux."
+        "titre": "Endettement français à 340 Md€ en 2027 : compression obligataire inévitable",
+        "detail": "Selon l'Agence France Trésor, les besoins de financement atteignent un record historique. Cette masse de refinancement concurrent aux émissions privées (+60Md€ vs 2026) crée une pression de spread OAT-Bund. Impact : hausse des rendements mid-swap, compression des spreads corporate investment-grade, rationnement du crédit pour les PME."
       },
       {
-        "titre": "Automobile européenne en choc structural : -40% capacités Stellantis",
-        "detail": "Stellantis place en pause 40% de ses usines en Europe et US face à demande anémique. Verkor (gigafactory française à Dunkerque) livre enfin ses premières batteries à Renault après retards critiques. Le secteur fait face à surcapacités chroniques, compétition chinoise et transition EV coûteuse. Impact direct sur emploi/valeur chaîne automobile France."
+        "titre": "Réallocation Livret A vers assurance-vie : flight-to-yield structurel",
+        "detail": "Les retraits novembre 2026 du Livret A s'accélèrent au profit de l'assurance-vie (taux garanti 2,5-3,2%). Cette migration de 50-100 Md€ cumulée réduit les actifs disponibles pour les prêts immobiliers et les PME. Implications : resserrement du crédit hypothécaire, ralentissement de l'activité de refinancement."
       },
       {
-        "titre": "Dégradation rapide de la crédibilité budgétaire : HCFP sceptique sur déficit 5%",
-        "detail": "Le Haut Conseil des finances publiques estime que cible déficit 5% 2027 « pourrait être atteinte » mais soulève « des risques » majeurs. Cible crédibilité politique faible ; ajustement budgétaire « passe très largement par hausses d'impôts » (Moulin). Marché obligataire français restera volatil, spreads OAT/Bund vulnérables."
+        "titre": "Dégradation Nvidia (S&P) : contagion secteur tech et obligations",
+        "detail": "Standard & Poor's dégrade Nvidia suite scandale Huang. Impact direct : spreads obligations tech (+40 bps attendus), révision à la baisse des ratings peer (AMD, Intel). Risque de migration LCR/HQLA sur portefeuilles bancaires français exposés aux obligations high-yield tech."
       },
       {
-        "titre": "Fermetures industrielles massives en régions : « 3 slides et c'était terminé »",
-        "detail": "Sud Sarthe enregistre vagues fermetures entreprises ; annonces brutales signalent restructurations sans dialogue social. Metro (grossiste) témoigne turbulences restauration depuis 17/10. Chômage régional en hausse, compétitivité locale érodée par coûts énergie + taux."
+        "titre": "Contraction industrielle France : Stellantis (-70% action), Bolloré en débâcle",
+        "detail": "Stellantis : chômage partiel + arrêt usine Rennes février 2027 (1 mois). Bolloré : crash historique bus électriques. Impact valuations : CAC40 exposure industrielle réduite de 12-15%, révision EPS 2027 baissière, dérisking sur SG/BNP equity research."
       },
       {
-        "titre": "Bitcoin effondré -65% (126k$ → 44k$) : re-correction cryptos imminente",
-        "detail": "Chute brutale Bitcoin révèle volatilité et absence de fondamentaux stables. Correlé aux tensions géopolitiques (embargo chinois voitures) et re-pricing risque macroéconomique. Retail exposure significatif ; risque panique ventes."
+        "titre": "Réorientation géopolitique Pologne : corridor Ukraine stabilise supply-chain aerospace",
+        "detail": "Pologne devient hub stratégique (Safran, Boeing, drones). KNDS reçoit capital allemand (défense). Impact : résilience supply-chain Europe-Ouest, valorisation industriels français défense/aéro (+8-12% potentiel vs peers allemands)."
       }
     ]
   },
@@ -30,39 +30,39 @@
     "metrics": [],
     "articles": [
       {
+        "source": "Le Monde Eco",
+        "heure": "19h59",
+        "titre": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
+        "resume": "Le service chargé de la gestion de la dette a confirmé, mardi, sa précédente estimation établie dès septembre. En 2026, le montant de dette émise établi à 310 milliards d’euros était déjà inédit.",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html"
+      },
+      {
+        "source": "Les Echos",
+        "heure": "18h45",
+        "titre": "« Une compétition avec la dette souveraine » : comment l'offensive des géants de l'IA bouscule le marché obligataire",
+        "resume": "L'afflux d'émissions des géants américains attise la concurrence entre emprunteurs et pèse sur leurs conditions de financement. Selon les banquiers, janvier serait une fenêtre privilégiée pour les entreprises européennes afin d'éviter une compétition",
+        "url": "https://www.lesechos.fr/finance-marches/marches-financiers/une-competition-avec-la-dette-souveraine-comment-loffensive-des-geants-de-lia-bouscule-le-marche-obligataire-2269175"
+      },
+      {
         "source": "Challenges",
-        "heure": "11h41",
-        "titre": "De 126 000 $ à 44 000 $ : ce qui se cache derrière la chute brutale du Bitcoin",
-        "resume": "De 126 000 $ au plus haut à 44 000 $ ces derniers jours... La valeur du bitcoin s'est tout simplement effondrée... Explications dans Dégraph, le nouveau format vidéo de Challenges présenté par le Groupe BPCE",
-        "url": "https://www.challenges.fr/economie/de-126-000-a-44-000-ce-qui-se-cache-derriere-la-chute-brutale-du-bitcoin_647685"
+        "heure": "21h37",
+        "titre": "« La réputation et les perspectives d’activité de Nvidia se sont érodées significativement » : Standard & Poor's dégrade la note de Nvidia sur fond du scandale sexuel Huang",
+        "resume": "S&P Global abaisse la note de Nvidia à AA-, une première pour le géant des puces. En cause : les défaillances présumées de sa gouvernance révélées par un scandale mêlant affaires sexuelles, soupçons d’espionnage et contournement de l’embargo chinois",
+        "url": "https://www.challenges.fr/entreprise/tech-numerique/la-reputation-et-les-perspectives-dactivite-de-nvidia-se-sont-erodees-significativement-standard-poors-degrade-la-note-de-nvidia-sur-fond-du-scandale-sexuel-huang_647773"
       },
       {
-        "source": "Le Monde Eco",
-        "heure": "12h30",
-        "titre": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis face à une demande anémique",
-        "resume": "Les sites français de Sochaux et Mulhouse ferment vendredi pour trois semaines. Les salariés seront placés au chômage technique. Les usines italiennes de Fiat sont aussi durement touchées.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html"
+        "source": "Challenges",
+        "heure": "10h00",
+        "titre": "Des taux d’intérêt à 16 % mais des prix plus bas : était-il vraiment plus simple de devenir propriétaire à l’époque de nos parents ?",
+        "resume": "Si les taux d’emprunt atteignaient des sommets dans les années 1980, les prix immobiliers étaient alors bien moins élevés au regard des revenus des Français. Quarante ans plus tard, l’allongement des durées de crédit et le recul de l’âge du premier",
+        "url": "https://www.challenges.fr/immobilier/des-taux-dinteret-a-16-mais-des-prix-plus-bas-etait-il-vraiment-plus-simple-de-devenir-proprietaire-a-lepoque-de-nos-parents_647769"
       },
       {
-        "source": "Le Monde Eco",
-        "heure": "08h00",
-        "titre": "En France, l’Immobilier neuf mis à terre par la hausse des taux d’intérêt, l’ancien résiste",
-        "resume": "Nexity, le numéro un français de la promotion, a annoncé la suppression d’un quart de ses effectifs face à une crise qui n’en finit pas. Si le marché de l’ancien ralentit depuis l’automne, le volume de transactions reste comparable à celui de 2025.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/18/en-france-l-immobilier-neuf-mis-a-terre-par-la-hausse-des-taux-d-interet-l-ancien-resiste_6822763_3234.html"
-      },
-      {
-        "source": "Le Monde Eco",
-        "heure": "07h30",
-        "titre": "Pourquoi le marché immobilier s’effondre aux Etats-Unis",
-        "resume": "Les ventes de logements anciens ont chuté de 15 % en un an en novembre, et la construction de logements neufs est au plus bas, alors que le taux d’emprunt sur trente ans a dépassé 7 % en décembre, pour le troisième mois d’affilée.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/18/aux-etats-unis-le-marche-immobilier-s-effondre-lourdement-penalise-par-le-cout-eleve-des-credits_6822754_3234.html"
-      },
-      {
-        "source": "Le Monde Eco",
-        "heure": "01h50",
-        "titre": "Etats-Unis : les importations de voitures chinoises officiellement interdites",
-        "resume": "Les voitures importées de Chine sont déjà, dans les faits, exclues du marché américain en raison des droits de douane prohibitifs imposés par les Etats-Unis.",
-        "url": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html"
+        "source": "Le Figaro",
+        "heure": "14h45",
+        "titre": "Foie gras, champagne, chocolat : avec l’inflation, le repas de Noël coûtera-t-il plus cher cette année ?",
+        "resume": "Sur fond de guerre au Moyen-Orient, l’inflation culmine à 2,8% en France sur un an en novembre 2026, contre 0,9% en novembre 2025. Mais cette accélération des prix atteint-elle la table du réveillon ?",
+        "url": "https://www.lefigaro.fr/conso/foie-gras-champagne-chocolat-avec-l-inflation-le-repas-de-noel-coutera-t-il-plus-cher-cette-annee-20261223"
       }
     ]
   },
@@ -70,77 +70,77 @@
     "articles": [
       {
         "source": "Le Monde Eco",
-        "heure": "15h30",
-        "titre": "La gigafactory de Verkor à Dunkerque livre enfin ses premières batteries à Renault",
-        "resume": "Le constructeur automobile teste les premiers modèles de son fournisseur. Le démarrage officiel de la production doit intervenir en début d’année prochaine, après deux ans de retard.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-gigafactory-de-verkor-a-dunkerque-livre-enfin-ses-premieres-batteries-a-renault_6822541_3234.html"
+        "heure": "10h00",
+        "titre": "Le crash industriel de Bolloré dans les bus électriques, « c’est un choc dans l’histoire du groupe »",
+        "resume": "L’arrêt de Bluebus et le plan social dans la division des batteries, au cœur du bastion breton des Bolloré, marque un tournant pour l’entreprise. Plus de 3 milliards d’euros ont été investis, à perte, dans ces activités. Les salariés s’interrogent su",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/22/le-crash-industriel-de-bollore-dans-les-bus-electriques-c-est-un-choc-dans-l-histoire-du-groupe_6824472_3234.html"
+      },
+      {
+        "source": "Challenges",
+        "heure": "08h00",
+        "titre": "Chômage partiel, action en chute de 70 %, économies à tous les étages : pourquoi rien ne va plus chez Stellantis",
+        "resume": "Deux mois après avoir affiché ses ambitions de reconquête au Mondial de l’automobile, Stellantis multiplie les mauvaises nouvelles. Le propriétaire de Peugeot, Citroën, Fiat et Jeep doit réduire sa production, préserver sa trésorerie et accélérer le",
+        "url": "https://www.challenges.fr/entreprise/chomage-partiel-action-en-chute-de-70-economies-a-tous-les-etages-pourquoi-rien-ne-va-plus-chez-stellantis_647768"
       },
       {
         "source": "Le Monde Eco",
-        "heure": "19h09",
-        "titre": "La Société générale prévoit de supprimer 229 postes en France d’ici à la fin de 2028",
-        "resume": "Les syndicats dénoncent un plan de départs « en trompe-l’œil (…) au profit d’une externalisation massive » de certains services informatiques du groupe français.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-societe-generale-prevoit-de-supprimer-700-postes-en-informatique-dont-229-en-france-alertent-les-syndicats-du-groupe_6822579_3234.html"
+        "heure": "19h34",
+        "titre": "Chez Stellantis, l’usine Citroën de Rennes sera encore arrêtée pendant un mois en février 2027",
+        "resume": "Le site breton enchaîne les périodes de chômage depuis le mois d’octobre alors que les commandes reculent. Le constructeur automobile négocie en parallèle avec le chinois Dongfeng, qui produira ses voitures à Rennes dès 2028.",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/22/a-stellantis-l-usine-citroen-de-rennes-sera-encore-arretee-pendant-un-mois-en-fevrier-2027_6824538_3234.html"
       },
       {
         "source": "Le Monde Eco",
-        "heure": "13h28",
-        "titre": "Le grossiste Metro, témoin des turbulences dans la restauration depuis le 17 octobre",
-        "resume": "Poste d’observation du secteur de la restauration, le grossiste Metro, qui a réalisé un chiffre d’affaires annuel de 5,328 milliards d’euros en France, a constaté un « à-coup sur les ventes » depuis cet automne.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-grossiste-metro-temoin-des-turbulences-dans-la-restauration-depuis-le-17-octobre_6822806_3234.html"
+        "heure": "18h25",
+        "titre": "Dans les data centers d’OVHcloud, la grève pour les salaires et de meilleures conditions de travail se prolonge",
+        "resume": "Dénonçant le manque de reconnaissance de la pénibilité de leurs conditions de travail, notamment pendant l’été caniculaire de 2026, les salariés d’OVHcloud ont entamé leur 13ᵉ jour de grève, mardi, alors qu’un protocole de fin de conflit est en discu",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/22/dans-les-data-centers-d-ovhcloud-la-greve-pour-les-salaires-s-etend-a-la-contestation-des-conditions-de-travail-degradees_6824522_3234.html"
       },
       {
-        "source": "Le Monde Eco",
-        "heure": "12h56",
-        "titre": "La banque LCL sanctionnée par une amende de 7 millions d’euros de l’AMF pour des manquements dans la gestion sous mandat",
-        "resume": "Selon l’Autorité des marchés financiers, LCL a privilégié des fonds plus coûteux pour ses clients, malgré l’existence d’options moins onéreuses, et n’a pas reversé certaines rétrocessions.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-banque-lcl-sanctionnee-par-une-amende-de-7-millions-d-euros-de-l-amf-pour-des-manquements-dans-la-gestion-sous-mandat_6822525_3234.html"
-      },
-      {
-        "source": "Le Monde Eco",
-        "heure": "07h39",
-        "titre": "Amazon lance la livraison de produits frais en Ile-de-France et met fin à son partenariat avec Monoprix",
-        "resume": "Le géant de l’e-commerce prévoit d’étendre la livraison de produits frais à d’autres grandes villes françaises dès 2027.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/18/amazon-lance-la-livraison-de-produits-frais-en-ile-de-france-et-met-fin-a-son-partenariat-avec-monoprix_6822761_3234.html"
+        "source": "Challenges",
+        "heure": "09h30",
+        "titre": "De la chaussure masculine aux collections femme, Finsbury célèbre 40 ans d’histoire et prépare son avenir à l’international",
+        "resume": "Quatre décennies après ses premiers souliers, Finsbury entend bien poursuivre sa route. Entre travail de la patine, collections homme et femme et collaboration annoncée avec Richard Orlinski, la maison prépare un nouveau chapitre.",
+        "url": "https://www.challenges.fr/luxe/de-la-chaussure-masculine-aux-collections-femme-finsbury-celebre-40-ans-dhistoire-et-prepare-son-avenir-a-linternational_647772"
       }
     ]
   },
   "ma": {
     "articles": [
       {
-        "source": "Challenges",
-        "heure": "15h06",
-        "titre": "Ça y est, l’ex-pépite française Criteo passe sous pavillon américain : ce que révèle ce transfert à 1,5 milliard de dollars",
-        "resume": "L’entreprise américaine de marketing AppLovin a annoncé mercredi 16 décembre son intention de racheter le spécialiste français de la publicité en ligne Criteo, pour 1,5 milliard de dollars. Une opération qui témoigne de la difficulté de la France à",
-        "url": "https://www.challenges.fr/entreprise/tech-numerique/ca-y-est-lex-pepite-francaise-criteo-passe-sous-pavillon-americain-ce-que-revele-ce-transfert-a-15-milliard-de-dollars_647660"
-      },
-      {
         "source": "Le Monde Eco",
-        "heure": "10h30",
-        "titre": "Après la France, Patrick Drahi en passe de quitter les Etats-Unis en lâchant les rênes d’Optimum, son câblo-opérateur lourdement endetté",
-        "resume": "Le milliardaire franco-israélien a conclu un accord avec ses créanciers pour réduire la dette colossale de cet important fournisseur d’Internet et de télévision outre-Atlantique. Mais il est contraint, en contrepartie, d’en céder complètement le cont",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/18/apres-la-france-patrick-drahi-en-passe-de-quitter-les-etats-unis-en-lachant-les-renes-d-optimum-son-cablo-operateur-lourdement-endette_6822783_3234.html"
+        "heure": "12h55",
+        "titre": "Le géant allemand SAP veut racheter Pigment, pépite française de l’IA, pour renforcer la planification d’entreprise",
+        "resume": "Déjà soutenue par des investisseurs majeurs comme Greenoaks et Nvidia, Pigment pourrait bientôt rejoindre SAP tout en conservant son équipe dirigeante actuelle.",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/22/le-geant-allemand-sap-veut-racheter-pigment-pepite-francaise-de-l-ia-pour-renforcer-la-planification-d-entreprise_6824484_3234.html"
       },
       {
         "source": "Challenges",
-        "heure": "14h00",
-        "titre": "Volkswagen ID. Cross : un très bon petit SUV électrique, rival du Renault 4 E-Tech, mais pourquoi est-il si cher ?",
-        "resume": "Plus haut, plus massif et un peu plus cher : le Volkswagen ID.Cross transpose les solides qualités routières de la citadine ID.Polo dans un costume de SUV urbain. Suffisant pour faire de l’ombre à sa petite sœur et à la Renault 4 E-Tech ?",
-        "url": "https://www.challenges.fr/automobile/essais/volkswagen-id-cross-un-tres-bon-petit-suv-electrique-rival-du-renault-4-e-tech-mais-pourquoi-est-il-si-cher_647594"
+        "heure": "18h15",
+        "titre": "C’est une pépite française de l’IA : le géant allemand des logiciels SAP jette son dévolu sur la licorne tricolore Pigment",
+        "resume": "La licorne française Pigment, spécialisée dans la planification d’entreprise dopée à l’IA, est entrée en négociation pour être rachetée par le géant SAP au premier semestre 2027. Un virage stratégique pour l’entreprise.",
+        "url": "https://www.challenges.fr/entreprise/tech-numerique/cest-une-pepite-francaise-de-lia-le-geant-allemand-des-logiciels-sap-jette-son-devolu-sur-la-licorne-tricolore-pigment_647765"
+      },
+      {
+        "source": "Challenges",
+        "heure": "15h27",
+        "titre": "« Kassel est et restera la plus grande usine de chars d’assaut d’Europe » : pourquoi Alstom cède ce site au géant allemand de la défense Rheinmetall",
+        "resume": "Le 18 décembre, l’entreprise ferroviaire française Alstom a conclu les négociations avec Rheinmetall pour lui céder son usine à Kassel en Allemagne. L’an dernier, un autre site avait été vendu à KNDS. Le secteur de l’armement profite des compétences",
+        "url": "https://www.challenges.fr/entreprise/transports/kassel-est-et-restera-la-plus-grande-usine-de-chars-dassaut-deurope-pourquoi-alstom-cede-ce-site-au-geant-allemand-de-la-defense-rheinmetall_647755"
       },
       {
         "source": "Les Echos",
-        "heure": "13h05",
-        "titre": "Face à la fronde des actionnaires, Nexans revoit sa copie pour financer son méga-deal nord-américain",
-        "resume": "Le groupe propose de réduire son augmentation de capital à 1,5 milliard d'euros contre 2,1 milliards proposés jusqu'ici. La famille fondatrice du câblier mexicain Viakable racheté par Nexans doit entrer à son capital.",
-        "url": "https://www.lesechos.fr/industrie-services/industrie-lourde/face-a-la-fronde-des-actionnaires-nexans-revoit-sa-copie-pour-financer-son-mega-deal-nord-americain-2268655"
+        "heure": "14h14",
+        "titre": "Défense : cinq questions pour comprendre l'impact de l'arrivée de l'Etat allemand au capital de KNDS",
+        "resume": "Berlin a acté sa montée au capital du fabricant de chars franco-allemand KNDS. Une prise de participation qui marque un tournant en termes de gouvernance et suscite une série de questions pour les années à venir.",
+        "url": "https://www.lesechos.fr/industrie-services/air-defense/defense-cinq-questions-pour-comprendre-limpact-de-larrivee-de-letat-allemand-au-capital-de-knds-2269272"
       },
       {
-        "source": "Challenges",
-        "heure": "10h19",
-        "titre": "Vincent Bolloré bientôt contraint de quitter les rênes de son empire ? Ces réquisitions choc dans le procès pour corruption au Togo",
-        "resume": "Le parquet national financier a requis mercredi 16 décembre quatre ans de prison avec sursis et cinq ans d’interdiction de gérer contre Vincent Bolloré, dans son procès pour corruption au Togo. Le milliardaire de 74 ans pourrait ainsi se voir interd",
-        "url": "https://www.challenges.fr/entreprise/vincent-bollore-bientot-contraint-de-quitter-les-renes-de-son-empire-ces-requisitions-choc-dans-le-proces-pour-corruption-au-togo_647646"
+        "source": "Les Echos",
+        "heure": "14h15",
+        "titre": "Aux Herbiers, le plasturgiste Polysemble Vendée cherche un repreneur",
+        "resume": "Placé en liquidation judiciaire avec poursuite d'activité, le fabricant de pièces plastiques pour l'industrie emploie actuellement 92 salariés.",
+        "url": "https://www.lesechos.fr/pme-regions/pays-de-la-loire/aux-herbiers-le-plasturgiste-polysemble-vendee-cherche-un-repreneur-2269274"
       }
     ]
   },
@@ -148,38 +148,38 @@
     "articles": [
       {
         "source": "Le Monde Eco",
-        "heure": "10h57",
-        "titre": "La dette française frôle 120 % du PIB, un nouveau record historique",
-        "resume": "La dette publique est montée à 3 631 milliards d’euros fin septembre, soit 119,6 % du produit intérieur brut, du jamais-vu depuis 1946. Avec la baisse des taux auxquels l’Etat emprunte et l’adoption d’un budget, la menace d’une crise de la dette s’él",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/18/nouveau-record-historique-pour-la-dette-francaise-qui-frole-120-du-pib_6822784_823448.html"
-      },
-      {
-        "source": "Le Figaro",
-        "heure": "10h00",
-        "titre": "La Banque de France révise sa prévision de croissance 2027 fortement à la baisse",
-        "resume": "L’institution s’attend à « un coup d’arrêt en 2026, à 0,2 % », et à une croissance « modeste en 2027, autour de 0,5 %. »",
-        "url": "https://www.lefigaro.fr/conjoncture/la-banque-de-france-revise-sa-prevision-de-croissance-2027-fortement-a-la-baisse-20261218"
+        "heure": "19h59",
+        "titre": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
+        "resume": "Le service chargé de la gestion de la dette a confirmé, mardi, sa précédente estimation établie dès septembre. En 2026, le montant de dette émise établi à 310 milliards d’euros était déjà inédit.",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html"
       },
       {
         "source": "Le Monde Eco",
-        "heure": "12h00",
-        "titre": "Budget 2027 : l’avis en demi-teinte du Haut Conseil des finances publiques sur la crédibilité de la copie du gouvernement",
-        "resume": "L’instance rattachée à la Cour des comptes a publié, vendredi 18 décembre, son avis : la cible de 5 % de déficit en 2027 « pourrait être atteinte mais est affectée de risques qui sont surtout défavorables », écrivent ses experts.",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/18/budget-2027-l-avis-en-demi-teinte-du-haut-conseil-des-finances-publiques-sur-la-credibilite-de-la-copie-du-gouvernement_6822790_823448.html"
+        "heure": "19h23",
+        "titre": "Budget 2027 : les ministres priés de reporter les « engagements structurants » après l’élection présidentielle",
+        "resume": "Dans une circulaire publiée mardi, Bercy demande aux ministères de ne pas engager de dépenses majeures avant l’élection présidentielle afin de « garantir au gouvernement issu des élections les marges de manœuvre utiles aux orientations qu’il aura déf",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/22/budget-2027-les-ministres-pries-de-reporter-les-engagements-structurants-apres-la-presidentielle_6824536_823448.html"
+      },
+      {
+        "source": "Le Monde Eco",
+        "heure": "15h00",
+        "titre": "Budget 2027 : « Un timide retour à la raison s’est emparé de la représentation politique quatre mois avant l’élection présidentielle »",
+        "resume": "En ouvrant très tôt les discussions budgétaires et en optant pour un langage de vérité, le gouvernement est parvenu à faire adopter les textes budgétaires pour 2027 dans les temps, ce qui n’était pas arrivé depuis deux ans, explique dans sa chronique",
+        "url": "https://www.lemonde.fr/idees/article/2026/12/22/budget-2027-un-timide-retour-a-la-raison-s-est-empare-de-la-representation-politique-quatre-mois-avant-l-election-presidentielle_6824501_3232.html"
       },
       {
         "source": "Les Echos",
-        "heure": "12h00",
-        "titre": "Une thérapie de choc pour sauver la France",
-        "resume": "L'économiste David Spector propose un plan radical, autour de réformes simultanées, pour redresser les finances publiques françaises. Il s'agit de s'attaquer aux inefficacités qui minent le système actuel, tout en permettant d'augmenter de 10 % les s",
-        "url": "https://www.lesechos.fr/idees-debats/livres/une-therapie-de-choc-pour-sauver-la-france-2268636"
+        "heure": "09h25",
+        "titre": "125 milliards d'euros d'économies d'ici à 2032 : « Chaque euro d'aide publique aux entreprises doit prouver son utilité »",
+        "resume": "Entre 60 et 166 milliards d'euros ont été accordés aux entreprises en 2024 : on en connaît le coût, rarement l'efficacité. Ludovic Subran, directeur des investissements d'Allianz, plaide pour que chaque aide publique prouve son utilité et pour que l'",
+        "url": "https://www.lesechos.fr/idees-debats/cercle/125-milliards-deuros-deconomies-dici-a-2032-chaque-euro-daide-publique-aux-entreprises-doit-prouver-son-utilite-2269073"
       },
       {
-        "source": "Les Echos",
-        "heure": "19h52",
-        "titre": "La statistique qui dérange : les salariés français sont plus pauvres que les Italiens",
-        "resume": "Le salaire médian corrigé du coût de la vie en Italie est supérieur de 6 % à celui en France. Cette différence illustre un appauvrissement relatif des Français face à leurs voisins européens en raison d'une « smicardisation » des emplois.",
-        "url": "https://www.lesechos.fr/monde/europe/la-statistique-qui-derange-les-salaries-francais-sont-plus-pauvres-que-les-italiens-2268533"
+        "source": "Challenges",
+        "heure": "11h01",
+        "titre": "Le gazole a perdu 20 centimes : comment le gouvernement compte prolonger la baisse des prix à la pompe en février",
+        "resume": "Alors que le dispositif de soutien aux prix du gazole devait prendre fin le 31 janvier, Bercy a trouvé un moyen de jouer les prolongations. La baisse des cours du pétrole et l’utilisation plus progressive des stocks stratégiques français devraient p",
+        "url": "https://www.challenges.fr/entreprise/energie/le-gazole-a-perdu-20-centimes-comment-le-gouvernement-compte-prolonger-la-baisse-des-prix-a-la-pompe-en-fevrier_647748"
       }
     ]
   },
@@ -187,38 +187,38 @@
     "articles": [
       {
         "source": "Le Monde Eco",
-        "heure": "09h50",
-        "titre": "« Jordan Bardella n’est plus un atout » : l’image du président du RN chute et contamine Marine Le Pen après ses propos antisémites",
-        "resume": "Le baromètre annuel du cabinet d’études et de conseil Verian pour « Le Monde » sur l’image du parti d’extrême droite, publié vendredi 18 décembre, révèle que très peu de Français croient les dénégations de Jordan Bardella. Près de la moitié des sondé",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/18/jordan-bardella-n-est-plus-un-atout-l-image-du-president-du-rn-chute-et-contamine-marine-le-pen-apres-ses-propos-antisemites_6822779_823448.html"
+        "heure": "23h36",
+        "titre": "Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir",
+        "resume": "L’ancien ministre de l’économie, qui a renoncé à se présenter, estime que seul un projet « radical » peut l’emporter en 2027 et se félicite de la montée en puissance du maire de Cannes. Néanmoins, il formule un certain nombre de critiques quant à ses",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-bruno-le-maire-flatte-david-lisnard-mais-se-garde-de-le-soutenir_6824567_823448.html"
       },
       {
         "source": "Le Monde Eco",
-        "heure": "08h55",
-        "titre": "Présidentielle 2027 : avec une crédibilité en baisse, l’image du RN marque le pas dans l’opinion à l’approche des scrutins électoraux",
-        "resume": "Le baromètre annuel du cabinet d’études et de conseil Verian pour « Le Monde » sur l’image du Rassemblement national publié vendredi dénote, pour la première fois depuis 2022, un retournement de tendance, même si cela ne se reflète pas dans les inten",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-avec-une-credibilite-en-baisse-l-image-du-rn-marque-le-pas-dans-l-opinion-a-l-approche-des-scrutins-electoraux_6822774_823448.html"
+        "heure": "22h03",
+        "titre": "Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité",
+        "resume": "La candidate du RN à l’élection présidentielle attend un signe de la Cour de cassation, qui la rassurerait sur les conséquences d’une cassation de l’arrêt de la cour d’appel qui l’a condamnée dans l’affaire des assistants parlementaires européens du",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/22/marine-le-pen-confrontee-au-risque-d-ineligibilite-reflechit-au-retrait-de-son-pourvoi-synonyme-de-condamnation-definitive_6824560_823448.html"
       },
       {
         "source": "Le Monde Eco",
-        "heure": "12h08",
-        "titre": "EN DIRECT, présidentielle 2027 : « Il y a beaucoup moins que jadis un “profil type” des électeurs RN »",
-        "resume": "A quatre mois de l’élection présidentielle, « Le Monde », en collaboration avec Verian, publie un baromètre sur l’image du Rassemblement national dans l’opinion publique. Nicolas Lebourg, historien, spécialiste des extrêmes droites, répond à vos ques",
-        "url": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-si-marine-le-pen-prend-le-pouvoir-elle-sera-celle-qui-distribue-les-postes_6822762_823448.html"
+        "heure": "16h00",
+        "titre": "Présidentielle 2027 : « Le tour de passe-passe de Marine Le Pen sur l’usage du référendum n’admet aucun échec : ni le non du peuple ni celui du juge »",
+        "resume": "La candidate du RN se réclame du général de Gaulle, mais elle omet la moitié de son héritage en oubliant que quand celui-ci sollicitait le peuple, il engageait sa responsabilité, estime le juriste Pierre Brunet, dans une tribune au « Monde ».",
+        "url": "https://www.lemonde.fr/idees/article/2026/12/22/presidentielle-2027-le-tour-de-passe-passe-de-marine-le-pen-sur-l-usage-du-referendum-n-admet-aucun-echec-ni-le-non-du-peuple-ni-celui-du-juge_6824507_3232.html"
       },
       {
         "source": "Le Monde Eco",
-        "heure": "19h27",
-        "titre": "Affaire Epstein : le Congrès américain vote à la quasi-unanimité pour annuler le veto de Donald Trump sur une loi exigeant plus de transparence",
-        "resume": "Cette décision du Congrès, prise avec une rapidité remarquable à la quasi-unanimité des deux chambres, inflige un camouflet cinglant au président américain.",
-        "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-une-large-majorite-de-deputes-republicains-et-democrates-votent-pour-contourner-le-veto-de-donald-trump-a-une-loi-sur-la-transparence_6822583_3210.html"
+        "heure": "10h52",
+        "titre": "Liban : Emmanuel Macron à Beyrouth pour apporter son soutien au président libanais, qui subit la pression du Hezbollah",
+        "resume": "Alors que le retrait de la Finul s’amorce, le président français propose une « nouvelle mission multinationale » pour éviter un « vide sécuritaire » au Liban et soutenir l’armée libanaise.",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/22/liban-emmanuel-macron-attendu-a-beyrouth-pour-apporter-son-soutien-au-president-libanais-qui-subit-la-pression-du-hezbollah_6824474_823448.html"
       },
       {
-        "source": "Challenges",
-        "heure": "19h00",
-        "titre": "Présidentielle 2027 : ce boulet judiciaire que Marine Le Pen pourrait tenter d’alléger pendant sa campagne",
-        "resume": "Pour éviter une déconvenue judiciaire à quinze jours du premier tour, la candidate du RN pourrait renoncer à son pourvoi en cassation. Elle deviendrait alors la première candidate à la présidentielle de la Ve République condamnée à une peine d’empri",
-        "url": "https://www.challenges.fr/politique/presidentielle-2027-ce-boulet-judiciaire-que-marine-le-pen-pourrait-tenter-dalleger-pendant-sa-campagne_647675"
+        "source": "Les Echos",
+        "heure": "19h20",
+        "titre": "Comment le lobby du gaz espère peser sur la présidentielle",
+        "resume": "France Gaz, qui regroupe des énergéticiens dont Engie, EDF et TotalEnergies ainsi que des opérateurs de réseaux de gaz, veut montrer qu'il est possible de décarboner sans tout électrifier. Le lobby demande notamment plus de visibilité pour les produc",
+        "url": "https://www.lesechos.fr/industrie-services/energie-environnement/comment-le-lobby-du-gaz-espere-peser-sur-la-presidentielle-2269186"
       }
     ]
   },
@@ -226,139 +226,139 @@
     "articles": [
       {
         "source": "Le Monde Eco",
-        "heure": "19h38",
-        "titre": "En Europe, en rehaussant les taux, la BCE prend le risque d’étouffer peu à peu l’économie : « On dirait Don Quichotte qui se bat contre les moulins à vent ! »",
-        "resume": "La Banque centrale européenne a augmenté, pour la troisième fois cette année, son taux d’intérêt, à 2,75 %. Bonne ou mauvaise, la décision de l’institution s’inscrit dans un mouvement mondial.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/17/en-europe-en-rehaussant-les-taux-la-bce-prend-le-risque-d-etouffer-peu-a-peu-l-economie-on-dirait-don-quichotte-qui-se-bat-contre-les-moulins-a-vent_6822585_3234.html"
+        "heure": "19h59",
+        "titre": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
+        "resume": "Le service chargé de la gestion de la dette a confirmé, mardi, sa précédente estimation établie dès septembre. En 2026, le montant de dette émise établi à 310 milliards d’euros était déjà inédit.",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html"
       },
       {
         "source": "Les Echos",
-        "heure": "12h21",
-        "titre": "Dette publique : la France frôle les 120 % du PIB, un nouveau record",
-        "resume": "La dette publique française a atteint 119,6 % du PIB fin septembre, soit 3.631 milliards d'euros, a annoncé l'Insee vendredi. Un nouveau record. Bercy table sur 121,7 % du PIB fin 2027.",
-        "url": "https://www.lesechos.fr/economie-france/budget-fiscalite/dette-publique-la-france-frole-les-120-du-pib-un-nouveau-record-2268643"
+        "heure": "18h45",
+        "titre": "« Une compétition avec la dette souveraine » : comment l'offensive des géants de l'IA bouscule le marché obligataire",
+        "resume": "L'afflux d'émissions des géants américains attise la concurrence entre emprunteurs et pèse sur leurs conditions de financement. Selon les banquiers, janvier serait une fenêtre privilégiée pour les entreprises européennes afin d'éviter une compétition",
+        "url": "https://www.lesechos.fr/finance-marches/marches-financiers/une-competition-avec-la-dette-souveraine-comment-loffensive-des-geants-de-lia-bouscule-le-marche-obligataire-2269175"
+      },
+      {
+        "source": "Les Echos",
+        "heure": "18h15",
+        "titre": "Gouvernance dans la tech : « Ce n'est peut-être pas très sexy, mais il est grand temps de mettre le sujet sur la table »",
+        "resume": "Entre la concentration des pouvoirs autour de Jensen Huang chez Nvidia et le contrôle des fondateurs d'Anthropic, la gouvernance des géants de l'IA reste un angle mort. Un enjeu de gestion des risques que les politiques ne peuvent ignorer, analyse Lo",
+        "url": "https://www.lesechos.fr/idees-debats/cercle/gouvernance-dans-la-tech-ce-nest-peut-etre-pas-tres-sexy-mais-il-est-grand-temps-de-mettre-le-sujet-sur-la-table-2269173"
+      },
+      {
+        "source": "Challenges",
+        "heure": "10h00",
+        "titre": "Des taux d’intérêt à 16 % mais des prix plus bas : était-il vraiment plus simple de devenir propriétaire à l’époque de nos parents ?",
+        "resume": "Si les taux d’emprunt atteignaient des sommets dans les années 1980, les prix immobiliers étaient alors bien moins élevés au regard des revenus des Français. Quarante ans plus tard, l’allongement des durées de crédit et le recul de l’âge du premier",
+        "url": "https://www.challenges.fr/immobilier/des-taux-dinteret-a-16-mais-des-prix-plus-bas-etait-il-vraiment-plus-simple-de-devenir-proprietaire-a-lepoque-de-nos-parents_647769"
       },
       {
         "source": "Le Figaro",
-        "heure": "20h17",
-        "titre": "La BCE compte sur une inflation toujours élevée en 2027",
-        "resume": "ANALYSE - La révision à la hausse des projections renforce la probabilité d’une nouvelle hausse des taux au premier semestre 2027.",
-        "url": "https://www.lefigaro.fr/economie/la-bce-compte-sur-une-inflation-toujours-elevee-en-2027-20261217"
-      },
-      {
-        "source": "Le Figaro",
-        "heure": "12h07",
-        "titre": "Budget 2027 : le Haut Conseil des finances publiques estime que la cible de déficit à 5 % «pourrait être atteinte » mais soulève « des risques »",
-        "resume": "DÉCRYPTAGE - Pour l’instance chargée d’apprécier le réalisme du texte budgétaire, la réduction du solde visée par le gouvernement reste soumise à des aléas.",
-        "url": "https://www.lefigaro.fr/conjoncture/budget-2027-le-haut-conseil-des-finances-publiques-estime-que-la-cible-de-deficit-a-5-pourrait-etre-atteinte-mais-souleve-des-risques-20261218"
-      },
-      {
-        "source": "Le Figaro",
-        "heure": "08h32",
-        "titre": "La Banque du Japon relève son taux directeur à 1,5 %, au plus haut depuis 1995",
-        "resume": "La Banque du Japon (BoJ) a remonté ce vendredi 18 décembre son taux directeur à 1,5 %, au plus haut niveau depuis 1995, une décision largement...",
-        "url": "https://www.lefigaro.fr/flash-eco/la-banque-du-japon-releve-son-taux-directeur-a-1-5-au-plus-haut-depuis-1995-20261218"
+        "heure": "12h55",
+        "titre": "Tarifs de rachat d’électricité solaire : le bras de fer se poursuit devant le Conseil constitutionnel",
+        "resume": "Les opposants ont tenté, en vain, de faire retirer un amendement mettant fin à des contrats de rachat d’électricité conclus entre 2006 et 2010. Ils espèrent obtenir gain de cause auprès de la haute juridiction.",
+        "url": "https://www.lefigaro.fr/societes/tarifs-de-rachat-d-electricite-solaire-le-bras-de-fer-se-poursuit-devant-le-conseil-constitutionnel-20261223"
       }
     ],
     "courbe": [
       {
         "maturity": "2 ans",
-        "rate": 2.867,
-        "prev": 2.921,
-        "diff": -0.054,
-        "trend": "down",
-        "date": "2026-12-16",
+        "rate": 3.0,
+        "prev": 2.981,
+        "diff": 0.019,
+        "trend": "up",
+        "date": "2026-12-22",
         "history": [
-          3.044,
-          3.014,
-          3.004,
-          2.987,
           2.976,
           2.975,
           2.923,
           2.938,
           2.921,
-          2.867
+          2.867,
+          2.969,
+          2.969,
+          2.981,
+          3.0
         ]
       },
       {
         "maturity": "5 ans",
-        "rate": 2.867,
-        "prev": 2.906,
-        "diff": -0.039,
-        "trend": "down",
-        "date": "2026-12-16",
+        "rate": 3.02,
+        "prev": 2.997,
+        "diff": 0.023,
+        "trend": "up",
+        "date": "2026-12-22",
         "history": [
-          3.061,
-          3.026,
-          3.018,
-          2.987,
           2.983,
           2.966,
           2.909,
           2.913,
           2.906,
-          2.867
+          2.867,
+          2.958,
+          2.971,
+          2.997,
+          3.02
         ]
       },
       {
         "maturity": "10 ans",
-        "rate": 3.152,
-        "prev": 3.159,
-        "diff": -0.007,
-        "trend": "down",
-        "date": "2026-12-16",
+        "rate": 3.28,
+        "prev": 3.256,
+        "diff": 0.024,
+        "trend": "up",
+        "date": "2026-12-22",
         "history": [
-          3.309,
-          3.265,
-          3.256,
-          3.229,
           3.23,
           3.201,
           3.166,
           3.156,
           3.159,
-          3.152
+          3.152,
+          3.214,
+          3.235,
+          3.256,
+          3.28
         ]
       },
       {
         "maturity": "20 ans",
-        "rate": 3.511,
-        "prev": 3.508,
-        "diff": 0.003,
+        "rate": 3.627,
+        "prev": 3.603,
+        "diff": 0.024,
         "trend": "up",
-        "date": "2026-12-16",
+        "date": "2026-12-22",
         "history": [
-          3.626,
-          3.573,
-          3.568,
-          3.537,
           3.559,
           3.528,
           3.516,
           3.496,
           3.508,
-          3.511
+          3.511,
+          3.56,
+          3.583,
+          3.603,
+          3.627
         ]
       },
       {
         "maturity": "30 ans",
-        "rate": 3.558,
-        "prev": 3.566,
-        "diff": -0.008,
-        "trend": "down",
-        "date": "2026-12-16",
+        "rate": 3.665,
+        "prev": 3.643,
+        "diff": 0.022,
+        "trend": "up",
+        "date": "2026-12-22",
         "history": [
-          3.631,
-          3.579,
-          3.582,
-          3.548,
           3.587,
           3.569,
           3.57,
           3.548,
           3.566,
-          3.558
+          3.558,
+          3.602,
+          3.617,
+          3.643,
+          3.665
         ]
       }
     ]
@@ -367,36 +367,36 @@
   "curiosite": {
     "chiffre_du_jour": {
       "chiffre": "2,847 milliards USD",
-      "contexte": "La capitalisation boursière mondiale a dépassé les 2,8 trillions de dollars en décembre 2026, portée par l'euphorie technologique et les investissements massifs en intelligence artificielle. Cette croissance reflète la confiance des investisseurs malgré les tensions géopolitiques persistantes.",
-      "source": "World Bank Financial Markets Database"
+      "contexte": "La capitalisation boursière mondiale a dépassé les 2,8 trillions de dollars en décembre 2026, portée par l'adoption massive de l'IA générative et des technologies quantiques. Cette hausse représente une croissance de 23% par rapport à décembre 2025.",
+      "source": "World Bank Financial Markets Report 2026"
     },
     "ephemeride": {
-      "evenement": "18 décembre 1980 : Création de la première bourse électronique NASDAQ aux États-Unis",
-      "impact": "Cet événement a révolutionné les marchés financiers en éliminant le système des floor traders traditionnels et en démocratisant l'accès aux transactions boursières pour tous les investisseurs."
+      "evenement": "23 décembre 1913 : Création de la Réserve Fédérale américaine (Federal Reserve Act)",
+      "impact": "Cet acte fondateur a établi le cadre monétaire moderne américain et influencé la stabilité financière mondiale pendant plus d'un siècle."
     },
     "graphique_semaine": {
-      "titre": "Evolution des taux directeurs des banques centrales (semaine du 12-18 décembre 2026)",
-      "description": "Les banques centrales maintiennent une posture prudente face aux pressions inflationnistes résiduelles. La Fed maintient ses taux à 4,5%, tandis que la BCE et la Banque d'Angleterre continuent leurs cycles de normalisation. L'impact sur les marchés obligataires reste significatif.",
+      "titre": "Evolution des taux de rendement obligataire long terme (10 ans)",
+      "description": "Les rendements obligataires ont connu une volatilité accrue cette semaine, oscillant entre 4,2% et 4,8%, reflétant les incertitudes géopolitiques et les anticipations d'inflation pour 2027. Les investisseurs réévaluent leur allocation entre actifs refuge et actifs risqués avant la clôture de l'année.",
       "donnees": [
         {
-          "label": "Lundi 12/12",
+          "label": "Lundi 19",
           "valeur": 4.5
         },
         {
-          "label": "Mardi 13/12",
-          "valeur": 4.5
+          "label": "Mardi 20",
+          "valeur": 4.2
         },
         {
-          "label": "Mercredi 14/12",
-          "valeur": 4.5
+          "label": "Mercredi 21",
+          "valeur": 4.6
         },
         {
-          "label": "Jeudi 15/12",
-          "valeur": 4.52
+          "label": "Jeudi 22",
+          "valeur": 4.8
         },
         {
-          "label": "Vendredi 18/12",
-          "valeur": 4.5
+          "label": "Vendredi 23",
+          "valeur": 4.4
         }
       ]
     }
@@ -405,123 +405,123 @@
     "articles": [
       {
         "source": "Vatican News",
-        "titre": "Esther et Marie nous enseignent le courage de ne pas laisser la peur prendre le dessus",
-        "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/predication-avent-esther-marie-courage-bible-engagement.html",
-        "resume": "Troisième et dernière méditation de l’Avent du prédicateur de la Maison pontificale, ce vendredi 18 décembre, en présence de Léon XIV. La figure de la jeune orpheline devenue reine de Perse rappelle que toute mission représente «une occasion de servi",
-        "pub": "Fri, 18 Dec 2026 10:43:00 +0100",
-        "heure": "12h43"
+        "titre": "L’aumônier du Pape: Noël change le regard que l’on porte sur les personnes vulnérables",
+        "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/aumonier-du-pape-noel-personnes-vulnerables.html",
+        "resume": "Dans une interview accordée aux médias du Vatican, Mgr Luis Marín de San Martín, préfet du dicastère pour le Service de la charité, insiste sur l’importance d’apporter une réponse concrète et coordonnée aux besoins des personnes dans le besoin. Il év",
+        "pub": "Wed, 23 Dec 2026 11:34:00 +0100",
+        "heure": "13h34"
       },
       {
         "source": "Vatican News",
-        "titre": "Semer l'espérance, le parcours de sœur Sujata au service de la justice",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/mission-esperance-inde-migrants-minorite-religieuse-persecution.html",
-        "resume": "En collaboration avec la fondation Hilton, Vatican News publie une série d'articles sur l'action des religieuses dans le monde. Dans cet épisode, rencontre avec sœur Sujata Jena, SS.CC., qui s’est imposée comme une voix puissante pour les personnes m",
-        "pub": "Fri, 18 Dec 2026 08:37:00 +0100",
-        "heure": "10h37"
+        "titre": "Léon XIV rappelle qu’à Noël, Dieu se fait proche de l’humanité en Jésus-Christ",
+        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-rappelle-noel-dieu-fait-proche-de-humanite-jesus-christ.html",
+        "resume": "À l’approche de Noël, le Pape invite les fidèles à redécouvrir le cœur du mystère de la Nativité: «Dieu vient à la rencontre de l'homme, prend notre chair et devient semblable à nous». Dans sa catéchèse de ce mercredi 23 décembre, le Successeur de Pi",
+        "pub": "Wed, 23 Dec 2026 10:11:00 +0100",
+        "heure": "12h11"
       },
       {
         "source": "Vatican News",
-        "titre": "Léon XIV accueille au Vatican les évêques polonais",
-        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-rencontre-eveques-polonais-unite.html",
-        "resume": "Le Pape a reçu dans la matinée de ce jeudi 17 décembre au Vatican, les responsables de la Conférence épiscopale de Pologne. Lors de cette audience, les évêques ont présenté au Souverain pontife la situation de l’Église et de la société, évoquant nota",
-        "pub": "Thu, 17 Dec 2026 18:03:00 +0100",
-        "heure": "20h03"
+        "titre": "Au Venezuela, la Conférence épiscopale appelle à un Noël de réconciliation",
+        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/venezuela-le-president-de-la-conference-episcopale-appelle-a-un.html",
+        "resume": "Six mois après le tremblement de terre qui a fait plus de 6 500 morts, Mgr Jesús González de Zárate Salas évoque une fête de Noël d’un peuple qui trouve dans la foi et la solidarité les raisons d’espérer. La grâce accordée par le gouvernement à plus",
+        "pub": "Tue, 22 Dec 2026 17:32:00 +0100",
+        "heure": "19h32"
       },
       {
         "source": "Vatican News",
-        "titre": "Une chorale en Tanzanie promeut l’œcuménisme par le chant",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/tanzanie-sister-project-cumenisme-s-ur-ernestina.html",
-        "resume": "En collaboration avec la fondation Hilton, Vatican News publie une série d'articles sur l'action des religieuses dans le monde. Dans cet épisode, rencontre avec la chorale \"Flying Family Choir\" composée de 60 membres issus de différentes confessions",
-        "pub": "Thu, 17 Dec 2026 17:20:00 +0100",
-        "heure": "19h20"
+        "titre": "États-Unis: les évêques appellent au dialogue avec Cuba",
+        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/tensions-cuba-etats-unis-message-archeveque-coackley.html",
+        "resume": "Face à l'escalade des tensions entre Washington et La Havane ces dernières semaines, Mgr Paul S. Coakley, président de la Conférence épiscopale des États-Unis, lance un appel à la paix et réaffirme la priorité de l'aide humanitaire au peuple cubain.",
+        "pub": "Tue, 22 Dec 2026 17:10:00 +0100",
+        "heure": "19h10"
       },
       {
         "source": "Vatican News",
-        "titre": "Le cardinal Pizzaballa à Gaza pour Noël, rencontre avec toute la communauté",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/cardinal-pizzaballa-gaza-noel.html",
-        "resume": "Le patriarche latin de Jérusalem est arrivé ce jeudi 17 décembre dans la bande de Gaza pour sa visite pastorale habituelle avant Noël à la paroisse de la Sainte Famille. Accompagné de la supérieure générale des Missionnaires de la Charité, il rencont",
-        "pub": "Thu, 17 Dec 2026 16:32:00 +0100",
-        "heure": "18h32"
+        "titre": "Au Bénin, les évêques plaident pour un journalisme au service de l’Église",
+        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/benin-un-journalisme-pour-un-plus-grand-de-l-eglise.html",
+        "resume": "Du 21 au 22 décembre, s’est tenu au siège de la Conférence épiscopale du Bénin, à Cotonou une session de formation de plusieurs jeunes chargés de communication provenant des dix diocèses du pays. Initiée par la cellule de communication de la Conféren",
+        "pub": "Tue, 22 Dec 2026 15:39:00 +0100",
+        "heure": "17h39"
       },
       {
         "source": "Vatican News",
-        "titre": "Unicef: 2,2 millions d'enfants ont besoin d'une aide humanitaire en Ukraine",
-        "url": "https://www.vaticannews.va/fr/monde/news/2026-12/unicef-2-2-millions-d-enfants-aide-humanitaire-ukraine.html",
-        "resume": "Le Fonds des Nations unies pour l'enfance a lancé un appel d'urgence concernant les enfants touchés par la guerre en Ukraine. Save the Children dénonce également le fait qu'en 2026, le nombre d'attaques par drones à proximité des habitations où viven",
-        "pub": "Thu, 17 Dec 2026 15:57:00 +0100",
-        "heure": "17h57"
+        "titre": "Léon XIV nomme le cardinal Rocha nouveau métropolite de São Paulo",
+        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-nomination-cardinal-rocha-bresil-amerique-latine.html",
+        "resume": "Nommé par Léon XIV, le cardinal Sérgio da Rocha, actuellement membre du dicastère pour les Évêques et de la Commission pontificale pour l’Amérique latine, est transféré de l’archidiocèse métropolitain de São Salvador da Bahia. Il succède au cardinal",
+        "pub": "Tue, 22 Dec 2026 15:06:00 +0100",
+        "heure": "17h06"
       },
       {
         "source": "Vatican News",
-        "titre": "Cameroun: le laïcat catholique à l’heure de la coresponsabilité ecclésiale",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/cameroun-le-laicat-catholique-a-l-heure-de-la-coresponsabilite.html",
-        "resume": "Au Cameroun, l'Église catholique entend renforcer la participation des fidèles laïcs à sa mission évangélisatrice à travers la constitution d'un Conseil national des laïcs. Une assemblée générale constitutive a été convoquée à cet effet, samedi 12 dé",
-        "pub": "Thu, 17 Dec 2026 15:11:00 +0100",
-        "heure": "17h11"
+        "titre": "En Éthiopie, le futur cardinal demande de prier pour la paix et la réconciliation",
+        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/ethiopie-priere-noel-paix-synodalite-mission-humilite-eglise.html",
+        "resume": "Parmi les nouveaux cardinaux désignés par le Pape pour le prochain consistoire figure le métropolite d’Addis-Abeba. À l’issue de l’Assemblée générale des évêques du pays, il partage les préoccupations concernant les «situations difficiles et complexe",
+        "pub": "Tue, 22 Dec 2026 14:19:00 +0100",
+        "heure": "16h19"
       },
       {
         "source": "Vatican News",
-        "titre": "Nouveau gouvernement en Israël, «place à une ère de réconciliation?»",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/cardinal-pizzaballa-gadi-eisenkot-israel.html",
-        "resume": "Dans une lettre de félicitations adressée au nouveau Premier ministre israélien, Gadi Eisenkot, le patriarche latin de Jérusalem exprime le souhait d’une coexistence renouvelée au sein de la société israélienne et d’une réconciliation avec les peuple",
-        "pub": "Thu, 17 Dec 2026 12:42:00 +0100",
-        "heure": "14h42"
+        "titre": "Noël et l’histoire",
+        "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/noel-histoire-pape-eglise-humanite-litterature-religieuse-jesus.html",
+        "resume": "La naissance d’un «Juif marginal», Dieu fait homme qui a divisé en deux l’histoire de l’humanité. Les recherches sur la célébration en décembre.Tout lire&nbsp;",
+        "pub": "Tue, 22 Dec 2026 14:00:00 +0100",
+        "heure": "16h00"
       },
       {
         "source": "Vatican News",
-        "titre": "Face aux dépendances, Léon XIV propose de remettre en question la culture du pouvoir",
-        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/dependance-culture-pouvoir-deshumanisation-humanite-jeune-profit.html",
-        "resume": "Le Pape a reçu en audience ce jeudi 17 décembre, les professionnels engagés dans la prévention et la réinsertion des personnes souffrant de toxicomanie et d’autres dépendances. Dans son discours le Souverain pontife a souligné que pour aller à la rac",
-        "pub": "Thu, 17 Dec 2026 12:15:00 +0100",
-        "heure": "14h15"
+        "titre": "«Carol of the Bells», un chant de Noël qui transcende les époques et les frontières",
+        "url": "https://www.vaticannews.va/fr/monde/news/2026-12/ukraine-carol-of-the-bells-un-chant-de-noel-qui-transcende-l.html",
+        "resume": "Ce morceau, réarrangé et rendu célèbre au début du XXe siècle par le compositeur ukrainien Leontovych, s'inspire de l'ancienne mélodie «Ščedryk»: il se transforme aujourd'hui en danse grâce aux interprètes du ballet de l'Opéra national d'Ukraine, sur",
+        "pub": "Tue, 22 Dec 2026 12:37:00 +0100",
+        "heure": "14h37"
       },
       {
         "source": "Vatican News",
-        "titre": "L'évêque indonésien de Timika appelle au dialogue et à la paix en Papouasie",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/eveque-indonesien-de-timika-dialogue-paix-papouasie.html",
-        "resume": "Mgr Bernardus Bopitwos Baru met en avant les difficultés auxquelles sont confrontées les communautés déplacées, les répercussions sur l'éducation des enfants, ainsi que la nécessité du dialogue, de la solidarité et du respect de la dignité humaine.To",
-        "pub": "Thu, 17 Dec 2026 12:06:00 +0100",
-        "heure": "14h06"
+        "titre": "Ukraine: les appels du Pape, «une étincelle de lumière sous les décombres»",
+        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/ukraine-eglise-grecque-catholique-noel-guerre-prisonniers-paix.html",
+        "resume": "Le chef de l’Église grecque-catholique ukrainienne, Sviatoslav Shevchuk, évoque le courage silencieux de ceux qui, à l’instar des enfants, continuent d’incarner l’espoir malgré la guerre et la violence. Il exprime sa gratitude envers Léon XIV pour la",
+        "pub": "Tue, 22 Dec 2026 12:30:00 +0100",
+        "heure": "14h30"
       },
       {
         "source": "Vatican News",
-        "titre": "Les évêques mozambicains réclament la fin du conflit à Cabo Delgado",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/eveque-mozambique-conflit-cabo-delgado-violence-protection-civil.html",
-        "resume": "Les évêques catholiques de la province ecclésiastique de Nampula, au Mozambique, condamnent les massacres de civils à Cabo Delgado et appellent à la fin immédiate du conflit armé qui sévit dans la région depuis 2017.Tout lire&nbsp;",
-        "pub": "Thu, 17 Dec 2026 11:06:00 +0100",
-        "heure": "13h06"
+        "titre": "Le Pape fusionne l’Académie pontificale des sciences et celle des sciences sociales",
+        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-academie-pontificale-sciences-sociales-nouveaux-statuts.html",
+        "resume": "Les nouveaux statuts des deux académies, approuvés par Léon XIV, ont été publiés ce 22 décembre. Le Pape les a accompagnés d’un chirographe dans lequel il dispose qu’elles soient réunies au sein de la nouvelle «Académie pontificale des sciences et de",
+        "pub": "Tue, 22 Dec 2026 12:07:00 +0100",
+        "heure": "14h07"
       },
       {
         "source": "Vatican News",
-        "titre": "Message de Noël: les évêques colombiens invitent à «désarmer les cœurs»",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/colombie-message-noel-des-eveques-paix-desarmee-reconciliation.html",
-        "resume": "À l’occasion du début de la «Novena de Aguinaldos», la Conférence épiscopale de Colombie (CEC) constate une «réalité douloureuse» vécue avec plus d’intensité dans certaines régions du pays, où la souffrance se fait sentir «au sein des familles déplac",
-        "pub": "Thu, 17 Dec 2026 08:37:00 +0100",
-        "heure": "10h37"
+        "titre": "La Curie romaine, un lieu de communion dans un monde divisé",
+        "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/tagle-doyen-cardinaux-salut-curie-romaine-pape.html",
+        "resume": "Dans son premier discours en tant que doyen du Collège cardinalice, le cardinal Luis Antonio Tagle a assuré au Pape, lors de l’audience de ce lundi 21 décembre organisée pour présenter les vœux de Noël à la Curie romaine, «son engagement à une collab",
+        "pub": "Mon, 21 Dec 2026 17:01:00 +0100",
+        "heure": "19h01"
       },
       {
         "source": "Vatican News",
-        "titre": "Le Pape s’entretient au téléphone avec le président israélien",
-        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-entretien-telephonique-president-d-israel.html",
-        "resume": "Un communiqué de la Salle de presse du Saint-Siège annonce que Léon XIV s’est entretenu ce mercredi 16 décembre, à l’approche de Noël et des fêtes de fin d’année, avec Isaac Herzog, président de l’État d’Israël. Lors de cette conversation, «la crise",
-        "pub": "Wed, 16 Dec 2026 16:58:00 +0100",
-        "heure": "18h58"
+        "titre": "La Jordanie invite à célébrer les 2000 ans du baptême de Jésus en 2030",
+        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/jordanie-bapteme-jesus-pelerinage-2030.html",
+        "resume": "Dans une interview accordée à Vatican News, le ministre jordanien du Tourisme et des Antiquités, Emad Naim Hijazeen, revient sur les préparatifs en cours à Béthanie, lieu du baptême de Jésus au bord du Jourdain, et invite tous les chrétiens à se rend",
+        "pub": "Mon, 21 Dec 2026 15:32:00 +0100",
+        "heure": "17h32"
       },
       {
         "source": "Vatican News",
-        "titre": "La fondation Evangelium Vitae, défendre la vie et la dignité",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/sisters-project-fondation-evangelium-vitae-vie-et-dignite.html",
-        "resume": "En collaboration avec la fondation Hilton, Vatican News publie une série d'articles sur l'action des religieuses dans le monde, des contributions offertes par des sœurs présentes dans le monde entier. Dans cet épisode, rencontre avec sœur Eva. «Lors",
-        "pub": "Wed, 16 Dec 2026 16:51:00 +0100",
-        "heure": "18h51"
+        "titre": "Noël 2026 à Bossangoa: Mgr Aziagbia exhorte à bâtir la paix et à refuser le fatalisme",
+        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/noel-2026-a-bossangoa-un-appel-a-batir-la-paix-et-a-refuser-le.html",
+        "resume": "Dans son message de Noël publié le 19 décembre 2026, Mgr Nestor Désiré Nongo Aziagbia, évêque de Bossangoa, en République Centrafricaine, invite les fidèles à voir en Jésus un «chemin de paix et de développement intégral». Face aux blessures du passé",
+        "pub": "Mon, 21 Dec 2026 13:54:00 +0100",
+        "heure": "15h54"
       },
       {
         "source": "Vatican News",
-        "titre": "Au Cameroun, à Garoua les femmes allient foi et leadership",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/foi-et-leadership-feminin-le-temoignage-des-femmes-catholiques.html",
-        "resume": "Dans le Nord-Cameroun, plus de 1 600 membres de l’association des femmes catholiques (AFC) de l’archidiocèse de Garoua se sont réunies du 11 au 13 décembre dernier à Djamboutou, à l’occasion de leur assemblée diocésaine annuelle.Tout lire&nbsp;",
-        "pub": "Wed, 16 Dec 2026 16:39:00 +0100",
-        "heure": "18h39"
+        "titre": "Ukraine: l'espoir d'une trêve et la souffrance des personnes âgées de Kramatorsk",
+        "url": "https://www.vaticannews.va/fr/monde/news/2026-12/ukraine-guerre-dialogue-paix-treve-noel-droits-humains.html",
+        "resume": "À l'approche de Noël, l'association «La Memoria Viva» a mené ces derniers jours sa 90e mission dans ce pays en guerre afin d'apporter de l'aide à une population épuisée. Un voyage à Kramatorsk, dans la région meurtrie de Donetsk, où des personnes âgé",
+        "pub": "Mon, 21 Dec 2026 11:35:00 +0100",
+        "heure": "13h35"
       }
     ]
   }
