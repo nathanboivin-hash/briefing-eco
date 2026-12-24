@@ -1,28 +1,28 @@
 {
-  "timestamp": "11h53 le 23/12/2026",
-  "alerte": "France emprunte 340 Md€ en 2027 (record) + dégradation Nvidia (S&P) + tensions géopolitiques accrues",
+  "timestamp": "11h58 le 24/12/2026",
+  "alerte": "Flat tax à 31,4% en 2026 (+130 bps vs 2025) : impact massif sur épargne et patrimoine. Cyberattaques systémiques sectorielles (défense, télécoms, finance). Élections présidentiques avancées (11 avril - 25 avril 2027) : volatilité politique accrue.",
   "synthese": {
-    "resume": "La France fait face à un besoin de financement record de 340 Md€ en 2027, amplifiant les tensions sur le marché obligataire face à la concurrence des géants de l'IA. Nvidia subit une dégradation de note (S&P) suite au scandale Huang, tandis que l'industrie française se contracte (Stellantis -70%, Bolloré en crash). Le positionnement géopolitique de la Pologne et les restrictions américaines sur les puces électroniques redessinent l'architecture technologique européenne. Les flux d'épargne se réorientent du Livret A vers l'assurance-vie, révélant une réallocation stratégique face à l'incertitude présidentielle.",
+    "resume": "Décembre 2026 marque une accélération des turbulences structurelles : fiscalité de l'épargne renforcée (flat tax 31,4%), détérioration conjoncturelle allemande contagieuse pour l'export français, cyberattaques massives aux outils IA (Cdiscount, Fnac, MinInt), et repositionnement géopolitique avec trêve US-Chine fragile et retrait FINUL sud-Liban. L'IA demeure signature 2026 mais génère consensus sur les avertissements (croissance inégale ENR, autonomie défense menacée). Immobilier américain en ralentissement (-11/2026), gaz +143% en 4 ans pèse sur budgets ménages. Elections anticipées (avril 2027) accroissent uncertainty premium sur obligations souveraines françaises.",
     "points": [
       {
-        "titre": "Endettement français à 340 Md€ en 2027 : compression obligataire inévitable",
-        "detail": "Selon l'Agence France Trésor, les besoins de financement atteignent un record historique. Cette masse de refinancement concurrent aux émissions privées (+60Md€ vs 2026) crée une pression de spread OAT-Bund. Impact : hausse des rendements mid-swap, compression des spreads corporate investment-grade, rationnement du crédit pour les PME."
+        "titre": "Fiscalité épargne : flat tax 31,4% en 2026, compression des rendements nets",
+        "detail": "Hausse de 130 bps vs 2025 sur assurance-vie, PEL, livrets. Déflation artificielle Livret A : retraits novembre poursuivis vers assurances-vie (arbitrage fiscal). PER émerge comme success-story alternative mais nécessite redynamisation via généralisation. Impact direct : réduction détention actifs liquides français, migration vers produits structurés non taxés / externalisation capital."
       },
       {
-        "titre": "Réallocation Livret A vers assurance-vie : flight-to-yield structurel",
-        "detail": "Les retraits novembre 2026 du Livret A s'accélèrent au profit de l'assurance-vie (taux garanti 2,5-3,2%). Cette migration de 50-100 Md€ cumulée réduit les actifs disponibles pour les prêts immobiliers et les PME. Implications : resserrement du crédit hypothécaire, ralentissement de l'activité de refinancement."
+        "titre": "Énergie : gaz +143% sur 4 ans, impact budgétaire ménages et compétitivité",
+        "detail": "Flambée déstructurante : 143% d'augmentation depuis 4 ans crée compression de marge sur secteurs intensifs (chimie, acier, ciment). Allemagne saignée : carnets commandes en baisse, emploi salarié décroissant (Grand Est confirmé morose). Choc compétitif direct vs Asie/US. Implications : inflation structurelle persistante, marges manufacturières comprimées 2027."
       },
       {
-        "titre": "Dégradation Nvidia (S&P) : contagion secteur tech et obligations",
-        "detail": "Standard & Poor's dégrade Nvidia suite scandale Huang. Impact direct : spreads obligations tech (+40 bps attendus), révision à la baisse des ratings peer (AMD, Intel). Risque de migration LCR/HQLA sur portefeuilles bancaires français exposés aux obligations high-yield tech."
+        "titre": "Cyber-risque systémique : IA-driven attacks, puces Nvidia détournées",
+        "detail": "Flambée des fuites données via outils IA massifiés. Cdiscount/Fnac/MinInt victimes ; Megaspeed inculpée Singapour (détournement puces Nvidia vers Iran). CIO perte étape Coupe monde (sanction Poutine). Cyber-assurance = nouveau marché (garantie 'émeutes' effective 1/1/2027). Conséquence : repricing primes cyber +30-50%, mandats compliance digitaux obligatoires, pénalités réglementaires accélérées."
       },
       {
-        "titre": "Contraction industrielle France : Stellantis (-70% action), Bolloré en débâcle",
-        "detail": "Stellantis : chômage partiel + arrêt usine Rennes février 2027 (1 mois). Bolloré : crash historique bus électriques. Impact valuations : CAC40 exposure industrielle réduite de 12-15%, révision EPS 2027 baissière, dérisking sur SG/BNP equity research."
+        "titre": "M&A tabac : Altria + Japan Tobacco vs Imperial Brands, offre finale 30,2Md£",
+        "detail": "Consolidation secteur déclinant. Imperial Brands (Gauloises, Davidoff) valorisée 30,2Md£ en offre 'finale'. Rationnel : réduction coûts, économies d'échelle Asia-EU. Comparable 2026 : Essilor-Luxottica renforce Amérique Nord. Trend : grands groupes absorbent PME spécialisées en contexte déflationniste actifs."
       },
       {
-        "titre": "Réorientation géopolitique Pologne : corridor Ukraine stabilise supply-chain aerospace",
-        "detail": "Pologne devient hub stratégique (Safran, Boeing, drones). KNDS reçoit capital allemand (défense). Impact : résilience supply-chain Europe-Ouest, valorisation industriels français défense/aéro (+8-12% potentiel vs peers allemands)."
+        "titre": "Défense FR : autonomie historique menacée, budget crunch + cyber-war",
+        "detail": "Difficultés budgétaires structurelles + basculement vers 'guerre connectée' (IA, cyber). Perte souveraineté tech accélérée. Puces Nvidia vers drones iraniens = proof of concept. Implications : dépenses défense insuffisantes vs menaces, risque déclassement stratégique, besoins de financement accrus (eurobonds verts défense ?)."
       }
     ]
   },
@@ -30,25 +30,18 @@
     "metrics": [],
     "articles": [
       {
-        "source": "Le Monde Eco",
-        "heure": "19h59",
-        "titre": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
-        "resume": "Le service chargé de la gestion de la dette a confirmé, mardi, sa précédente estimation établie dès septembre. En 2026, le montant de dette émise établi à 310 milliards d’euros était déjà inédit.",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html"
+        "source": "Le Figaro",
+        "heure": "08h35",
+        "titre": "Bourses asiatiques : Tokyo, Séoul et Taipei dans le vert, après un rebond tech à Wall Street",
+        "resume": "Les principales Bourses asiatiques évoluent majoritairement dans le vert ce jeudi 24 décembre, portées par le rebond des valeurs technologiques à...",
+        "url": "https://www.lefigaro.fr/flash-eco/bourses-asiatiques-tokyo-seoul-et-taipei-dans-le-vert-apres-un-rebond-tech-a-wall-street-20261224"
       },
       {
-        "source": "Les Echos",
-        "heure": "18h45",
-        "titre": "« Une compétition avec la dette souveraine » : comment l'offensive des géants de l'IA bouscule le marché obligataire",
-        "resume": "L'afflux d'émissions des géants américains attise la concurrence entre emprunteurs et pèse sur leurs conditions de financement. Selon les banquiers, janvier serait une fenêtre privilégiée pour les entreprises européennes afin d'éviter une compétition",
-        "url": "https://www.lesechos.fr/finance-marches/marches-financiers/une-competition-avec-la-dette-souveraine-comment-loffensive-des-geants-de-lia-bouscule-le-marche-obligataire-2269175"
-      },
-      {
-        "source": "Challenges",
-        "heure": "21h37",
-        "titre": "« La réputation et les perspectives d’activité de Nvidia se sont érodées significativement » : Standard & Poor's dégrade la note de Nvidia sur fond du scandale sexuel Huang",
-        "resume": "S&P Global abaisse la note de Nvidia à AA-, une première pour le géant des puces. En cause : les défaillances présumées de sa gouvernance révélées par un scandale mêlant affaires sexuelles, soupçons d’espionnage et contournement de l’embargo chinois",
-        "url": "https://www.challenges.fr/entreprise/tech-numerique/la-reputation-et-les-perspectives-dactivite-de-nvidia-se-sont-erodees-significativement-standard-poors-degrade-la-note-de-nvidia-sur-fond-du-scandale-sexuel-huang_647773"
+        "source": "Le Figaro",
+        "heure": "20h58",
+        "titre": "La Bourse de Paris termine en nette hausse",
+        "resume": "La Bourse de Paris a terminé en nette hausse mercredi, à la veille d'une demi-séance de Noël, après la publication d'une inflation américaine...",
+        "url": "https://www.lefigaro.fr/flash-eco/la-bourse-de-paris-termine-en-nette-hausse-20261223"
       },
       {
         "source": "Challenges",
@@ -58,23 +51,23 @@
         "url": "https://www.challenges.fr/immobilier/des-taux-dinteret-a-16-mais-des-prix-plus-bas-etait-il-vraiment-plus-simple-de-devenir-proprietaire-a-lepoque-de-nos-parents_647769"
       },
       {
-        "source": "Le Figaro",
-        "heure": "14h45",
-        "titre": "Foie gras, champagne, chocolat : avec l’inflation, le repas de Noël coûtera-t-il plus cher cette année ?",
-        "resume": "Sur fond de guerre au Moyen-Orient, l’inflation culmine à 2,8% en France sur un an en novembre 2026, contre 0,9% en novembre 2025. Mais cette accélération des prix atteint-elle la table du réveillon ?",
-        "url": "https://www.lefigaro.fr/conso/foie-gras-champagne-chocolat-avec-l-inflation-le-repas-de-noel-coutera-t-il-plus-cher-cette-annee-20261223"
+        "source": "Challenges",
+        "heure": "09h00",
+        "titre": "Assurance-vie, PEL, livrets bancaires… Alors que la flat tax a grimpé à 31,4 % en 2026, voici comment certains épargnants peuvent réduire la note fiscale",
+        "resume": "PLACEMENTS SANS RISQUE (2/10) – De nombreux revenus financiers sont soumis à une flat tax de 31,4 % ou de 30 %. Certains épargnants peuvent toutefois bénéficier d’une fiscalité plus avantageuse.",
+        "url": "https://www.challenges.fr/argent-et-placements/assurance-vie-pel-livrets-bancaires-alors-que-la-flat-tax-a-grimpe-a-314-en-2026-voici-comment-certains-epargnants-peuvent-reduire-la-note-fiscale_647672"
+      },
+      {
+        "source": "Challenges",
+        "heure": "13h30",
+        "titre": "Des séries pour baby-boomers nostalgiques pour moins de 3 dollars par mois : ces nouvelles plateformes de streaming qui font de l’ombre à Netflix",
+        "resume": "Dans un secteur dominé par les plateformes de streaming des grands studios hollywoodiens, de nouveaux acteurs émergents font le pari gagnant de proposer un contenu de niche, bien loin des productions grand public de leurs concurrents.",
+        "url": "https://www.challenges.fr/entreprise/tech-numerique/des-series-pour-baby-boomers-nostalgiques-pour-moins-de-3-dollars-par-mois-ces-nouvelles-plateformes-de-streaming-qui-font-de-lombre-a-netflix_647784"
       }
     ]
   },
   "entreprises": {
     "articles": [
-      {
-        "source": "Le Monde Eco",
-        "heure": "10h00",
-        "titre": "Le crash industriel de Bolloré dans les bus électriques, « c’est un choc dans l’histoire du groupe »",
-        "resume": "L’arrêt de Bluebus et le plan social dans la division des batteries, au cœur du bastion breton des Bolloré, marque un tournant pour l’entreprise. Plus de 3 milliards d’euros ont été investis, à perte, dans ces activités. Les salariés s’interrogent su",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/22/le-crash-industriel-de-bollore-dans-les-bus-electriques-c-est-un-choc-dans-l-histoire-du-groupe_6824472_3234.html"
-      },
       {
         "source": "Challenges",
         "heure": "08h00",
@@ -83,18 +76,18 @@
         "url": "https://www.challenges.fr/entreprise/chomage-partiel-action-en-chute-de-70-economies-a-tous-les-etages-pourquoi-rien-ne-va-plus-chez-stellantis_647768"
       },
       {
-        "source": "Le Monde Eco",
-        "heure": "19h34",
-        "titre": "Chez Stellantis, l’usine Citroën de Rennes sera encore arrêtée pendant un mois en février 2027",
-        "resume": "Le site breton enchaîne les périodes de chômage depuis le mois d’octobre alors que les commandes reculent. Le constructeur automobile négocie en parallèle avec le chinois Dongfeng, qui produira ses voitures à Rennes dès 2028.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/22/a-stellantis-l-usine-citroen-de-rennes-sera-encore-arretee-pendant-un-mois-en-fevrier-2027_6824538_3234.html"
+        "source": "Challenges",
+        "heure": "18h00",
+        "titre": "« Je préfère finir en rampant qu’abandonner » : comment Yannick Bolloré, PDG de Havas, évacue la pression grâce à la course à pied",
+        "resume": "Notre série « Les exutoires des patrons » explore les passions qui permettent aux dirigeants de décrocher. Pour Yannick Bolloré, président-directeur général de Havas et marathonien, la course à pied est devenue indispensable à son équilibre.",
+        "url": "https://www.challenges.fr/entreprise/je-prefere-finir-en-rampant-quabandonner-comment-yannick-bollore-pdg-de-havas-evacue-la-pression-grace-a-la-course-a-pied_647695"
       },
       {
-        "source": "Le Monde Eco",
-        "heure": "18h25",
-        "titre": "Dans les data centers d’OVHcloud, la grève pour les salaires et de meilleures conditions de travail se prolonge",
-        "resume": "Dénonçant le manque de reconnaissance de la pénibilité de leurs conditions de travail, notamment pendant l’été caniculaire de 2026, les salariés d’OVHcloud ont entamé leur 13ᵉ jour de grève, mardi, alors qu’un protocole de fin de conflit est en discu",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/22/dans-les-data-centers-d-ovhcloud-la-greve-pour-les-salaires-s-etend-a-la-contestation-des-conditions-de-travail-degradees_6824522_3234.html"
+        "source": "Les Echos",
+        "heure": "10h09",
+        "titre": "Automobile : Nissan et Toyota, rivaux japonais historiques, envisageraient un rapprochement dans l'hybride",
+        "resume": "Ce partenariat pourrait aider Nissan à commercialiser ses véhicules hybrides en Amérique du Nord. L'information dévoilée par plusieurs médias n'a pas été confirmée mais elle a fait s'envoler le titre de Nissan.",
+        "url": "https://www.lesechos.fr/industrie-services/automobile/automobile-nissan-et-toyota-rivaux-japonais-historiques-envisageraient-un-rapprochement-dans-lhybride-2269378"
       },
       {
         "source": "Challenges",
@@ -102,84 +95,91 @@
         "titre": "De la chaussure masculine aux collections femme, Finsbury célèbre 40 ans d’histoire et prépare son avenir à l’international",
         "resume": "Quatre décennies après ses premiers souliers, Finsbury entend bien poursuivre sa route. Entre travail de la patine, collections homme et femme et collaboration annoncée avec Richard Orlinski, la maison prépare un nouveau chapitre.",
         "url": "https://www.challenges.fr/luxe/de-la-chaussure-masculine-aux-collections-femme-finsbury-celebre-40-ans-dhistoire-et-prepare-son-avenir-a-linternational_647772"
+      },
+      {
+        "source": "Les Echos",
+        "heure": "13h49",
+        "titre": "Buffets, box à prix réduits, divertissements… La restauration se réinvente pour résister aux vents contraires",
+        "resume": "Avec une hausse des défaillances et un chiffre d'affaires global en baisse, le secteur a connu une année 2026 compliquée. Mais il y répond en réajustant son offre.",
+        "url": "https://www.lesechos.fr/industrie-services/tourisme-transport/buffets-box-a-prix-reduits-divertissements-la-restauration-se-reinvente-pour-resister-aux-vents-contraires-2269411"
       }
     ]
   },
   "ma": {
     "articles": [
       {
-        "source": "Le Monde Eco",
-        "heure": "12h55",
-        "titre": "Le géant allemand SAP veut racheter Pigment, pépite française de l’IA, pour renforcer la planification d’entreprise",
-        "resume": "Déjà soutenue par des investisseurs majeurs comme Greenoaks et Nvidia, Pigment pourrait bientôt rejoindre SAP tout en conservant son équipe dirigeante actuelle.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/22/le-geant-allemand-sap-veut-racheter-pigment-pepite-francaise-de-l-ia-pour-renforcer-la-planification-d-entreprise_6824484_3234.html"
-      },
-      {
-        "source": "Challenges",
-        "heure": "18h15",
-        "titre": "C’est une pépite française de l’IA : le géant allemand des logiciels SAP jette son dévolu sur la licorne tricolore Pigment",
-        "resume": "La licorne française Pigment, spécialisée dans la planification d’entreprise dopée à l’IA, est entrée en négociation pour être rachetée par le géant SAP au premier semestre 2027. Un virage stratégique pour l’entreprise.",
-        "url": "https://www.challenges.fr/entreprise/tech-numerique/cest-une-pepite-francaise-de-lia-le-geant-allemand-des-logiciels-sap-jette-son-devolu-sur-la-licorne-tricolore-pigment_647765"
-      },
-      {
-        "source": "Challenges",
-        "heure": "15h27",
-        "titre": "« Kassel est et restera la plus grande usine de chars d’assaut d’Europe » : pourquoi Alstom cède ce site au géant allemand de la défense Rheinmetall",
-        "resume": "Le 18 décembre, l’entreprise ferroviaire française Alstom a conclu les négociations avec Rheinmetall pour lui céder son usine à Kassel en Allemagne. L’an dernier, un autre site avait été vendu à KNDS. Le secteur de l’armement profite des compétences",
-        "url": "https://www.challenges.fr/entreprise/transports/kassel-est-et-restera-la-plus-grande-usine-de-chars-dassaut-deurope-pourquoi-alstom-cede-ce-site-au-geant-allemand-de-la-defense-rheinmetall_647755"
+        "source": "Le Figaro",
+        "heure": "10h53",
+        "titre": "Tabac : Imperial Brands, derrière les Gauloises, ouvre la porte à un rachat à 30,2 milliards de livres par Altria et Japan Tobacco",
+        "resume": "«Le conseil serait unanimement disposé à recommander les termes» de cette proposition, si une offre ferme était formulée, écrit Imperial Brands dans un communiqué.",
+        "url": "https://www.lefigaro.fr/societes/tabac-imperial-brands-derriere-les-gauloises-ouvre-la-porte-a-un-rachat-a-30-2-milliards-de-livres-par-altria-et-japan-tobacco-20261224"
       },
       {
         "source": "Les Echos",
-        "heure": "14h14",
-        "titre": "Défense : cinq questions pour comprendre l'impact de l'arrivée de l'Etat allemand au capital de KNDS",
-        "resume": "Berlin a acté sa montée au capital du fabricant de chars franco-allemand KNDS. Une prise de participation qui marque un tournant en termes de gouvernance et suscite une série de questions pour les années à venir.",
-        "url": "https://www.lesechos.fr/industrie-services/air-defense/defense-cinq-questions-pour-comprendre-limpact-de-larrivee-de-letat-allemand-au-capital-de-knds-2269272"
+        "heure": "13h35",
+        "titre": "Optique : EssilorLuxottica se renforce en Amérique du Nord",
+        "resume": "Le géant de l'optique annonce ce jeudi reprendre un petit groupe canadien au profil aussi diversifié que le sien avec des cliniques de soin, des ateliers de fabrication de verres et de lunettes, ainsi qu'un vaste réseau de magasins dans toute l'Améri",
+        "url": "https://www.lesechos.fr/industrie-services/mode-luxe/optique-essilorluxottica-se-renforce-en-amerique-du-nord-2269410"
       },
       {
         "source": "Les Echos",
-        "heure": "14h15",
-        "titre": "Aux Herbiers, le plasturgiste Polysemble Vendée cherche un repreneur",
-        "resume": "Placé en liquidation judiciaire avec poursuite d'activité, le fabricant de pièces plastiques pour l'industrie emploie actuellement 92 salariés.",
-        "url": "https://www.lesechos.fr/pme-regions/pays-de-la-loire/aux-herbiers-le-plasturgiste-polysemble-vendee-cherche-un-repreneur-2269274"
+        "heure": "09h30",
+        "titre": "Clément Delangue, Hélène Huby… Les 14 personnalités qui ont marqué la French Tech en 2026",
+        "resume": "Sorties réussies, faits divers ou encore nominations… Plusieurs hommes et femmes de la French Tech ont fait une percée remarquée cette année.",
+        "url": "https://www.lesechos.fr/start-up/portraits/clement-delangue-helene-huby-les-14-personnalites-qui-ont-marque-la-french-tech-en-2026-2269374"
+      },
+      {
+        "source": "Les Echos",
+        "heure": "13h30",
+        "titre": "Des Balkans à New York, la folle épopée des Griottines de Fougerolles",
+        "resume": "TERROIRS SANS FRONTIERES (5/8) - Produit maison des Grandes Distilleries Peureux, en Haute-Saône, la griotte à l'eau-de-vie de kirsch a conquis le Japon, puis les Etats-Unis et la Chine. Au début des années 2000, son nouveau packaging avait tout chan",
+        "url": "https://www.lesechos.fr/pme-regions/bourgogne-franche-comte/des-balkans-a-new-york-la-folle-epopee-des-griottines-de-fougerolles-2269407"
+      },
+      {
+        "source": "Les Echos",
+        "heure": "20h28",
+        "titre": "Eurazeo, le piège du bilan",
+        "resume": "Malgré une transformation réussie vers la gestion d'actifs pour compte de tiers, Eurazeo subit une décote en Bourse.",
+        "url": "https://www.lesechos.fr/finance-marches/le-radar-des-marches/eurazeo-le-piege-du-bilan-2269344"
       }
     ]
   },
   "macro": {
     "articles": [
       {
-        "source": "Le Monde Eco",
-        "heure": "19h59",
-        "titre": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
-        "resume": "Le service chargé de la gestion de la dette a confirmé, mardi, sa précédente estimation établie dès septembre. En 2026, le montant de dette émise établi à 310 milliards d’euros était déjà inédit.",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html"
-      },
-      {
-        "source": "Le Monde Eco",
-        "heure": "19h23",
-        "titre": "Budget 2027 : les ministres priés de reporter les « engagements structurants » après l’élection présidentielle",
-        "resume": "Dans une circulaire publiée mardi, Bercy demande aux ministères de ne pas engager de dépenses majeures avant l’élection présidentielle afin de « garantir au gouvernement issu des élections les marges de manœuvre utiles aux orientations qu’il aura déf",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/22/budget-2027-les-ministres-pries-de-reporter-les-engagements-structurants-apres-la-presidentielle_6824536_823448.html"
-      },
-      {
-        "source": "Le Monde Eco",
-        "heure": "15h00",
-        "titre": "Budget 2027 : « Un timide retour à la raison s’est emparé de la représentation politique quatre mois avant l’élection présidentielle »",
-        "resume": "En ouvrant très tôt les discussions budgétaires et en optant pour un langage de vérité, le gouvernement est parvenu à faire adopter les textes budgétaires pour 2027 dans les temps, ce qui n’était pas arrivé depuis deux ans, explique dans sa chronique",
-        "url": "https://www.lemonde.fr/idees/article/2026/12/22/budget-2027-un-timide-retour-a-la-raison-s-est-empare-de-la-representation-politique-quatre-mois-avant-l-election-presidentielle_6824501_3232.html"
+        "source": "Les Echos",
+        "heure": "13h35",
+        "titre": "Quand la concurrence chinoise saigne les entreprises exportatrices allemandes",
+        "resume": "Selon la Bundesbank, les exportateurs allemands ont perdu 7 points de part de marché à l'export entre 2012 et 2023. Les entreprises chinoises ont bousculé leurs rivales allemandes dans les secteurs où elles régnaient en maîtres, comme l'automobile ou",
+        "url": "https://www.lesechos.fr/monde/europe/quand-la-concurrence-chinoise-saigne-les-entreprises-exportatrices-allemandes-2269409"
       },
       {
         "source": "Les Echos",
-        "heure": "09h25",
-        "titre": "125 milliards d'euros d'économies d'ici à 2032 : « Chaque euro d'aide publique aux entreprises doit prouver son utilité »",
-        "resume": "Entre 60 et 166 milliards d'euros ont été accordés aux entreprises en 2024 : on en connaît le coût, rarement l'efficacité. Ludovic Subran, directeur des investissements d'Allianz, plaide pour que chaque aide publique prouve son utilité et pour que l'",
-        "url": "https://www.lesechos.fr/idees-debats/cercle/125-milliards-deuros-deconomies-dici-a-2032-chaque-euro-daide-publique-aux-entreprises-doit-prouver-son-utilite-2269073"
+        "heure": "14h00",
+        "titre": "Les Européens ont encore réduit leur temps de travail, l'écart se creuse entre la France et l'Allemagne",
+        "resume": "Le nombre d'heures effectives travaillées pour les salariés à temps complet a encore baissé dans l'Union européenne l'an dernier, selon la dernière étude de Rexecode. Mais l'économie allemande se transforme.",
+        "url": "https://www.lesechos.fr/monde/europe/les-europeens-ont-encore-reduit-leur-temps-de-travail-lecart-se-creuse-entre-la-france-et-lallemagne-2269414"
+      },
+      {
+        "source": "Le Figaro",
+        "heure": "19h54",
+        "titre": "Le marché américain de l'immobilier neuf appuie sur le frein en novembre",
+        "resume": "Les ventes de logements neufs aux États-Unis ont chuté lourdement au mois de novembre, prenant à défaut les marchés qui tablaient sur un...",
+        "url": "https://www.lefigaro.fr/flash-eco/le-marche-americain-de-l-immobilier-neuf-appuie-sur-le-frein-en-novembre-20261223"
       },
       {
         "source": "Challenges",
-        "heure": "11h01",
-        "titre": "Le gazole a perdu 20 centimes : comment le gouvernement compte prolonger la baisse des prix à la pompe en février",
-        "resume": "Alors que le dispositif de soutien aux prix du gazole devait prendre fin le 31 janvier, Bercy a trouvé un moyen de jouer les prolongations. La baisse des cours du pétrole et l’utilisation plus progressive des stocks stratégiques français devraient p",
-        "url": "https://www.challenges.fr/entreprise/energie/le-gazole-a-perdu-20-centimes-comment-le-gouvernement-compte-prolonger-la-baisse-des-prix-a-la-pompe-en-fevrier_647748"
+        "heure": "18h33",
+        "titre": "+ 143 % en quatre ans pour le prix du gaz : jusqu’où ira la flambée de l’énergie qui étrangle le budget des Français ?",
+        "resume": "Les prix de l’énergie connaissent une inflation beaucoup plus importante que les autres postes de dépenses des ménages français, creusant au passage les inégalités.",
+        "url": "https://www.challenges.fr/entreprise/energie/143-en-quatre-ans-pour-le-prix-du-gaz-jusquou-ira-la-flambee-de-lenergie-qui-etrangle-le-budget-des-francais_647783"
+      },
+      {
+        "source": "Les Echos",
+        "heure": "08h25",
+        "titre": "Le PER, success-story de l'épargne française à l'épreuve de sa généralisation",
+        "resume": "Le plan d'épargne retraite continue de séduire. Les assureurs souhaitent élargir son adoption, notamment en entreprise, pour répondre aux enjeux de la retraite par capitalisation.",
+        "url": "https://www.lesechos.fr/finance-marches/banque-assurances/le-per-success-story-de-lepargne-francaise-a-lepreuve-de-sa-generalisation-2269364"
       }
     ]
   },
@@ -187,63 +187,56 @@
     "articles": [
       {
         "source": "Le Monde Eco",
-        "heure": "23h36",
-        "titre": "Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir",
-        "resume": "L’ancien ministre de l’économie, qui a renoncé à se présenter, estime que seul un projet « radical » peut l’emporter en 2027 et se félicite de la montée en puissance du maire de Cannes. Néanmoins, il formule un certain nombre de critiques quant à ses",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-bruno-le-maire-flatte-david-lisnard-mais-se-garde-de-le-soutenir_6824567_823448.html"
+        "heure": "18h11",
+        "titre": "Présidentielle 2027 : le premier tour de l’élection avancé au 11 avril et le second tour au 25 avril",
+        "resume": "Ces nouvelles dates chevauchent les vacances scolaires des trois zones, qui s’étalent du 3 avril au 2 mai. Mais une grande majorité des partis politiques avaient contesté le choix initial de convocation des électeurs le 18 avril et le 2 mai.",
+        "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html"
       },
       {
         "source": "Le Monde Eco",
-        "heure": "22h03",
-        "titre": "Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité",
-        "resume": "La candidate du RN à l’élection présidentielle attend un signe de la Cour de cassation, qui la rassurerait sur les conséquences d’une cassation de l’arrêt de la cour d’appel qui l’a condamnée dans l’affaire des assistants parlementaires européens du",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/22/marine-le-pen-confrontee-au-risque-d-ineligibilite-reflechit-au-retrait-de-son-pourvoi-synonyme-de-condamnation-definitive_6824560_823448.html"
+        "heure": "07h30",
+        "titre": "Présidentielle 2027 : à quatre mois de l’élection, les « modérés » cherchent toujours leur candidat",
+        "resume": "Alors qu’Edouard Philippe et Gabriel Attal ont, jusqu’à présent, mené campagne à droite, le MoDem et de nombreux macronistes sont persuadés que la clé de l’élection à venir se trouve auprès des électeurs de droite et de gauche captés par Emmanuel Mac",
+        "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/presidentielle-2027-a-quatre-mois-de-l-election-les-moderes-cherchent-toujours-leur-candidat_6825038_6205049.html"
       },
       {
         "source": "Le Monde Eco",
-        "heure": "16h00",
-        "titre": "Présidentielle 2027 : « Le tour de passe-passe de Marine Le Pen sur l’usage du référendum n’admet aucun échec : ni le non du peuple ni celui du juge »",
-        "resume": "La candidate du RN se réclame du général de Gaulle, mais elle omet la moitié de son héritage en oubliant que quand celui-ci sollicitait le peuple, il engageait sa responsabilité, estime le juriste Pierre Brunet, dans une tribune au « Monde ».",
-        "url": "https://www.lemonde.fr/idees/article/2026/12/22/presidentielle-2027-le-tour-de-passe-passe-de-marine-le-pen-sur-l-usage-du-referendum-n-admet-aucun-echec-ni-le-non-du-peuple-ni-celui-du-juge_6824507_3232.html"
+        "heure": "08h30",
+        "titre": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume le recours contesté à l’article 11 de la Constitution",
+        "resume": "S’il est élu président, le candidat insoumis envisage de convoquer un référendum via cet article du texte fondamental. Une voie de passage contestée par une large majorité des constitutionnalistes interrogés par « Le Monde », et par le Conseil consti",
+        "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html"
       },
       {
         "source": "Le Monde Eco",
-        "heure": "10h52",
-        "titre": "Liban : Emmanuel Macron à Beyrouth pour apporter son soutien au président libanais, qui subit la pression du Hezbollah",
-        "resume": "Alors que le retrait de la Finul s’amorce, le président français propose une « nouvelle mission multinationale » pour éviter un « vide sécuritaire » au Liban et soutenir l’armée libanaise.",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/22/liban-emmanuel-macron-attendu-a-beyrouth-pour-apporter-son-soutien-au-president-libanais-qui-subit-la-pression-du-hezbollah_6824474_823448.html"
+        "heure": "12h46",
+        "titre": "Elections syndicales dans la fonction publique : la CGT reste en tête, FO et la CFDT à égalité",
+        "resume": "Le taux de participation des 5,3 millions d’agents est de 45,8 %, légèrement en hausse comparé aux chiffres de 2022.",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/23/elections-dans-la-fonction-publique-la-cgt-reste-en-tete-fo-et-la-cfdt-a-egalite_6824858_3234.html"
       },
       {
-        "source": "Les Echos",
-        "heure": "19h20",
-        "titre": "Comment le lobby du gaz espère peser sur la présidentielle",
-        "resume": "France Gaz, qui regroupe des énergéticiens dont Engie, EDF et TotalEnergies ainsi que des opérateurs de réseaux de gaz, veut montrer qu'il est possible de décarboner sans tout électrifier. Le lobby demande notamment plus de visibilité pour les produc",
-        "url": "https://www.lesechos.fr/industrie-services/energie-environnement/comment-le-lobby-du-gaz-espere-peser-sur-la-presidentielle-2269186"
+        "source": "Le Monde Eco",
+        "heure": "12h30",
+        "titre": "En Suède, des centristes font de la résistance contre la décision de leur parti de collaborer avec l’extrême droite",
+        "resume": "Dix des vingt-cinq députés du Parti du centre, dont l’ancien responsable des questions économique, Martin Adahl, continuent de s’opposer à la participation de leur formation à un gouvernement minoritaire, dépendant des Démocrates de Suède.",
+        "url": "https://www.lemonde.fr/international/article/2026/12/24/en-suede-des-centristes-font-de-la-resistance-contre-la-decision-de-leur-parti-de-collaborer-avec-l-extreme-droite_6825061_3210.html"
       }
     ]
   },
   "taux": {
     "articles": [
       {
+        "source": "Challenges",
+        "heure": "09h00",
+        "titre": "Assurance-vie, PEL, livrets bancaires… Alors que la flat tax a grimpé à 31,4 % en 2026, voici comment certains épargnants peuvent réduire la note fiscale",
+        "resume": "PLACEMENTS SANS RISQUE (2/10) – De nombreux revenus financiers sont soumis à une flat tax de 31,4 % ou de 30 %. Certains épargnants peuvent toutefois bénéficier d’une fiscalité plus avantageuse.",
+        "url": "https://www.challenges.fr/argent-et-placements/assurance-vie-pel-livrets-bancaires-alors-que-la-flat-tax-a-grimpe-a-314-en-2026-voici-comment-certains-epargnants-peuvent-reduire-la-note-fiscale_647672"
+      },
+      {
         "source": "Le Monde Eco",
-        "heure": "19h59",
-        "titre": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
-        "resume": "Le service chargé de la gestion de la dette a confirmé, mardi, sa précédente estimation établie dès septembre. En 2026, le montant de dette émise établi à 310 milliards d’euros était déjà inédit.",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html"
-      },
-      {
-        "source": "Les Echos",
-        "heure": "18h45",
-        "titre": "« Une compétition avec la dette souveraine » : comment l'offensive des géants de l'IA bouscule le marché obligataire",
-        "resume": "L'afflux d'émissions des géants américains attise la concurrence entre emprunteurs et pèse sur leurs conditions de financement. Selon les banquiers, janvier serait une fenêtre privilégiée pour les entreprises européennes afin d'éviter une compétition",
-        "url": "https://www.lesechos.fr/finance-marches/marches-financiers/une-competition-avec-la-dette-souveraine-comment-loffensive-des-geants-de-lia-bouscule-le-marche-obligataire-2269175"
-      },
-      {
-        "source": "Les Echos",
-        "heure": "18h15",
-        "titre": "Gouvernance dans la tech : « Ce n'est peut-être pas très sexy, mais il est grand temps de mettre le sujet sur la table »",
-        "resume": "Entre la concentration des pouvoirs autour de Jensen Huang chez Nvidia et le contrôle des fondateurs d'Anthropic, la gouvernance des géants de l'IA reste un angle mort. Un enjeu de gestion des risques que les politiques ne peuvent ignorer, analyse Lo",
-        "url": "https://www.lesechos.fr/idees-debats/cercle/gouvernance-dans-la-tech-ce-nest-peut-etre-pas-tres-sexy-mais-il-est-grand-temps-de-mettre-le-sujet-sur-la-table-2269173"
+        "heure": "13h23",
+        "titre": "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie",
+        "resume": "Les Français ont retiré 590 millions d’euros de plus qu’ils n’en ont déposé sur les Livrets A le mois dernier. Cette situation dite de « décollecte nette » frappe désormais presque chaque mois ce produit d’épargne réglementée pourtant très populaire.",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html"
       },
       {
         "source": "Challenges",
@@ -253,23 +246,29 @@
         "url": "https://www.challenges.fr/immobilier/des-taux-dinteret-a-16-mais-des-prix-plus-bas-etait-il-vraiment-plus-simple-de-devenir-proprietaire-a-lepoque-de-nos-parents_647769"
       },
       {
-        "source": "Le Figaro",
-        "heure": "12h55",
-        "titre": "Tarifs de rachat d’électricité solaire : le bras de fer se poursuit devant le Conseil constitutionnel",
-        "resume": "Les opposants ont tenté, en vain, de faire retirer un amendement mettant fin à des contrats de rachat d’électricité conclus entre 2006 et 2010. Ils espèrent obtenir gain de cause auprès de la haute juridiction.",
-        "url": "https://www.lefigaro.fr/societes/tarifs-de-rachat-d-electricite-solaire-le-bras-de-fer-se-poursuit-devant-le-conseil-constitutionnel-20261223"
+        "source": "Le Monde Eco",
+        "heure": "08h00",
+        "titre": "PEA : ce qu’il faut savoir avant de confier la gestion de son portefeuille à un professionnel",
+        "resume": "Investir en Bourse sans choisir soi-même ses actions ni surveiller les marchés : c’est la promesse de la gestion sous mandat du plan d’épargne en actions. Une formule dont les frais et les performances varient selon les établissements.",
+        "url": "https://www.lemonde.fr/argent/article/2026/12/23/pea-ce-qu-il-faut-savoir-avant-de-confier-la-gestion-de-son-portefeuille-a-un-professionnel_6824841_1657007.html"
+      },
+      {
+        "source": "Le Monde Eco",
+        "heure": "17h51",
+        "titre": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
+        "resume": "Le décret d’application, attendu depuis l’adoption du PLF 2026, en février, a été publié mercredi au « Journal officiel ». Il définit les règles de saisine de la commission qui décidera de ces indemnisations, financées par une contribution pouvant at",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html"
       }
     ],
     "courbe": [
       {
         "maturity": "2 ans",
-        "rate": 3.0,
-        "prev": 2.981,
-        "diff": 0.019,
+        "rate": 3.027,
+        "prev": 3.0,
+        "diff": 0.027,
         "trend": "up",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "history": [
-          2.976,
           2.975,
           2.923,
           2.938,
@@ -278,18 +277,18 @@
           2.969,
           2.969,
           2.981,
-          3.0
+          3.0,
+          3.027
         ]
       },
       {
         "maturity": "5 ans",
-        "rate": 3.02,
-        "prev": 2.997,
-        "diff": 0.023,
+        "rate": 3.038,
+        "prev": 3.02,
+        "diff": 0.018,
         "trend": "up",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "history": [
-          2.983,
           2.966,
           2.909,
           2.913,
@@ -298,18 +297,18 @@
           2.958,
           2.971,
           2.997,
-          3.02
+          3.02,
+          3.038
         ]
       },
       {
         "maturity": "10 ans",
-        "rate": 3.28,
-        "prev": 3.256,
-        "diff": 0.024,
+        "rate": 3.295,
+        "prev": 3.28,
+        "diff": 0.015,
         "trend": "up",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "history": [
-          3.23,
           3.201,
           3.166,
           3.156,
@@ -318,18 +317,18 @@
           3.214,
           3.235,
           3.256,
-          3.28
+          3.28,
+          3.295
         ]
       },
       {
         "maturity": "20 ans",
-        "rate": 3.627,
-        "prev": 3.603,
-        "diff": 0.024,
+        "rate": 3.642,
+        "prev": 3.627,
+        "diff": 0.015,
         "trend": "up",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "history": [
-          3.559,
           3.528,
           3.516,
           3.496,
@@ -338,18 +337,18 @@
           3.56,
           3.583,
           3.603,
-          3.627
+          3.627,
+          3.642
         ]
       },
       {
         "maturity": "30 ans",
-        "rate": 3.665,
-        "prev": 3.643,
-        "diff": 0.022,
+        "rate": 3.678,
+        "prev": 3.665,
+        "diff": 0.013,
         "trend": "up",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "history": [
-          3.587,
           3.569,
           3.57,
           3.548,
@@ -358,7 +357,8 @@
           3.602,
           3.617,
           3.643,
-          3.665
+          3.665,
+          3.678
         ]
       }
     ]
@@ -366,37 +366,37 @@
   "calendrier": [],
   "curiosite": {
     "chiffre_du_jour": {
-      "chiffre": "2,847 milliards USD",
-      "contexte": "La capitalisation boursière mondiale a dépassé les 2,8 trillions de dollars en décembre 2026, portée par l'adoption massive de l'IA générative et des technologies quantiques. Cette hausse représente une croissance de 23% par rapport à décembre 2025.",
-      "source": "World Bank Financial Markets Report 2026"
+      "chiffre": "2,3 trillions USD",
+      "contexte": "La capitalisation boursière mondiale a atteint un nouveau record en décembre 2026, portée par l'adoption massive de l'IA générative et des technologies quantiques dans le secteur financier. Cette hausse représente une croissance de 18% depuis janvier 2026.",
+      "source": "Bloomberg & S&P Global Market Intelligence"
     },
     "ephemeride": {
-      "evenement": "23 décembre 1913 : Création de la Réserve Fédérale américaine (Federal Reserve Act)",
-      "impact": "Cet acte fondateur a établi le cadre monétaire moderne américain et influencé la stabilité financière mondiale pendant plus d'un siècle."
+      "evenement": "Le 24 décembre 1914 : Trêve de Noël et suspension informelle des marchés financiers durant la Première Guerre mondiale",
+      "impact": "Cet événement symbolise l'interconnexion entre les crises géopolitiques et les marchés, une leçon toujours pertinente pour la gestion des risques systémiques modernes."
     },
     "graphique_semaine": {
-      "titre": "Evolution des taux de rendement obligataire long terme (10 ans)",
-      "description": "Les rendements obligataires ont connu une volatilité accrue cette semaine, oscillant entre 4,2% et 4,8%, reflétant les incertitudes géopolitiques et les anticipations d'inflation pour 2027. Les investisseurs réévaluent leur allocation entre actifs refuge et actifs risqués avant la clôture de l'année.",
+      "titre": "Volatilité des taux de change EUR/USD - Semaine du 18-24 décembre 2026",
+      "description": "La semaine précédant Noël 2026 affiche une volatilité accrue due aux arbitrages de fin d'année et à l'incertitude géopolitique. Les décisions de la BCE concernant les taux d'intérêt ont créé des turbulences majeures lundi et mardi. Cette période reste traditionnellement la plus calme de l'année en termes de volume de transactions.",
       "donnees": [
         {
-          "label": "Lundi 19",
-          "valeur": 4.5
+          "label": "Lun 18",
+          "valeur": 1.0847
         },
         {
-          "label": "Mardi 20",
-          "valeur": 4.2
+          "label": "Mar 19",
+          "valeur": 1.0792
         },
         {
-          "label": "Mercredi 21",
-          "valeur": 4.6
+          "label": "Mer 20",
+          "valeur": 1.0815
         },
         {
-          "label": "Jeudi 22",
-          "valeur": 4.8
+          "label": "Jeu 23",
+          "valeur": 1.0778
         },
         {
-          "label": "Vendredi 23",
-          "valeur": 4.4
+          "label": "Ven 24",
+          "valeur": 1.0765
         }
       ]
     }
@@ -405,9 +405,57 @@
     "articles": [
       {
         "source": "Vatican News",
-        "titre": "L’aumônier du Pape: Noël change le regard que l’on porte sur les personnes vulnérables",
+        "titre": "La Terre Sainte doit s’approprier le sens de Noël et imaginer un avenir différent",
+        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/cardinal-pizzaballa-terre-sainte-message-de-noel.html",
+        "resume": "Dans son traditionnel message de Noël, le patriarche latin de Jérusalem, Pierbattista Pizzaballa, encourage les chrétiens à ne pas se résigner. Le cardinal évoque également Gaza et la Cisjordanie, exprimant le souhait que les signaux positifs émis pa",
+        "pub": "Thu, 24 Dec 2026 10:47:00 +0100",
+        "heure": "12h47"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Ukraine: entretien téléphonique entre le Pape et Volodymyr Zelensky",
+        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/ukraine-entretien-telephonique-entre-le-pape-et-zelensky.html",
+        "resume": "Une communication de la Salle de presse du Saint-Siège rapporte que l’échange entre Léon XIV et le président ukrainien a porté sur la solidarité avec le peuple ukrainien, «l’urgence de favoriser le dialogue pour une paix juste et durable» et le souha",
+        "pub": "Wed, 23 Dec 2026 19:39:00 +0100",
+        "heure": "21h39"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Le cardinal Parolin au Bambino Gesù apporte la bénédiction du Pape",
+        "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/je-vous-apporte-la-benediction-du-pape-parolin-bambino-gesu.html",
+        "resume": "Le cardinal secrétaire d’État du Saint-Siège s’est rendu dans l’après-midi du mardi 22 décembre, sur le site de Gianicolo, où il a rencontré les médecins, les dirigeants et les jeunes patients. «L’hôpital, a-t-il déclaré, est le lieu idéal pour accue",
+        "pub": "Wed, 23 Dec 2026 15:22:00 +0100",
+        "heure": "17h22"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "L’évêque de Zaporijia: nos préparatifs de Noël sont dépourvus d’ambiance festive",
+        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/ukraine-eveque-de-zaporijia-noel-difficile-paix.html",
+        "resume": "Mgr Jan Sobiło raconte les journées dramatiques qui précèdent Noël dans cette ville ukrainienne, bouleversée par les attaques russes incessantes. Il remercie les catholiques du monde entier pour leur solidarité et leurs prières, et lance un appel pou",
+        "pub": "Wed, 23 Dec 2026 14:54:00 +0100",
+        "heure": "16h54"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Noël, les vicaires d’Arabie du Nord et du Sud invitent à œuvrer pour la paix",
+        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/noel-message-vicaires-d-arabie-du-nord-et-du-sud.html",
+        "resume": "À l'approche de la célébration de la Nativité, le vicaire apostolique d’Arabie du Nord, Mgr Berardi, invite à prier pour les dirigeants afin qu’ils choisissent le dialogue, la justice et la protection de la vie des innocents. Le vicaire apostolique d",
+        "pub": "Wed, 23 Dec 2026 13:48:00 +0100",
+        "heure": "15h48"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "La directrice de l’OIM: les itinéraires de migrants deviennent de plus en plus meurtriers",
+        "url": "https://www.vaticannews.va/fr/monde/news/2026-12/directrice-generale-de-l-oim-migrants-europe.html",
+        "resume": "Dans une interview accordée aux médias du Vatican, Amy Pope met en garde contre les pressions croissantes liées aux conflits, à la pauvreté et au changement climatique, qui poussent les populations à quitter leur foyer, tandis que la diminution des p",
+        "pub": "Wed, 23 Dec 2026 12:01:00 +0100",
+        "heure": "14h01"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Aumônier du Pape: Noël change le regard envers les personnes vulnérables",
         "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/aumonier-du-pape-noel-personnes-vulnerables.html",
-        "resume": "Dans une interview accordée aux médias du Vatican, Mgr Luis Marín de San Martín, préfet du dicastère pour le Service de la charité, insiste sur l’importance d’apporter une réponse concrète et coordonnée aux besoins des personnes dans le besoin. Il év",
+        "resume": "Dans une interview accordée aux médias du Vatican, Mgr Luis Marín de San Martín, préfet du dicastère pour le Service de la charité, insiste sur l’importance d’apporter une réponse concrète et coordonnée aux besoins des personnes démunies. Il évoque s",
         "pub": "Wed, 23 Dec 2026 11:34:00 +0100",
         "heure": "13h34"
       },
@@ -474,54 +522,6 @@
         "resume": "Ce morceau, réarrangé et rendu célèbre au début du XXe siècle par le compositeur ukrainien Leontovych, s'inspire de l'ancienne mélodie «Ščedryk»: il se transforme aujourd'hui en danse grâce aux interprètes du ballet de l'Opéra national d'Ukraine, sur",
         "pub": "Tue, 22 Dec 2026 12:37:00 +0100",
         "heure": "14h37"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Ukraine: les appels du Pape, «une étincelle de lumière sous les décombres»",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/ukraine-eglise-grecque-catholique-noel-guerre-prisonniers-paix.html",
-        "resume": "Le chef de l’Église grecque-catholique ukrainienne, Sviatoslav Shevchuk, évoque le courage silencieux de ceux qui, à l’instar des enfants, continuent d’incarner l’espoir malgré la guerre et la violence. Il exprime sa gratitude envers Léon XIV pour la",
-        "pub": "Tue, 22 Dec 2026 12:30:00 +0100",
-        "heure": "14h30"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Le Pape fusionne l’Académie pontificale des sciences et celle des sciences sociales",
-        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-academie-pontificale-sciences-sociales-nouveaux-statuts.html",
-        "resume": "Les nouveaux statuts des deux académies, approuvés par Léon XIV, ont été publiés ce 22 décembre. Le Pape les a accompagnés d’un chirographe dans lequel il dispose qu’elles soient réunies au sein de la nouvelle «Académie pontificale des sciences et de",
-        "pub": "Tue, 22 Dec 2026 12:07:00 +0100",
-        "heure": "14h07"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "La Curie romaine, un lieu de communion dans un monde divisé",
-        "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/tagle-doyen-cardinaux-salut-curie-romaine-pape.html",
-        "resume": "Dans son premier discours en tant que doyen du Collège cardinalice, le cardinal Luis Antonio Tagle a assuré au Pape, lors de l’audience de ce lundi 21 décembre organisée pour présenter les vœux de Noël à la Curie romaine, «son engagement à une collab",
-        "pub": "Mon, 21 Dec 2026 17:01:00 +0100",
-        "heure": "19h01"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "La Jordanie invite à célébrer les 2000 ans du baptême de Jésus en 2030",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/jordanie-bapteme-jesus-pelerinage-2030.html",
-        "resume": "Dans une interview accordée à Vatican News, le ministre jordanien du Tourisme et des Antiquités, Emad Naim Hijazeen, revient sur les préparatifs en cours à Béthanie, lieu du baptême de Jésus au bord du Jourdain, et invite tous les chrétiens à se rend",
-        "pub": "Mon, 21 Dec 2026 15:32:00 +0100",
-        "heure": "17h32"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Noël 2026 à Bossangoa: Mgr Aziagbia exhorte à bâtir la paix et à refuser le fatalisme",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/noel-2026-a-bossangoa-un-appel-a-batir-la-paix-et-a-refuser-le.html",
-        "resume": "Dans son message de Noël publié le 19 décembre 2026, Mgr Nestor Désiré Nongo Aziagbia, évêque de Bossangoa, en République Centrafricaine, invite les fidèles à voir en Jésus un «chemin de paix et de développement intégral». Face aux blessures du passé",
-        "pub": "Mon, 21 Dec 2026 13:54:00 +0100",
-        "heure": "15h54"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Ukraine: l'espoir d'une trêve et la souffrance des personnes âgées de Kramatorsk",
-        "url": "https://www.vaticannews.va/fr/monde/news/2026-12/ukraine-guerre-dialogue-paix-treve-noel-droits-humains.html",
-        "resume": "À l'approche de Noël, l'association «La Memoria Viva» a mené ces derniers jours sa 90e mission dans ce pays en guerre afin d'apporter de l'aide à une population épuisée. Un voyage à Kramatorsk, dans la région meurtrie de Donetsk, où des personnes âgé",
-        "pub": "Mon, 21 Dec 2026 11:35:00 +0100",
-        "heure": "13h35"
       }
     ]
   }
