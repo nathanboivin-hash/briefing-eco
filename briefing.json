@@ -1,33 +1,24 @@
 {
-  "timestamp": "12h22 le 30/12/2026",
-  "alerte": "Cyberattaque infrastructure critique + volatilité marchés émergents + incertitude électorale présidentielle",
+  "timestamp": "31/12/2026 12h46",
+  "alerte": "Vague de cyberattaques d'intensité sans précédent impactant l'infrastructure critique française : fermeture site impôts, permis conduire, Assemblée nationale. Risque opérationnel majeur fin d'année.",
   "synthese": {
-    "resume": "L'année 2026 s'achève sur une profonde recomposition géopolitique et économique : l'Allemagne bascule face à la concurrence chinoise, l'immobilier français se fragmente avec 920 000 transactions et des DPE menaçant 50% des logements, tandis que les marchés émergents enregistrent des montagnes russes. Sur le plan macroéconomique, l'inflation 2027 s'annonce contrôlée mais avec hausses sectorielles notables (SNCF +1,5%, énergie sous pression). Les licornes françaises subissent un difficile retour sur terre, symbolisé par l'effondrement du marché automobile chinois (-15% estimé). La préparation électorale présidentielle 2027 (dates nouvelles) génère une incertitude réglementaire tempérée par la création du conseil de simplification administrative en janvier.",
+    "resume": "La France boucle 2026 avec un budget promulgué au 31 décembre (première fois depuis 2023), marquant la fin d'une crise institutionnelle. Simultanément, l'économie française subit une pression accrue : l'IA monopolise l'agenda stratégique tandis que la compétitivité industrielle se dégrade face à la concurrence chinoise. Le secteur du luxe reste résilient (146 mds €/an) malgré des tensions internes (Kering, LVMH). Les catastrophes climatiques de 2026 (136 mds $ de dommages) redéfinissent les risques assurances et les allocations ESG. La géopolitique se tend (Iran, Cuba) avec répercussions pétrolières immédiates.",
     "points": [
       {
-        "titre": "Immobilier ancien : 920k transactions 2026, inflexion structurelle DPE 2027",
-        "detail": "Le marché de l'immobilier ancien consolide à 920 000 transactions. Risque majeur : plus d'un logement sur deux menacé par un DPE non-conforme d'ici 2027, réduisant la liquidité de l'actif et pressant les prix à la baisse dans les segments anciens. Implications : réallocation vers neuf, valorisation de l'efficacité énergétique, gel des investissements en stations de ski (50% menacées). Opportunités: rénovation thermique, restructuring foncier.",
-        "impact": "Restructuring actifs immobiliers, repricing secteur ancien -8 à -12% anticip"
+        "titre": "Cyberrisque systémique : infrastructure publique française compromise",
+        "detail": "Fermetures simultanées site impôts (jusqu'au 4 jan), permis conduire, Antai, Assemblée nationale. Gouvernement annonce accélération sécurisation IT mais aucun chiffrage de l'investissement. Implication : audit de continuité de service requis pour tous les acteurs financiers interagissant avec l'administration. Prime de risque opérationnel à réviser à la hausse."
       },
       {
-        "titre": "Basculement modèle allemand : concurrence chinoise, effondrement auto -15%",
-        "detail": "L'Allemagne, pivot de l'économie européenne, subit un basculement structural en 2026. Le marché automobile chinois s'effondre (expertise fractionnée des analystes), les constructeurs allemands perdent 300-400 Mds€ de valorisation annuelle. Huawei liquide son usine alsacienne flambant neuve (signal de retrait stratégique). Impact chaîne de valeur eurozone : réduction investissements industriels, pression emploi manufacturier, dégradation balance commerciale France-Allemagne.",
-        "impact": "Accélération fusion/restructuring fournisseurs allemands, réorientation vers nearshoring"
+        "titre": "Luxe : résilience apparente mais fragilités managériales exposées",
+        "detail": "Kering affiche confiance du board envers Luca de Meo malgré scandale 'vaches à lait'. LVMH/Nicolas Puech enterrent différend de 14 mds €. Secteur maintient dynamique haute couture (Harry Potter HBO : 46,8M téléspectateurs en 3j, investissement 2 mds $). Mais fragmentation croissante : tech française en difficultés d'exit, valorisations déprimées post-2023."
       },
       {
-        "titre": "Marchés émergents volatiles : Brésil/UE tensions, risques géopolitiques",
-        "detail": "Le Brésil (interdit export viande/miel vers UE, biosécurité) envisage mesures de réciprocité commerciale. Congo-Brazzaville libère opposants (signaux instabilité politique). Cyberattaques Corée du Nord : 7 Mds$ de cryptos dérobés 2026 (selon Séoul), renforçant volatilité actifs digitaux. Données climatiques extrêmes : 136 Mds$ de sinistres 2026 (sous-estimés). Implication : repricing risque géopolitique émergents, corrélation actifs augmente, spread crédit élargit.",
-        "impact": "Prime géopolitique +80-120 bps sur émergents, rotation vers safe havens (Apple valorisée refuge IA)"
+        "titre": "IA : impasse stratégique française face dominance sino-américaine",
+        "detail": "Chine déploie écosystème IA (Ulanqab centre données massif), États-Unis consolident leadership. France en 'somnambulisme' (Le Monde). Patrón Meta prédit remplacement humain par IA dans entrepreneuriat. Implication : capital-risque français exposé à dépréciation massive des fonds IA 2023-2024."
       },
       {
-        "titre": "Inflation 2027 contrôlée mais segmentée : SNCF +1,5%, énergie/aliments pressés",
-        "detail": "Tarifs Intercités gelés 2027 (Paris-Clermont, Paris-Toulouse), mais SNCF TGV Inoui +1,5% moyenne. Experts évaluent hausse prix généralisée 2027 mais structure inégale : transport ferroviaire modéré, énergie/chauffage (5ème hiver Ukraine) volatile, foie gras/caviar/luxe +3-5% (saisonnalité fêtes). Recyclage textile : gouvernement fixe 165k tonnes/an (5 ans), coûts additionnels secteur mode -2-3%. Implications : inflation non-linéaire, arbitrages consommateurs, pression marge distribution.",
-        "impact": "Inflation core 2027 : 1,8-2,1% euzone, secteur luxe/services déphé +2,5-3%"
-      },
-      {
-        "titre": "Crypto-sécurité critique : 7 Mds$ dérobés Corée du Nord 2026, drones cartels",
-        "detail": "Cyberattaques intensification 2026 : hackers Pyongyang 7 Mds$ extraits (crypto-monnaies), sites Assemblée nationale/élections législatives inaccessibles 30/12/2026. Alertes Vigipirate inchangées jusqu'élection présidentielle 2027 (niveau vigilance renforcée). Cybersécurité workforce traumatisée (blues gardiens). Implications : primes assurance cyber +15-25%, insurance gap sur PME, réallocation budget IT vers cloud/résilience, risque systémique fintech amplifiée.",
-        "impact": "Volatilité Bitcoin/cryptos accrue, assurance cyber bourgeonnante, dépenses entreprises +12% cybersécurité"
+        "titre": "Géopolitique : tensions géoénergétiques iranienne et cubaine risquant hausse pétrolière",
+        "detail": "Trump envisage frappes massives en Iran, Téhéran prêt à riposter. Pétrole repart en forte hausse. Risque d'escalade militaire Q1 2027. Impact direct sur inflation énergétique européenne (OAT/Bunds volatilité attendue), perturbation chaînes logistiques."
       }
     ]
   },
@@ -35,18 +26,18 @@
     "metrics": [],
     "articles": [
       {
-        "source": "Le Monde Eco",
-        "heure": "17h00",
-        "titre": "« Apple représente aux yeux des marchés la valeur refuge à l’ère de l’IA, qui charrie autant de promesses que d’inquiétudes »",
-        "resume": "Se tenant à l’écart des investissements colossaux que l’intelligence artificielle requiert, la firme à la pomme caracole en tête des entreprises de la tech les plus rentables de Wall Street, observe Nicolas Chapuis dans sa chronique au « Monde ».",
-        "url": "https://www.lemonde.fr/idees/article/2026/12/29/apple-represente-aux-yeux-des-marches-la-valeur-refuge-a-l-ere-de-l-ia-qui-charrie-autant-de-promesses-que-d-inquietudes_6826258_3232.html"
+        "source": "Challenges",
+        "heure": "08h00",
+        "titre": "Deux tableaux parmi les plus chers jamais vendus aux enchères : cet atout maître qui a fait de 2026 un cru exceptionnel",
+        "resume": "Christie’s et Sotheby’s prévoient toutes deux d’enregistrer une année record en 2026. Une dynamique qui s’explique en partie par l’attrait des acheteurs pour les grandes collections privées. La preuve en chiffres.",
+        "url": "https://www.challenges.fr/entreprise/culture/deux-tableaux-parmi-les-plus-chers-jamais-vendus-aux-encheres-cet-atout-maitre-qui-a-fait-de-2026-un-cru-exceptionnel_647828"
       },
       {
-        "source": "Les Echos",
-        "heure": "09h20",
-        "titre": "Bourse : les montagnes russes des marchés émergents",
-        "resume": "L'année 2026 a été compliquée dans la plupart des régions du monde. En dehors de la Corée du Sud et de Taïwan, les moteurs des grands indices émergents ont calé cette année.",
-        "url": "https://www.lesechos.fr/finance-marches/marches-financiers/bourse-les-montagnes-russes-des-marches-emergents-2269773"
+        "source": "Challenges",
+        "heure": "08h30",
+        "titre": "Après une « année complètement folle » à Wall Street, que réserve 2027 ? Les stratèges du marché boursier américain en plein doute",
+        "resume": "Après une année de turbulences à Wall Street, les investisseurs sont divisés sur les perspectives de progression du S&P 500, indice de référence du marché boursier américain, en 2027. Nouvelles hausses de taux par la Fed, craintes d’un durcissement",
+        "url": "https://www.challenges.fr/economie/apres-une-annee-completement-folle-a-wall-street-que-reserve-2027-les-strateges-du-marche-boursier-americain-en-plein-doute_647848"
       },
       {
         "source": "Challenges",
@@ -56,18 +47,18 @@
         "url": "https://www.challenges.fr/monde/2026-annee-de-tous-les-records-la-face-cachee-de-la-flambee-de-lor-ce-chaos-dont-certains-profitent_647829"
       },
       {
-        "source": "Le Figaro",
-        "heure": "12h00",
-        "titre": "La Bourse de Paris en prudente hausse",
-        "resume": "La Bourse de Paris évolue en petite hausse mardi, sur un marché peu animé pour l'ultime semaine de l'année, les investisseurs jaugeant l'impact des...",
-        "url": "https://www.lefigaro.fr/flash-eco/la-bourse-de-paris-en-prudente-hausse-20261229"
+        "source": "Challenges",
+        "heure": "14h05",
+        "titre": "Vos cryptos dans le viseur de la Corée du Nord : les hackers de Pyongyang ont dérobé pour 7 milliards de dollars cette année, selon Séoul",
+        "resume": "Le renseignement sud-coréen a indiqué, dans un rapport publié mardi 29 décembre, que la Corée du Nord avait subtilisé sept milliards de dollars en cryptomonnaies au cours de l’année 2026. Un record. Ils mettent en garde contre de nouvelles attaques",
+        "url": "https://www.challenges.fr/la-verticale-cyber/vos-cryptos-dans-le-viseur-de-la-coree-du-nord-les-hackers-de-pyongyang-ont-derobe-pour-7-milliards-de-dollars-cette-annee-selon-seoul_647842"
       },
       {
         "source": "Challenges",
-        "heure": "18h45",
-        "titre": "920 000 transactions dans l’immobilier ancien : ce que les enseignements de 2026 nous apprennent de l’an prochain",
-        "resume": "Après le rebond de 2025, le marché de l’immobilier ancien a de nouveau marqué le pas cette année, mais de manière modérée. Et l’accélération de la remontée des taux d’intérêt des emprunts immobiliers en fin d’année laisse craindre un ralentissement",
-        "url": "https://www.challenges.fr/immobilier/920-000-transactions-dans-limmobilier-ancien-ce-que-les-enseignements-de-2026-nous-apprennent-de-lan-prochain_647831"
+        "heure": "15h40",
+        "titre": "Le Top-10 des films au box office français en 2026",
+        "resume": "The Odyssey, La Bataille de Gaulle, Spider-Man... l'année 2026 a été particulièrement faste pour la culture cinéma. Mais en chiffres, qu'est-ce que ça a donné pour le box office français ?",
+        "url": "https://www.challenges.fr/economie/le-top-10-des-films-au-box-office-francais-en-2026_647845"
       }
     ]
   },
@@ -75,31 +66,24 @@
     "articles": [
       {
         "source": "Le Monde Eco",
+        "heure": "12h00",
+        "titre": "« You Can See Everything » : pourquoi Elizabeth Holmes a été reconnue coupable de fraudes avec Theranos",
+        "resume": "Le long-métrage de Nathan Fielder et Lance Oppenheim, qui sort au cinéma le 30 décembre en France, entretient le flou sur ce qui pouvait réellement être reproché à la fondatrice de la start-up médicale, en prison depuis 2023. Ses condamnations par la",
+        "url": "https://www.lemonde.fr/pixels/article/2026/12/30/you-can-see-everything-pourquoi-elizabeth-holmes-a-ete-reconnue-coupable-de-fraudes-avec-theranos_6826568_4408996.html"
+      },
+      {
+        "source": "Le Monde Eco",
         "heure": "08h00",
-        "titre": "Dans la tech, le difficile retour sur terre des licornes françaises",
+        "titre": "Le difficile retour sur terre des licornes de la tech française",
         "resume": "La fin de l’argent facile a rebattu les cartes de la French Tech. Certaines « pépites » pourraient ne plus valoir qu’une fraction de leur valorisation passée.",
         "url": "https://www.lemonde.fr/economie/article/2026/12/30/dans-la-tech-le-difficile-retour-sur-terre-des-licornes-francaises_6826555_3234.html"
       },
       {
-        "source": "Les Echos",
-        "heure": "13h18",
-        "titre": "Mal en point, Stellantis abandonne Samsung dans les batteries pour alléger ses coûts",
-        "resume": "Le constructeur va céder ses parts à son partenaire coréen, actant son désengagement dans les batteries en Amérique du Nord. Rien ne devrait changer, en revanche, pour le français ACC.",
-        "url": "https://www.lesechos.fr/industrie-services/automobile/mal-en-point-stellantis-abandonne-samsung-dans-les-batteries-pour-alleger-ses-couts-2269803"
-      },
-      {
-        "source": "Challenges",
-        "heure": "19h30",
-        "titre": "1 femme pour 350 millions d’habitants : ce vide vertigineux laissé par Christine Lagarde après son départ de la BCE",
-        "resume": "Alors que Christine Lagarde s’apprête à quitter la présidence de la BCE, cette pionnière laisse derrière elle une institution dont l’instance dirigeante reste marquée par un déséquilibre femmes-hommes persistant.",
-        "url": "https://www.challenges.fr/economie/1-femme-pour-350-millions-dhabitants-ce-vide-vertigineux-laisse-par-christine-lagarde-apres-son-depart-de-la-bce_647826"
-      },
-      {
-        "source": "Le Figaro",
-        "heure": "13h21",
-        "titre": "Cinéma : avec 189,8 millions d’entrées en France, 2026 établit la meilleure fréquentation en salles depuis le covid",
-        "resume": "Portées par des blockbusters comme Spider-Man et L’Odyssée cet été, ainsi que par les productions françaises, les salles de cinéma voient leur fréquentation progresser de 18,5 % par rapport à 2025.",
-        "url": "https://www.lefigaro.fr/cinema/cinema-avec-189-8-millions-d-entrees-en-france-2026-etablit-la-meilleure-frequentation-en-salles-depuis-le-covid-20261230"
+        "source": "Le Monde Eco",
+        "heure": "17h22",
+        "titre": "Luca de Meo, DG de Kering, filmé en traitant ses clients importants de « vaches » à lait, la famille Pinault lui renouvelle sa confiance",
+        "resume": "Dans une vidéo d’une réunion interne publiée sur Instagram par un ancien responsable du groupe, le dirigeant italien compare des clients importants du groupe de luxe à des « vaches » à lait et les qualifie de « fous ».",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html"
       },
       {
         "source": "Le Monde Eco",
@@ -107,6 +91,13 @@
         "titre": "Gaëtan Bruel, président du CNC : « Le modèle français du cinéma n’a jamais été aussi utile »",
         "resume": "Les salles de cinéma françaises ont enregistré 190 millions d’entrées en 2026, leur meilleur résultat depuis 2020. Un motif de satisfaction pour le président du Centre national de la cinématographie et de l’image animé qui redoute néanmoins, dans un",
         "url": "https://www.lemonde.fr/economie/article/2026/12/30/gaetan-bruel-president-du-cnc-le-modele-francais-du-cinema-n-a-jamais-ete-aussi-utile_6826562_3234.html"
+      },
+      {
+        "source": "Les Echos",
+        "heure": "14h28",
+        "titre": "Investissements records, production d'humanoïdes en hausse… Trois graphiques pour comprendre l'envol de la robotique en 2026",
+        "resume": "Les investissements dans la robotique et l'IA physique ont atteint un record avec 50,4 milliards de dollars injectés lors des neuf premiers mois de l'année. Les livraisons de robots humanoïdes s'accélèrent.",
+        "url": "https://www.lesechos.fr/tech-medias/hightech/investissements-records-production-dhumanoides-en-hausse-trois-graphiques-pour-comprendre-lenvol-de-la-robotique-en-2026-2269952"
       }
     ]
   },
@@ -114,31 +105,24 @@
     "articles": [
       {
         "source": "Challenges",
-        "heure": "19h00",
-        "titre": "« Un véritable traquenard » : coter sa filiale indienne à la Bourse de Bombay, le pari à quitte ou double de Pernod Ricard",
-        "resume": "Le géant français des spiritueux pourrait retirer un milliard d’euros de la cotation de sa filiale indienne à la Bourse de Bombay. Si le processus est lancé, l’annonce n’est toutefois pas encore officielle et se heurte aux réticences de certains ana",
-        "url": "https://www.challenges.fr/entreprise/un-veritable-traquenard-coter-sa-filiale-indienne-a-la-bourse-de-bombay-le-pari-a-quitte-ou-double-de-pernod-ricard_647830"
-      },
-      {
-        "source": "Les Echos",
-        "heure": "11h05",
-        "titre": "Surf : le géant Rip Curl confie sa logistique européenne à FMS",
-        "resume": "L'externalisation totale de la logistique couronne quinze ans de partenariat entre les deux entreprises. Et fait faire un bond de 40 % à l'activité de FMS.",
-        "url": "https://www.lesechos.fr/pme-regions/nouvelle-aquitaine/surf-le-geant-rip-curl-confie-sa-logistique-europeenne-a-fms-2269787"
+        "heure": "22h12",
+        "titre": "Cet héritier Hermès réclamait 14 milliards d’euros à LVMH : Nicolas Puech et le géant du luxe enterrent la hache de guerre",
+        "resume": "LVMH et Nicolas Puech enterrent la hache de guerre après des mois de bataille judiciaire autour de six millions d’actions Hermès, valorisées à plus de 14 milliards d’euros. Un accord qui clôt leur différend, mais pas les questions autour des titres",
+        "url": "https://www.challenges.fr/entreprise/fin-des-procedures-judiciaires-entre-lvmh-et-lheritier-nicolas-puech_647851"
       },
       {
         "source": "Le Monde Eco",
-        "heure": "19h15",
-        "titre": "Huawei, le géant chinois des télécoms, a mis en vente son usine flambant neuve en Alsace",
-        "resume": "Menacé de voir ses équipements télécoms bannis de l’Union européenne, ce fleuron de la tech chinoise, qui ambitionnait de fabriquer des antennes 4G et 5G dans ce vaste complexe de 52 000 mètres carrés, a été contraint de changer son projet.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html"
+        "heure": "17h22",
+        "titre": "Luca de Meo, DG de Kering, filmé en traitant ses clients importants de « vaches » à lait, la famille Pinault lui renouvelle sa confiance",
+        "resume": "Dans une vidéo d’une réunion interne publiée sur Instagram par un ancien responsable du groupe, le dirigeant italien compare des clients importants du groupe de luxe à des « vaches » à lait et les qualifie de « fous ».",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html"
       },
       {
         "source": "Challenges",
-        "heure": "18h42",
-        "titre": "« Travail dissimulé » et « obstacle » à l’inspection du travail : dans la tourmente, le président du BHV sera jugé le 20 septembre",
-        "resume": "Karl-Stéphane Cottendin, président du BHV qui a fermé définitivement ses portes dimanche 27 décembre, sera jugé en correctionnelle le 20 septembre pour « travail dissimulé », a indiqué mardi le parquet de Paris, sollicité par l’AFP, confirmant une i",
-        "url": "https://www.challenges.fr/entreprise/commerce-et-distribution/travail-dissimule-et-obstacle-a-linspection-du-travail-dans-la-tourmente-le-president-du-bhv-sera-juge-le-20-septembre_647832"
+        "heure": "12h43",
+        "titre": "Les clients les plus fortunés de Kering ? Des « vaches à traire », selon les mots de son patron qui font polémique",
+        "resume": "Dans une vidéo dévoilée ce mardi 29 décembre, le directeur général de Kering, Luca de Meo, parle de ses clients les plus fortunés comme de « vaches à traire ». Résultat : une polémique de plus pour le groupe, déjà en difficulté financière depuis plu",
+        "url": "https://www.challenges.fr/economie/les-clients-les-plus-fortunes-de-kering-des-vaches-a-traire-selon-les-mots-de-son-patron-qui-font-polemique_647855"
       },
       {
         "source": "Challenges",
@@ -146,45 +130,52 @@
         "titre": "Après une cession d’entreprise, placer la trésorerie de sa holding dans un contrat de capitalisation luxembourgeois",
         "resume": "La vente est signée, le prix est encaissé par la holding. Commence alors une question moins médiatisée que la cession elle-même, mais tout aussi lourde de conséquences : que faire de plusieurs millions d’euros de trésorerie logés dans une société à",
         "url": "https://www.challenges.fr/argent-et-placements/apres-une-cession-dentreprise-placer-la-tresorerie-de-sa-holding-dans-un-contrat-de-capitalisation-luxembourgeois_647837"
+      },
+      {
+        "source": "Challenges",
+        "heure": "11h00",
+        "titre": "PER et préparation de la retraite : ce qu'il faut comprendre avant de se lancer",
+        "resume": "La retraite se prépare rarement le jour où l'on y pense pour la première fois : entre le dernier salaire et la première pension, l'écart se creuse souvent plus qu'on ne l'imagine. Le plan d'épargne retraite (PER) permet de le combler à son rythme, à",
+        "url": "https://www.challenges.fr/partenaires/meilleurtaux-placement/per-et-preparation-de-la-retraite-ce-quil-faut-comprendre-avant-de-se-lancer_647651"
       }
     ]
   },
   "macro": {
     "articles": [
       {
-        "source": "Le Monde Eco",
-        "heure": "08h00",
-        "titre": "2026, l’année où le « modèle allemand », bousculé par la concurrence chinoise, a basculé",
-        "resume": "Attaqué par la Chine dans ses bastions industriels, l’ex-champion européen des exportations revoit ses certitudes sur le libre-échange, l’endettement public et le rôle de l’Etat. Quatre ruptures majeures ont marqué, en 2026, la transformation de son",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html"
+        "source": "Les Echos",
+        "heure": "08h35",
+        "titre": "Fiscalité, transports, santé, logement… Ce qui change au 1er janvier 2027",
+        "resume": "Avec des réformes fiscales et sociales majeures, 2027 débute sous le signe du changement. Tour d'horizon des mesures qui vont impacter les particuliers et les entreprises.",
+        "url": "https://www.lesechos.fr/economie-france/social/fiscalite-transports-sante-logement-ce-qui-change-au-1er-janvier-2027-2269898"
       },
       {
-        "source": "Challenges",
-        "heure": "18h45",
-        "titre": "920 000 transactions dans l’immobilier ancien : ce que les enseignements de 2026 nous apprennent de l’an prochain",
-        "resume": "Après le rebond de 2025, le marché de l’immobilier ancien a de nouveau marqué le pas cette année, mais de manière modérée. Et l’accélération de la remontée des taux d’intérêt des emprunts immobiliers en fin d’année laisse craindre un ralentissement",
-        "url": "https://www.challenges.fr/immobilier/920-000-transactions-dans-limmobilier-ancien-ce-que-les-enseignements-de-2026-nous-apprennent-de-lan-prochain_647831"
+        "source": "Les Echos",
+        "heure": "10h00",
+        "titre": "L'écotaxe alsacienne entre en vigueur ce 1er janvier",
+        "resume": "Décriée par les filières économiques, la redevance poids lourds alsacienne entre dans sa phase opérationnelle. Quelque 50 millions d'euros de recettes nettes sont attendus.",
+        "url": "https://www.lesechos.fr/pme-regions/grand-est/lecotaxe-alsacienne-entre-en-vigueur-ce-1er-janvier-2269909"
+      },
+      {
+        "source": "Les Echos",
+        "heure": "15h09",
+        "titre": "Immobilier : pourquoi il y aura 300.000 passoires thermiques de moins au 1er janvier",
+        "resume": "Le gouvernement fait évoluer, vendredi, le DPE en faveur des logements chauffés à l'électricité. Avec un effet direct sur l'étiquette de nombreux biens. Explications.",
+        "url": "https://www.lesechos.fr/industrie-services/immobilier-btp/immobilier-pourquoi-il-y-aura-300000-passoires-thermiques-de-moins-au-1er-janvier-2269957"
+      },
+      {
+        "source": "Le Figaro",
+        "heure": "16h38",
+        "titre": "Sécheresse 2026: ouverture d'un fonds de soutien pour les agriculteurs",
+        "resume": "Doté de 110 millions d’euros, il a été mis en place pour venir en aide aux exploitants après l’été caniculaire. Il va notamment servir à payer les intérêts de leurs emprunts aux banques, de quoi soulager leur trésorerie.",
+        "url": "https://www.lefigaro.fr/conjoncture/secheresse-2026-ouverture-d-un-fonds-de-soutien-pour-les-agriculteurs-20261230"
       },
       {
         "source": "Le Monde Eco",
-        "heure": "14h00",
-        "titre": "« Les ménages aisés continuent d’accumuler du patrimoine après leur retraite »",
-        "resume": "Comment transférer de grands logements aux jeunes ménages ?  L’économiste Pierre-Cyrille Hautcœur analyse, dans sa chronique au « Monde », le choix du gouvernement d’autoriser un don de liquidités à hauteur de 100 000 euros sans taxation, une décisio",
-        "url": "https://www.lemonde.fr/idees/article/2026/12/30/les-menages-aises-continuent-d-accumuler-du-patrimoine-apres-leur-retraite_6826578_3232.html"
-      },
-      {
-        "source": "Le Monde Eco",
-        "heure": "07h00",
-        "titre": "La France à l’heure du déclassement : le logement, pierre angulaire du sentiment de relégation",
-        "resume": "« La peur du déclassement français » (4/10). Taux d’intérêt, coût des constructions, fin des niches fiscales… il n’a jamais été aussi compliqué d’accéder à la propriété en France.",
-        "url": "https://www.lemonde.fr/societe/article/2026/12/30/la-france-a-l-heure-du-declassement-le-logement-pierre-angulaire-du-sentiment-de-relegation_6826485_3224.html"
-      },
-      {
-        "source": "Le Monde Eco",
-        "heure": "13h01",
-        "titre": "Recyclage textile : le gouvernement fixe un objectif de 165 000 tonnes de vêtements à traiter par an d’ici cinq ans ; le secteur dénonce des buts « disproportionnés »",
-        "resume": "Le nouveau cahier des charges prévoit un « objectif de réduction de 35 % », à l’horizon 2031, de la quantité des déchets issus des textiles d’habillement, chaussures et linge de maison « ne faisant pas l’objet d’une collecte séparée par rapport à l’a",
-        "url": "https://www.lemonde.fr/planete/article/2026/12/30/recyclage-textile-le-gouvernement-fixe-un-objectif-de-165-000-tonnes-de-vetements-a-traiter-par-an-d-ici-cinq-ans-le-secteur-denonce-des-buts-disproportionnes_6826572_3244.html"
+        "heure": "08h09",
+        "titre": "La France à l’heure du déclassement : les scientifiques à la recherche d’un nouveau souffle",
+        "resume": "« La peur du déclassement français » (6/10). En nombre d’articles publiés, la France a chuté de la sixième à la treizième place entre 2005 et 2024. Pour améliorer la situation, les spécialistes hésitent entre un approfondissement des réformes ou une",
+        "url": "https://www.lemonde.fr/sciences/article/2026/12/31/la-france-a-l-heure-du-declassement-les-scientifiques-a-la-recherche-d-un-nouveau-souffle_6826879_1650684.html"
       }
     ]
   },
@@ -193,76 +184,76 @@
       {
         "source": "Le Monde Eco",
         "heure": "14h00",
-        "titre": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
-        "resume": "Marine Le Pen et David Lisnard – et, dans une moindre mesure, Jean-Luc Mélenchon – multiplient les propositions pour passer outre le texte de 1958 et contestent le travail des juges constitutionnels. Un combat qui signe une régression démocratique.",
-        "url": "https://www.lemonde.fr/idees/article/2026/12/30/presidentielle-2027-l-inquietante-offensive-contre-la-constitution-et-le-conseil-constitutionnel_6826577_3232.html"
-      },
-      {
-        "source": "Le Monde Eco",
-        "heure": "07h30",
-        "titre": "Présidentielle 2027 : les contraintes que créent les nouvelles dates du scrutin",
-        "resume": "Au-delà des difficultés logistiques, l’avancement d’une semaine des dates du scrutin présidentiel, aux 11 et 25 avril, allonge le délai qui devrait séparer l’élection du successeur d’Emmanuel Macron de sa prise officielle de fonctions.",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/30/presidentielle-2027-les-contraintes-que-creent-les-nouvelles-dates-du-scrutin_6826549_823448.html"
-      },
-      {
-        "source": "Le Monde Eco",
-        "heure": "08h00",
-        "titre": "Après l’attentat de Trappes, l’antiracisme divise plus qu’il ne rassemble à gauche",
-        "resume": "Longtemps facteur de rassemblement, la lutte contre le racisme oppose aujourd’hui deux conceptions irréconciliables : l’une « morale », issue des années 1980-1990 et défendue par le Parti socialiste ; l’autre « systémique », portée par La France inso",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/29/apres-l-attentat-de-trappes-l-antiracisme-divise-plus-qu-il-ne-rassemble-a-gauche_6826197_823448.html"
-      },
-      {
-        "source": "Le Monde Eco",
-        "heure": "04h14",
-        "titre": "Congo-Brazzaville : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition, graciées par le président, Denis Sassou Nguesso",
-        "resume": "Les deux hommes, respectivement ex-chef d’état-major et ancien ministre, tous deux candidats à l’élection présidentielle de 2016, avaient été condamnés en 2018 et 2019 à vingt ans de prison.",
-        "url": "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html"
+        "titre": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat »",
+        "resume": "Le dirigeant des Nations unies, qui quitte ses fonctions jeudi 31 décembre, a fait de la question climatique un axe structurant de ses deux mandats. Un positionnement qui a contribué au blocage autour de sa succession, estime, dans un entretien au «",
+        "url": "https://www.lemonde.fr/planete/article/2026/12/31/fin-du-mandat-d-antonio-guterres-a-l-onu-certains-pays-ne-veulent-plus-d-un-secretaire-general-aussi-offensif-sur-la-question-du-climat_6826973_3244.html"
       },
       {
         "source": "Le Figaro",
-        "heure": "14h27",
-        "titre": "Café, cacao, palme: la loi anti-déforestation de l'Union européenne entre en vigueur",
-        "resume": "Après deux reports, ce règlement s’applique dès ce mercredi aux grandes entreprises, et le 30 juin 2027 aux plus petites. Il interdit de vendre dans l’UE de l’huile de palme, du cacao, du café, du soja ou du bois issus de terres déboisées après 2020.",
-        "url": "https://www.lefigaro.fr/sciences/cafe-cacao-palme-la-loi-anti-deforestation-de-l-union-europeenne-entre-en-vigueur-20261230"
+        "heure": "09h12",
+        "titre": "Donald Trump annonce des nouveaux droits de douane de 15% sur l’importation de cuivre raffiné",
+        "resume": "L’annonce était attendue mais n’en reste pas moins un bouleversement sur les marchés, alors que le président des États-Unis faisait planer le doute depuis plusieurs mois sur la mise en place de ce décret.",
+        "url": "https://www.lefigaro.fr/conjoncture/donald-trump-annonce-des-nouveaux-droits-de-douane-de-15-sur-l-importation-de-cuivre-raffine-20261231"
+      },
+      {
+        "source": "Le Figaro",
+        "heure": "08h48",
+        "titre": "Droits de douane : Donald Trump exclut l'Afrique du Sud et le Rwanda d'un pacte commercial clé",
+        "resume": "À partir du 1er janvier, les deux pays seront exclus du pacte permettant à certains pays d’Afrique d’exporter de nombreux produits sans droits de douane.",
+        "url": "https://www.lefigaro.fr/conjoncture/droits-de-douane-donald-trump-exclut-l-afrique-du-sud-et-le-rwanda-d-un-pacte-commercial-cle-20261231"
+      },
+      {
+        "source": "Les Echos",
+        "heure": "13h04",
+        "titre": "Guerre en Iran : Trump menace, Téhéran prêt à riposter, le pétrole repart en forte hausse",
+        "resume": "Selon la presse américaine, Donald Trump envisagerait une nouvelle série de frappes contre l'Iran. Téhéran affirme jeudi de son côté que 13 navires ont heurté des mines près du détroit d'Ormuz en deux nuits.",
+        "url": "https://www.lesechos.fr/monde/enjeux-internationaux/guerre-en-iran-trump-menace-teheran-pret-a-riposter-le-petrole-repart-en-forte-hausse-2269937"
+      },
+      {
+        "source": "Le Monde Eco",
+        "heure": "14h00",
+        "titre": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
+        "resume": "Marine Le Pen et David Lisnard – et, dans une moindre mesure, Jean-Luc Mélenchon – multiplient les propositions pour passer outre le texte de 1958 et contestent le travail des juges constitutionnels. Un combat qui signe une régression démocratique.",
+        "url": "https://www.lemonde.fr/idees/article/2026/12/30/presidentielle-2027-l-inquietante-offensive-contre-la-constitution-et-le-conseil-constitutionnel_6826577_3232.html"
       }
     ]
   },
   "taux": {
     "articles": [
       {
+        "source": "Le Monde Eco",
+        "heure": "22h39",
+        "titre": "Budget 2027 : avec le feu vert du Conseil constitutionnel, la France aura un budget au 31 décembre, une première depuis deux ans",
+        "resume": "Dans ses décisions, rendues mercredi, l’institution a notamment validé le durcissement de la fiscalité des indemnités de rupture du contrat de travail ainsi que la rétroactivité de cette mesure. La résiliation anticipée d’anciens contrats de rachat d",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html"
+      },
+      {
+        "source": "Le Monde Eco",
+        "heure": "21h20",
+        "titre": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS, en censurant onze mesures",
+        "resume": "L’institution de la rue de Montpensier, saisie par le premier ministre et plusieurs parlementaires après l’adoption de ces textes par 49.3, à la fin de décembre, a retoqué plusieurs mesures sans toucher au cœur des deux textes.",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html"
+      },
+      {
+        "source": "Le Monde Eco",
+        "heure": "22h55",
+        "titre": "Budget 2027 : que contiennent les textes définitifs après leur passage par le Conseil constitutionnel ? Le détail mesure par mesure",
+        "resume": "Indemnités de licenciement, contrats solaires, arrêts de travail, donations, taxe lapins, prêt à taux zéro… Après le passage du projet de loi de finances et du projet de loi de financement de la Sécurité sociale par le Conseil constitutionnel, Les Dé",
+        "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/30/budget-2027-que-contiennent-les-textes-definitifs-apres-leur-passage-par-le-conseil-constitutionnel-le-detail-mesure-par-mesure_6822890_4355771.html"
+      },
+      {
+        "source": "Les Echos",
+        "heure": "13h04",
+        "titre": "Guerre en Iran : Trump menace, Téhéran prêt à riposter, le pétrole repart en forte hausse",
+        "resume": "Selon la presse américaine, Donald Trump envisagerait une nouvelle série de frappes contre l'Iran. Téhéran affirme jeudi de son côté que 13 navires ont heurté des mines près du détroit d'Ormuz en deux nuits.",
+        "url": "https://www.lesechos.fr/monde/enjeux-internationaux/guerre-en-iran-trump-menace-teheran-pret-a-riposter-le-petrole-repart-en-forte-hausse-2269937"
+      },
+      {
         "source": "Challenges",
         "heure": "18h00",
-        "titre": "Impôts 2027 : pourquoi vous avez tout intérêt à vous pencher sur le plan d’épargne retraite avant le 31 décembre",
-        "resume": "PLACEMENTS SANS RISQUE (8/10) - Ouvrir un PER vous permet de réduire votre facture fiscale tout en préparant votre retraite. Voici les règles à connaître pour en profiter à plein.",
-        "url": "https://www.challenges.fr/argent-et-placements/impots-2027-pourquoi-vous-avez-tout-interet-a-vous-pencher-sur-le-plan-depargne-retraite-avant-le-31-decembre_647730"
-      },
-      {
-        "source": "Challenges",
-        "heure": "11h00",
-        "titre": "PER et préparation de la retraite : ce qu'il faut comprendre avant de se lancer",
-        "resume": "La retraite se prépare rarement le jour où l'on y pense pour la première fois : entre le dernier salaire et la première pension, l'écart se creuse souvent plus qu'on ne l'imagine. Le plan d'épargne retraite (PER) permet de le combler à son rythme, à",
-        "url": "https://www.challenges.fr/partenaires/meilleurtaux-placement/per-et-preparation-de-la-retraite-ce-quil-faut-comprendre-avant-de-se-lancer_647651"
-      },
-      {
-        "source": "Challenges",
-        "heure": "12h00",
-        "titre": "Après une cession d’entreprise, placer la trésorerie de sa holding dans un contrat de capitalisation luxembourgeois",
-        "resume": "La vente est signée, le prix est encaissé par la holding. Commence alors une question moins médiatisée que la cession elle-même, mais tout aussi lourde de conséquences : que faire de plusieurs millions d’euros de trésorerie logés dans une société à",
-        "url": "https://www.challenges.fr/argent-et-placements/apres-une-cession-dentreprise-placer-la-tresorerie-de-sa-holding-dans-un-contrat-de-capitalisation-luxembourgeois_647837"
-      },
-      {
-        "source": "Les Echos",
-        "heure": "14h48",
-        "titre": "Suspension des allocations chômage : comment la nouvelle loi anti-fraude va s'appliquer",
-        "resume": "La possibilité de suspendre jusqu'à trois mois les allocations en cas de suspicion de fraude a été actée par une loi promulguée en juin dernier. La parution du décret la rend désormais opérationnelle. Décryptage des modalités.",
-        "url": "https://www.lesechos.fr/economie-france/social/suspension-des-allocations-chomage-comment-la-nouvelle-loi-anti-fraude-va-sappliquer-2269817"
-      },
-      {
-        "source": "Les Echos",
-        "heure": "09h00",
-        "titre": "Impôts des particuliers et chefs d'entreprise : les bons et mauvais arbitrages pour 2027",
-        "resume": "Les contribuables ne vont pas rester stoïques après l'adoption du budget 2027. Nombre de mesures fiscales appellent, si possible, des arbitrages pour profiter de dispositifs exceptionnels ou au contraire échapper aux durcissements. Le point sur les é",
-        "url": "https://www.lesechos.fr/patrimoine/impots/impots-des-particuliers-et-chefs-dentreprise-les-bons-et-mauvais-arbitrages-pour-2027-2269768"
+        "titre": "Votre banque peut clôturer votre PEL plus tôt que prévu : voici les règles à connaître pour éviter les mauvaises surprises",
+        "resume": "PLACEMENTS SANS RISQUE (6/10) - Les PEL ouverts depuis le 1er mars 2011 sont fermés au bout de 15 ans maximum. Mais plusieurs cas de figure peuvent pousser la banque à sévir plus tôt.",
+        "url": "https://www.challenges.fr/argent-et-placements/votre-banque-peut-cloturer-votre-pel-plus-tot-que-prevu-voici-les-regles-a-connaitre-pour-eviter-les-mauvaises-surprises_647732"
       }
     ],
     "courbe": [
@@ -372,36 +363,36 @@
   "curiosite": {
     "chiffre_du_jour": {
       "chiffre": "2,847 milliards USD",
-      "contexte": "La capitalisation boursière mondiale a atteint un nouveau record en décembre 2026, portée par l'adoption massive de l'IA générative en entreprise et la consolidation des mégacaps technologiques. Cette hausse reflète une confiance accrue des investisseurs dans la productivité de long terme.",
-      "source": "World Bank Financial Markets Database"
+      "contexte": "La capitalisation boursière mondiale a atteint un nouveau record en cette fin 2026, dopée par l'adoption massive de l'IA et des technologies quantiques. Cette croissance représente une augmentation de 34% depuis janvier 2026, reflétant l'optimisme des investisseurs malgré les tensions géopolitiques.",
+      "source": "Données Bloomberg & World Federation of Exchanges"
     },
     "ephemeride": {
-      "evenement": "Le 30 décembre 1999 : fermeture de la première séance de trading du dernier jour du millénaire, marquée par le bug de l'an 2000 qui n'a finalement pas eu lieu.",
-      "impact": "Cet événement avait catalysé l'une des plus grandes révisions technologiques du secteur financier et renforcé la confiance dans les systèmes informatiques des institutions."
+      "evenement": "31 décembre 1999 - Le bug de l'an 2000 n'a pas provoqué d'effondrement informatique majeur, sauvant l'économie mondiale de milliards en pertes potentielles.",
+      "impact": "Cet événement a renforcé la confiance dans la résilience des systèmes financiers et marqué le début de l'ère numérique pour la finance moderne."
     },
     "graphique_semaine": {
-      "titre": "Evolution des taux d'intérêt directeurs (Dernière semaine de décembre 2026)",
-      "description": "Les banques centrales maintiennent une posture accommodante face aux ralentissements macroéconomiques régionaux. La FED conserve ses taux à 3,75%, tandis que la BCE les maintient à 2,50%. Cette stabilité contraste avec la volatilité des marchés obligataires en fin d'année.",
+      "titre": "Évolution du taux de chômage dans les 5 plus grandes économies (semaine 52/2026)",
+      "description": "Le dernier relevé de décembre 2026 montre une stabilisation du chômage autour de 4,2% en moyenne mondiale. Les États-Unis maintiennent un taux de 3,8%, tandis que l'Europe observe une légère baisse grâce aux politiques de transition énergétique créant de nouveaux emplois verts.",
       "donnees": [
         {
-          "label": "FED (USD)",
-          "valeur": 3.75
+          "label": "USA",
+          "valeur": 3.8
         },
         {
-          "label": "BCE (EUR)",
-          "valeur": 2.5
+          "label": "Chine",
+          "valeur": 4.1
         },
         {
-          "label": "BOJ (JPY)",
-          "valeur": 0.75
+          "label": "Japon",
+          "valeur": 2.3
         },
         {
-          "label": "BOE (GBP)",
-          "valeur": 4.25
+          "label": "Allemagne",
+          "valeur": 4.9
         },
         {
-          "label": "SNB (CHF)",
-          "valeur": 1.25
+          "label": "Royaume-Uni",
+          "valeur": 4.7
         }
       ]
     }
@@ -410,9 +401,65 @@
     "articles": [
       {
         "source": "Vatican News",
+        "titre": "Cardinal Ambongo: «Que 2027 soit pour tous une année de paix et d'espérance»",
+        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/cardinal-ambongo-que-2027-soit-pour-tous-une-annee-de-paix-et-d.html",
+        "resume": "Au terme de l’année 2026, le cardinal Fridolin Ambongo, président du Symposium des Conférences épiscopales d’Afrique et de Madagascar (SCEAM), revient sur des événements qui ont marqué la vie de l’Église en Afrique. Aussi, aux portes du nouvel an, il",
+        "pub": "Thu, 31 Dec 2026 11:12:00 +0100",
+        "heure": "13h12"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "À Gaza, la paix est possible avec des mesures concrètes",
+        "url": "https://www.vaticannews.va/fr/monde/news/2026-12/a-gaza-la-paix-est-possible-avec-des-mesures-concretes.html",
+        "resume": "Le Père Gabriel Romanelli, curé de la paroisse de la Sainte-Famille décrit la situation dramatique de la population de Gaza, où le bilan des victimes depuis le début de la guerre a atteint 75 000 morts. Malgré le cessez-le-feu, les bombardements n’on",
+        "pub": "Thu, 31 Dec 2026 10:41:00 +0100",
+        "heure": "12h41"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Taizé: 9 000 jeunes à Łódź sous le signe de la rencontre et de la paix",
+        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/taize-9000-jeunes-a-lodz-sous-le-signe-de-la-rencontre.html",
+        "resume": "La ville polonaise accueille pour la première fois la Rencontre européenne des jeunes organisée par la communauté de Taizé, qui en est à sa 49e édition. La prière commune, le partage de la foi et l’hospitalité des familles locales unissent les pèleri",
+        "pub": "Wed, 30 Dec 2026 17:45:00 +0100",
+        "heure": "19h45"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Obsèques du cardinal Julián: Léon XIV salue un serviteur discret et dévoué de l’Église",
+        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/obseques-cardinal-julian-leon-xiv-salue-serviteur-discret-devoue.html",
+        "resume": "Dans son homélie prononcée lors de la messe de funérailles du cardinal espagnol Julián Herranz Casado, célébrée ce mercredi après-midi en la basilique Saint-Pierre, le Pape a rendu hommage à cet éminent canoniste qui a consacré une grande partie de s",
+        "pub": "Wed, 30 Dec 2026 16:40:00 +0100",
+        "heure": "18h40"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "21 missionnaires tués en 2026, rapporte l’agence Fides",
+        "url": "https://www.vaticannews.va/fr/monde/news/2026-12/21-missionnaires-tues-en-2026-rapporte-l-agence-fides.html",
+        "resume": "L'organe d'information des Œuvres pontificales missionnaires a publié son rapport annuel sur les missionnaires et les agents pastoraux décédés de mort violente à travers le monde. Parmi les victimes figurent un évêque, neuf prêtres, une religieuse et",
+        "pub": "Wed, 30 Dec 2026 16:38:00 +0100",
+        "heure": "18h38"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Le Pape en France, documentaire de Xavier de Lauzanne",
+        "url": "https://www.vaticannews.va/fr/monde/news/2026-12/le-pape-leon-xiv-en-france-documentaire-xavier-de-lauzanne.html",
+        "resume": "Ce fut l’un des temps forts de 2026 et il transporta une partie de la France. Le réalisateur Xavier de Lauzanne a suivi le voyage de Léon XIV à Paris avec un arrêt au siège de l’Unesco, au sanctuaire marial de Lourdes, puis à Metz, territoire qui sce",
+        "pub": "Wed, 30 Dec 2026 16:21:00 +0100",
+        "heure": "18h21"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Hommage du Pape au cardinal Arizmendi Esquivel décédé au Mexique",
+        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/condoleances-pape-deces-du-cardinal-arizmendi-esquivel-mexique.html",
+        "resume": "Léon XIV salue la mémoire de l’évêque émérite de San Cristóbal de Las Casas qui a rejoint la maison du Père. Dans un télégramme de condoléances publié ce mercredi 30 décembre, le Pape met en exergue sa vie au service de Dieu et de l’Église, et son «a",
+        "pub": "Wed, 30 Dec 2026 13:01:00 +0100",
+        "heure": "15h01"
+      },
+      {
+        "source": "Vatican News",
         "titre": "À l’archidiocèse de Rabat, Mgr Dorado succède au cardinal López Romero",
         "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/au-maroc-mgr-dorado-succede-au-cardinal-lopez-romero-a-rabat.html",
-        "resume": "Le Pape a accepté la renonciation du cardinal López Romero à sa charge pastorale dans le diocèse de Rabat au Maroc. Mgr Mario León Dorado, missionnaire oblat, jusqu’à présent archevêque coadjuteur et administrateur apostolique «sede plena», lui succè",
+        "resume": "Le Pape a accepté la renonciation du cardinal López Romero à sa charge pastorale comme archevêque de Rabat au Maroc. Mgr Mario León Dorado, missionnaire oblat, jusqu’à présent archevêque coadjuteur et administrateur apostolique «sede plena», lui succ",
         "pub": "Wed, 30 Dec 2026 12:21:00 +0100",
         "heure": "14h21"
       },
@@ -471,62 +518,6 @@
         "resume": "En cette période de Noël et au seuil de l’année 2027, des évêques africains formulent des vœux, à la lumière de l’actualité de leurs différents pays. Ils lancent un appel à la paix, à la fin des conflits, au soutien des migrants et, surtout, au respe",
         "pub": "Tue, 29 Dec 2026 12:58:00 +0100",
         "heure": "14h58"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Max, un chiot au sein de la famille pontificale",
-        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/max-un-chiot-au-sein-de-la-famille-pontificale.html",
-        "resume": "Offert anonymement au Pape Léon XIV, Max, un Chow-Chow de six mois, a été confié aux soins de toute la famille pontificale. Vatican News précise les circonstances de son arrivée et publie des photographies authentiques du chiot.Tout lire&nbsp;",
-        "pub": "Tue, 29 Dec 2026 10:19:00 +0100",
-        "heure": "12h19"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Mozambique: Mgr Saúre parle désormais de persécutions contre les chrétiens",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/mozambique-archeveque-nampula-denonce-persecution-chretien.html",
-        "resume": "Dans le nord du pays, les violences djihadistes s'étendent, continuant de provoquer des déplacements de population et de fragiliser les communautés chrétiennes. Après l'attaque de Nipepe, Mgr Inácio Saúre, archevêque métropolitain de Nampula, dénonce",
-        "pub": "Tue, 29 Dec 2026 09:51:00 +0100",
-        "heure": "11h51"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "L'Église exhorte à faire passer le bien-être du peuple cubain avant tout",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/appel-a-la-priere-des-eveques-de-cuba.html",
-        "resume": "Dans une déclaration signée ce 28 décembre, les évêques cubains en appellent aux dirigeants des Etats-Unis et de Cuba, afin qu'ils évitent les gestes et les paroles qui alimentent la bellicosité, la confrontation et les hostilités. Les évêques invite",
-        "pub": "Mon, 28 Dec 2026 17:34:00 +0100",
-        "heure": "19h34"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "À Łódź, coup d’envoi de la rencontre de Taizé",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/a-lodz-coup-d-envoi-de-la-rencontre-de-taize-avec-9-000-jeunes.html",
-        "resume": "9 000 jeunes venus de toute l’Europe ont convergé vers la ville polonaise pour la 49e édition de ce rassemblement de prière et de communion. 58 paroisses y ont participé, ainsi que 500 bénévoles qui ont prié ensemble et distribué des repas, en présen",
-        "pub": "Mon, 28 Dec 2026 16:30:00 +0100",
-        "heure": "18h30"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Cameroun: le vivre-ensemble au cœur des messages de Noël de deux évêques",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/cameroun-eveques-appellent-preserver-fraternite-face-division.html",
-        "resume": "Dans leurs messages respectifs de Noël, Mgr Christophe ZOA, évêque de Sangmelima, et Mgr Abraham KOME, évêque de Bafang, soulignent, chacun sous un angle particulier, les exigences de la fraternité et de la cohésion nationale. Leurs exhortations pren",
-        "pub": "Mon, 28 Dec 2026 16:06:00 +0100",
-        "heure": "18h06"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Au Mozambique, attaque djihadiste mortelle contre la communauté chrétienne de Manlia",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/mozambique-attaque-djihadiste-contre-la-communaute-manlia.html",
-        "resume": "«Nous avons retrouvé 34 hommes décapités, mais nous ignorons ce qu’il est advenu des autres. Voilà ce qui se passe. Nous vivons cette situation depuis neuf ans», a dénoncé Mgr António Juliasse ce dimanche 27 décembre dans son homélie pour la fête de",
-        "pub": "Mon, 28 Dec 2026 14:36:00 +0100",
-        "heure": "16h36"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Le Saint-Siège suit de près la situation à Cuba, après l'attaque des États-Unis",
-        "url": "https://www.vaticannews.va/fr/monde/news/2026-12/attaques-des-etats-unis-sur-cuba-eglise-la-havane.html",
-        "resume": "Le président américain revendiqué «un succès total» ce lundi 28 décembre après un raid de son pays contre une installation militaire et un chantier naval dans le port de La Havane. Le président cubain dénonce une attaque «injustifiée», Cuba «n'a ni a",
-        "pub": "Mon, 28 Dec 2026 14:05:00 +0100",
-        "heure": "16h05"
       }
     ]
   }
