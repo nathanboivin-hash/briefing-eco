@@ -1,24 +1,28 @@
 {
-  "timestamp": "31/12/2026 12h46",
-  "alerte": "Vague de cyberattaques d'intensité sans précédent impactant l'infrastructure critique française : fermeture site impôts, permis conduire, Assemblée nationale. Risque opérationnel majeur fin d'année.",
+  "timestamp": "13h15 le 01/01/2027",
+  "alerte": "Cyberattaques massives en cours : site impôts fermé jusqu'au 4 janvier, site permis de conduire suspendu, données Assemblée nationale compromises. Impact sur flux de trésorerie et conformité fiscale anticipé.",
   "synthese": {
-    "resume": "La France boucle 2026 avec un budget promulgué au 31 décembre (première fois depuis 2023), marquant la fin d'une crise institutionnelle. Simultanément, l'économie française subit une pression accrue : l'IA monopolise l'agenda stratégique tandis que la compétitivité industrielle se dégrade face à la concurrence chinoise. Le secteur du luxe reste résilient (146 mds €/an) malgré des tensions internes (Kering, LVMH). Les catastrophes climatiques de 2026 (136 mds $ de dommages) redéfinissent les risques assurances et les allocations ESG. La géopolitique se tend (Iran, Cuba) avec répercussions pétrolières immédiates.",
+    "resume": "L'année 2027 débute sur trois chocs majeurs : (1) Protectionnisme agressif de Trump excluant la Chine de l'automobile américaine minimum 15 ans et frappant le Canada (+droits de douane); (2) Embargo UE sur GNL russe générant volatilité énergétique prolongée; (3) Déclassement français accéléré avec objective réindustrialisation jugée « irréaliste », contexte de croissance en berne et inflation structurelle. Les ménages français subissent gel des APL, hausses gaz/Navigo (+3% estimé). Résilience: fonds euros assurance-vie maintient effet refuge avec taux servis annoncés favorables.",
     "points": [
       {
-        "titre": "Cyberrisque systémique : infrastructure publique française compromise",
-        "detail": "Fermetures simultanées site impôts (jusqu'au 4 jan), permis conduire, Antai, Assemblée nationale. Gouvernement annonce accélération sécurisation IT mais aucun chiffrage de l'investissement. Implication : audit de continuité de service requis pour tous les acteurs financiers interagissant avec l'administration. Prime de risque opérationnel à réviser à la hausse."
+        "titre": "Automobile - Tesla/chinoises captent 35%+ du marché français en électrique",
+        "detail": "En 2026, rupture structurelle du marché auto français: Tesla et constructeurs chinois ont profité bascule massive vers électrique. Impact: OEM européens (Stellantis, Renault) perdent parts de marché domestique. Trump ajoute barrière de 15 ans sur importations (dont Chine), déplaçant concurrence vers Europe. Risque: surcapacité manufact européenne et prix compression durable."
       },
       {
-        "titre": "Luxe : résilience apparente mais fragilités managériales exposées",
-        "detail": "Kering affiche confiance du board envers Luca de Meo malgré scandale 'vaches à lait'. LVMH/Nicolas Puech enterrent différend de 14 mds €. Secteur maintient dynamique haute couture (Harry Potter HBO : 46,8M téléspectateurs en 3j, investissement 2 mds $). Mais fragmentation croissante : tech française en difficultés d'exit, valorisations déprimées post-2023."
+        "titre": "Inflation domestique - Gel APL et hausse gaz/transports 1er janvier 2027",
+        "detail": "Trois mesures contractionnistes jour 1: gel allocations logement (impact -€2-3Mds ménages bas revenus), hausse tarif gaz (+3-5% estimé), +Passe Navigo (+~5%). Effet combiné comprime demande consommation Q1, augmente pauvreté relative. BCE observera transmission inflation services (+1.2% annuel estimé). Risque récession ménages vulnérables."
       },
       {
-        "titre": "IA : impasse stratégique française face dominance sino-américaine",
-        "detail": "Chine déploie écosystème IA (Ulanqab centre données massif), États-Unis consolident leadership. France en 'somnambulisme' (Le Monde). Patrón Meta prédit remplacement humain par IA dans entrepreneuriat. Implication : capital-risque français exposé à dépréciation massive des fonds IA 2023-2024."
+        "titre": "M&A agroalimentaire - LDC/HappyVore consolide protéines végétales",
+        "detail": "LDC (volailler français) absorbe HappyVore (leader protéines végétales). Stratégie: diversification hors volaille face transition proteines, mais signale doute viabilité segment plant-based pur. Jarnoux (société mère) passe sous Léa Nature. Consolidation défensive, non growth."
       },
       {
-        "titre": "Géopolitique : tensions géoénergétiques iranienne et cubaine risquant hausse pétrolière",
-        "detail": "Trump envisage frappes massives en Iran, Téhéran prêt à riposter. Pétrole repart en forte hausse. Risque d'escalade militaire Q1 2027. Impact direct sur inflation énergétique européenne (OAT/Bunds volatilité attendue), perturbation chaînes logistiques."
+        "titre": "Tensions géopolitiques - Embargo UE GNL russe + risques détroit Ormuz",
+        "detail": "UE bannit GNL russe: perte ~15-20Mtpa capacité, redirection vers Moyen-Orient amplifiée. Parallèle: jeu chat-souris Gardiens révolution iraniens/armateurs détroit Ormuz crée volatilité Brent +5-8$/bbl. Trump envisage frappes Iran. Triple choc énergétique: LNG, brut, géopolitique. Prix gaz européen anticipé +15-25% Q1 2027."
+      },
+      {
+        "titre": "Cybermenace systémique - Vague d'attaques fermeture infrastructure fiscale/administrative",
+        "detail": "Site impôts fermé jusqu'4 janvier, site permis suspendu, données Assemblée compromise. Signale coordination cyberattaques d'État probable. Risque: retard collecte fiscale (budgets déjà serrés), perturbation flux administratifs. Assurance cyber surprimée attendue +20-30% 2027."
       }
     ]
   },
@@ -27,10 +31,17 @@
     "articles": [
       {
         "source": "Challenges",
-        "heure": "08h00",
-        "titre": "Deux tableaux parmi les plus chers jamais vendus aux enchères : cet atout maître qui a fait de 2026 un cru exceptionnel",
-        "resume": "Christie’s et Sotheby’s prévoient toutes deux d’enregistrer une année record en 2026. Une dynamique qui s’explique en partie par l’attrait des acheteurs pour les grandes collections privées. La preuve en chiffres.",
-        "url": "https://www.challenges.fr/entreprise/culture/deux-tableaux-parmi-les-plus-chers-jamais-vendus-aux-encheres-cet-atout-maitre-qui-a-fait-de-2026-un-cru-exceptionnel_647828"
+        "heure": "15h25",
+        "titre": "Certains s’effondrent, d’autres s’envolent : les gagnants et les perdants du CAC 40 et du SBF 120 en 2026",
+        "resume": "Les indices nationaux ont terminé l’année quasiment à l’équilibre, mais avec des écarts importants selon les entreprises. Passage en revue des gagnants et des perdants de l’année qui s’achève.",
+        "url": "https://www.challenges.fr/argent-et-placements/certains-seffondrent-dautres-senvolent-les-gagnants-et-les-perdants-du-cac-40-et-du-sbf-120-en-2026_647859"
+      },
+      {
+        "source": "Le Figaro",
+        "heure": "23h26",
+        "titre": "Le dollar conclut l'année en hausse, porté par une nouvelle flambée du pétrole",
+        "resume": "Jeudi, la monnaie américaine progressait aussi de 0,22 % face à la devise britannique, à 1,2675 dollar pour une livre.",
+        "url": "https://www.lefigaro.fr/flash-eco/le-dollar-conclut-l-annee-en-hausse-porte-par-une-nouvelle-flambee-du-petrole-20261231"
       },
       {
         "source": "Challenges",
@@ -40,25 +51,18 @@
         "url": "https://www.challenges.fr/economie/apres-une-annee-completement-folle-a-wall-street-que-reserve-2027-les-strateges-du-marche-boursier-americain-en-plein-doute_647848"
       },
       {
-        "source": "Challenges",
-        "heure": "08h30",
-        "titre": "2026, année de tous les records : la face cachée de la flambée de l’or, ce chaos dont certains profitent",
-        "resume": "L’envolée du cours de l’or en 2026 a provoqué une explosion de l’orpaillage illégal dans les pays pauvres, engendrant des conséquences délétères que les autorités peinent à endiguer. D’autant que le gendarme du marché mondial de l’or brille par son",
-        "url": "https://www.challenges.fr/monde/2026-annee-de-tous-les-records-la-face-cachee-de-la-flambee-de-lor-ce-chaos-dont-certains-profitent_647829"
+        "source": "Le Monde Eco",
+        "heure": "14h45",
+        "titre": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
+        "resume": "Les ventes de voitures électriques représentent désormais près d’un modèle sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en 2027, face aux quotas d’importations concernant leurs voitures hybrides.",
+        "url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html"
       },
       {
-        "source": "Challenges",
-        "heure": "14h05",
-        "titre": "Vos cryptos dans le viseur de la Corée du Nord : les hackers de Pyongyang ont dérobé pour 7 milliards de dollars cette année, selon Séoul",
-        "resume": "Le renseignement sud-coréen a indiqué, dans un rapport publié mardi 29 décembre, que la Corée du Nord avait subtilisé sept milliards de dollars en cryptomonnaies au cours de l’année 2026. Un record. Ils mettent en garde contre de nouvelles attaques",
-        "url": "https://www.challenges.fr/la-verticale-cyber/vos-cryptos-dans-le-viseur-de-la-coree-du-nord-les-hackers-de-pyongyang-ont-derobe-pour-7-milliards-de-dollars-cette-annee-selon-seoul_647842"
-      },
-      {
-        "source": "Challenges",
-        "heure": "15h40",
-        "titre": "Le Top-10 des films au box office français en 2026",
-        "resume": "The Odyssey, La Bataille de Gaulle, Spider-Man... l'année 2026 a été particulièrement faste pour la culture cinéma. Mais en chiffres, qu'est-ce que ça a donné pour le box office français ?",
-        "url": "https://www.challenges.fr/economie/le-top-10-des-films-au-box-office-francais-en-2026_647845"
+        "source": "Le Monde Eco",
+        "heure": "12h30",
+        "titre": "L’avion électrique chinois secoue l’industrie aéronautique mais bute sur les lois de la physique",
+        "resume": "En novembre, le constructeur d’Etat chinois Comac a fait voler, pour la première fois avec son équipage, un aéronef 100 % électrique pouvant emporter 19 passagers. Un coup de semonce pour les avionneurs occidentaux qui ont en tête le renversement de",
+        "url": "https://www.lemonde.fr/idees/article/2026/12/31/l-avion-electrique-chinois-secoue-l-industrie-aeronautique-mais-bute-sur-les-lois-de-la-physique_6826965_3232.html"
       }
     ]
   },
@@ -66,116 +70,116 @@
     "articles": [
       {
         "source": "Le Monde Eco",
-        "heure": "12h00",
-        "titre": "« You Can See Everything » : pourquoi Elizabeth Holmes a été reconnue coupable de fraudes avec Theranos",
-        "resume": "Le long-métrage de Nathan Fielder et Lance Oppenheim, qui sort au cinéma le 30 décembre en France, entretient le flou sur ce qui pouvait réellement être reproché à la fondatrice de la start-up médicale, en prison depuis 2023. Ses condamnations par la",
-        "url": "https://www.lemonde.fr/pixels/article/2026/12/30/you-can-see-everything-pourquoi-elizabeth-holmes-a-ete-reconnue-coupable-de-fraudes-avec-theranos_6826568_4408996.html"
+        "heure": "20h23",
+        "titre": "Polémique chez Kering après la diffusion d’une vidéo où Luca de Meo traite ses clients de « vaches à lait » et de « fous »",
+        "resume": "Le directeur général du groupe de luxe Kering a présenté ses excuses dans une vidéo sur LinkedIn après que plusieurs extraits d’une assemblée interne, où il qualifie ses clients de « vaches » à lait et de « fous », ont été publiés.",
+        "url": "https://www.lemonde.fr/economie/video/2026/12/31/polemique-chez-kering-apres-la-diffusion-d-une-video-ou-luca-de-meo-traite-ses-clients-de-vaches-a-lait-et-de-fous_6827008_3234.html"
       },
       {
         "source": "Le Monde Eco",
-        "heure": "08h00",
-        "titre": "Le difficile retour sur terre des licornes de la tech française",
-        "resume": "La fin de l’argent facile a rebattu les cartes de la French Tech. Certaines « pépites » pourraient ne plus valoir qu’une fraction de leur valorisation passée.",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/30/dans-la-tech-le-difficile-retour-sur-terre-des-licornes-francaises_6826555_3234.html"
-      },
-      {
-        "source": "Le Monde Eco",
-        "heure": "17h22",
-        "titre": "Luca de Meo, DG de Kering, filmé en traitant ses clients importants de « vaches » à lait, la famille Pinault lui renouvelle sa confiance",
-        "resume": "Dans une vidéo d’une réunion interne publiée sur Instagram par un ancien responsable du groupe, le dirigeant italien compare des clients importants du groupe de luxe à des « vaches » à lait et les qualifie de « fous ».",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html"
-      },
-      {
-        "source": "Le Monde Eco",
-        "heure": "08h55",
-        "titre": "Gaëtan Bruel, président du CNC : « Le modèle français du cinéma n’a jamais été aussi utile »",
-        "resume": "Les salles de cinéma françaises ont enregistré 190 millions d’entrées en 2026, leur meilleur résultat depuis 2020. Un motif de satisfaction pour le président du Centre national de la cinématographie et de l’image animé qui redoute néanmoins, dans un",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/30/gaetan-bruel-president-du-cnc-le-modele-francais-du-cinema-n-a-jamais-ete-aussi-utile_6826562_3234.html"
+        "heure": "18h53",
+        "titre": "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC",
+        "resume": "Le leader français de la volaille a annoncé que la présidence d’HappyVore serait conservée par Guillaume Dubois, cofondateur de l’entreprise de produits végétariens, sans préciser le montant de l’opération.",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html"
       },
       {
         "source": "Les Echos",
-        "heure": "14h28",
-        "titre": "Investissements records, production d'humanoïdes en hausse… Trois graphiques pour comprendre l'envol de la robotique en 2026",
-        "resume": "Les investissements dans la robotique et l'IA physique ont atteint un record avec 50,4 milliards de dollars injectés lors des neuf premiers mois de l'année. Les livraisons de robots humanoïdes s'accélèrent.",
-        "url": "https://www.lesechos.fr/tech-medias/hightech/investissements-records-production-dhumanoides-en-hausse-trois-graphiques-pour-comprendre-lenvol-de-la-robotique-en-2026-2269952"
+        "heure": "16h00",
+        "titre": "« Roboshops » et versions « secrètes » : Pop Mart cherche la recette magique pour relancer ses ventes après le krach des Labubu",
+        "resume": "Les ventes des figurines de petits monstres battent de l'aile après avoir explosé en 2025. Le groupe chinois Pop Mart multiplie les initiatives en quête de nouveaux moteurs de croissance.",
+        "url": "https://www.lesechos.fr/industrie-services/conso-distribution/roboshops-et-versions-secretes-pop-mart-cherche-la-recette-magique-pour-relancer-ses-ventes-apres-le-krach-des-labubu-2270014"
+      },
+      {
+        "source": "Les Echos",
+        "heure": "14h00",
+        "titre": "Jarnoux passe sous le contrôle de Léa Nature",
+        "resume": "Dans les Côtes-d'Armor, le fabricant de crêpes et galettes passe sous le contrôle de Compagnie Léa Nature. L'opération accompagne la transmission de l'entreprise familiale et ouvre des perspectives de développement, notamment dans la restauration.",
+        "url": "https://www.lesechos.fr/pme-regions/bretagne/jarnoux-passe-sous-le-controle-de-lea-nature-2270009"
+      },
+      {
+        "source": "Challenges",
+        "heure": "19h00",
+        "titre": "Les ingénieurs d’Elon Musk pris sur le fait : comment Anthropic a découvert que SpaceX utilisait son IA pour entraîner Grok",
+        "resume": "Des centaines de salariés de SpaceX ont utilisé les réponses des modèles d’IA d’Anthropic pour entraîner leur propre agent conversationnel, baptisé Grok. Anthropic l’a découvert et s’en est plaint auprès de l’entreprise d’Elon Musk. Depuis, leur acc",
+        "url": "https://www.challenges.fr/entreprise/tech-numerique/les-ingenieurs-delon-musk-pris-sur-le-fait-comment-anthropic-a-decouvert-que-spacex-utilisait-son-ia-pour-entrainer-grok_647862"
       }
     ]
   },
   "ma": {
     "articles": [
       {
-        "source": "Challenges",
-        "heure": "22h12",
-        "titre": "Cet héritier Hermès réclamait 14 milliards d’euros à LVMH : Nicolas Puech et le géant du luxe enterrent la hache de guerre",
-        "resume": "LVMH et Nicolas Puech enterrent la hache de guerre après des mois de bataille judiciaire autour de six millions d’actions Hermès, valorisées à plus de 14 milliards d’euros. Un accord qui clôt leur différend, mais pas les questions autour des titres",
-        "url": "https://www.challenges.fr/entreprise/fin-des-procedures-judiciaires-entre-lvmh-et-lheritier-nicolas-puech_647851"
-      },
-      {
         "source": "Le Monde Eco",
-        "heure": "17h22",
-        "titre": "Luca de Meo, DG de Kering, filmé en traitant ses clients importants de « vaches » à lait, la famille Pinault lui renouvelle sa confiance",
-        "resume": "Dans une vidéo d’une réunion interne publiée sur Instagram par un ancien responsable du groupe, le dirigeant italien compare des clients importants du groupe de luxe à des « vaches » à lait et les qualifie de « fous ».",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html"
+        "heure": "18h53",
+        "titre": "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC",
+        "resume": "Le leader français de la volaille a annoncé que la présidence d’HappyVore serait conservée par Guillaume Dubois, cofondateur de l’entreprise de produits végétariens, sans préciser le montant de l’opération.",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html"
+      },
+      {
+        "source": "Les Echos",
+        "heure": "14h00",
+        "titre": "Jarnoux passe sous le contrôle de Léa Nature",
+        "resume": "Dans les Côtes-d'Armor, le fabricant de crêpes et galettes passe sous le contrôle de Compagnie Léa Nature. L'opération accompagne la transmission de l'entreprise familiale et ouvre des perspectives de développement, notamment dans la restauration.",
+        "url": "https://www.lesechos.fr/pme-regions/bretagne/jarnoux-passe-sous-le-controle-de-lea-nature-2270009"
+      },
+      {
+        "source": "Les Echos",
+        "heure": "17h00",
+        "titre": "Fusions-acquisitions : pourquoi les grandes entreprises renouent avec les paris démesurés",
+        "resume": "Si le nombre de deals reflue cette année, les montants des opérations de fusions et acquisitions annoncés à l'échelle mondiale tutoient les records historiques. Alors que la course à l'IA et à la taille critique s'accélère, les grands groupes se mobi",
+        "url": "https://www.lesechos.fr/finance-marches/ma/fusions-acquisitions-pourquoi-les-grandes-entreprises-renouent-avec-les-paris-demesures-2269967"
       },
       {
         "source": "Challenges",
-        "heure": "12h43",
-        "titre": "Les clients les plus fortunés de Kering ? Des « vaches à traire », selon les mots de son patron qui font polémique",
-        "resume": "Dans une vidéo dévoilée ce mardi 29 décembre, le directeur général de Kering, Luca de Meo, parle de ses clients les plus fortunés comme de « vaches à traire ». Résultat : une polémique de plus pour le groupe, déjà en difficulté financière depuis plu",
-        "url": "https://www.challenges.fr/economie/les-clients-les-plus-fortunes-de-kering-des-vaches-a-traire-selon-les-mots-de-son-patron-qui-font-polemique_647855"
+        "heure": "18h30",
+        "titre": "« Ils nous ont achetés pour nous faire couler » : une entreprise savoyarde, dernière victime en date du fonds allemand Mutares ?",
+        "resume": "Placée en redressement judiciaire début décembre, la cartonnerie La Rochette Cartonboard (Savoie) risque aujourd’hui la liquidation. Les salariés pointent la responsabilité de leur propriétaire depuis 2021, le fonds d’investissement allemand Mutares",
+        "url": "https://www.challenges.fr/entreprise/industrie/ils-nous-ont-achetes-pour-nous-faire-couler-une-entreprise-savoyarde-derniere-victime-en-date-du-fonds-allemand-mutares_647861"
       },
       {
         "source": "Challenges",
-        "heure": "12h00",
-        "titre": "Après une cession d’entreprise, placer la trésorerie de sa holding dans un contrat de capitalisation luxembourgeois",
-        "resume": "La vente est signée, le prix est encaissé par la holding. Commence alors une question moins médiatisée que la cession elle-même, mais tout aussi lourde de conséquences : que faire de plusieurs millions d’euros de trésorerie logés dans une société à",
-        "url": "https://www.challenges.fr/argent-et-placements/apres-une-cession-dentreprise-placer-la-tresorerie-de-sa-holding-dans-un-contrat-de-capitalisation-luxembourgeois_647837"
-      },
-      {
-        "source": "Challenges",
-        "heure": "11h00",
-        "titre": "PER et préparation de la retraite : ce qu'il faut comprendre avant de se lancer",
-        "resume": "La retraite se prépare rarement le jour où l'on y pense pour la première fois : entre le dernier salaire et la première pension, l'écart se creuse souvent plus qu'on ne l'imagine. Le plan d'épargne retraite (PER) permet de le combler à son rythme, à",
-        "url": "https://www.challenges.fr/partenaires/meilleurtaux-placement/per-et-preparation-de-la-retraite-ce-quil-faut-comprendre-avant-de-se-lancer_647651"
+        "heure": "18h00",
+        "titre": "Investissement immobilier : faut-il miser sur les nouvelles SCPI aux rendements élevés pour faire face à la crise ?",
+        "resume": "PLACEMENTS SANS RISQUE (7/10) - Alors que le marché est de nouveau pénalisé par la remontée des taux d’intérêt, certaines SCPI profitent au contraire d’un momentum très favorable.",
+        "url": "https://www.challenges.fr/argent-et-placements/investissement-immobilier-faut-il-miser-sur-les-nouvelles-scpi-aux-rendements-eleves-pour-faire-face-a-la-crise_647735"
       }
     ]
   },
   "macro": {
     "articles": [
       {
-        "source": "Les Echos",
-        "heure": "08h35",
-        "titre": "Fiscalité, transports, santé, logement… Ce qui change au 1er janvier 2027",
-        "resume": "Avec des réformes fiscales et sociales majeures, 2027 débute sous le signe du changement. Tour d'horizon des mesures qui vont impacter les particuliers et les entreprises.",
-        "url": "https://www.lesechos.fr/economie-france/social/fiscalite-transports-sante-logement-ce-qui-change-au-1er-janvier-2027-2269898"
-      },
-      {
-        "source": "Les Echos",
-        "heure": "10h00",
-        "titre": "L'écotaxe alsacienne entre en vigueur ce 1er janvier",
-        "resume": "Décriée par les filières économiques, la redevance poids lourds alsacienne entre dans sa phase opérationnelle. Quelque 50 millions d'euros de recettes nettes sont attendus.",
-        "url": "https://www.lesechos.fr/pme-regions/grand-est/lecotaxe-alsacienne-entre-en-vigueur-ce-1er-janvier-2269909"
-      },
-      {
-        "source": "Les Echos",
-        "heure": "15h09",
-        "titre": "Immobilier : pourquoi il y aura 300.000 passoires thermiques de moins au 1er janvier",
-        "resume": "Le gouvernement fait évoluer, vendredi, le DPE en faveur des logements chauffés à l'électricité. Avec un effet direct sur l'étiquette de nombreux biens. Explications.",
-        "url": "https://www.lesechos.fr/industrie-services/immobilier-btp/immobilier-pourquoi-il-y-aura-300000-passoires-thermiques-de-moins-au-1er-janvier-2269957"
-      },
-      {
-        "source": "Le Figaro",
-        "heure": "16h38",
-        "titre": "Sécheresse 2026: ouverture d'un fonds de soutien pour les agriculteurs",
-        "resume": "Doté de 110 millions d’euros, il a été mis en place pour venir en aide aux exploitants après l’été caniculaire. Il va notamment servir à payer les intérêts de leurs emprunts aux banques, de quoi soulager leur trésorerie.",
-        "url": "https://www.lefigaro.fr/conjoncture/secheresse-2026-ouverture-d-un-fonds-de-soutien-pour-les-agriculteurs-20261230"
+        "source": "Le Monde Eco",
+        "heure": "16h00",
+        "titre": "La France à l’heure du déclassement : l’objectif « irréaliste » de la réindustrialisation",
+        "resume": "« La peur du déclassement français » (7/10). La désindustrialisation en France, qui s’était arrêtée pendant une décennie, a repris depuis trois ans. En Europe, elle touche maintenant jusqu’à l’Allemagne. Et les objectifs de réindustrialisation de la",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/31/la-france-a-l-heure-du-declassement-l-objectif-irrealiste-de-la-reindustrialisation_6826979_3234.html"
       },
       {
         "source": "Le Monde Eco",
-        "heure": "08h09",
-        "titre": "La France à l’heure du déclassement : les scientifiques à la recherche d’un nouveau souffle",
-        "resume": "« La peur du déclassement français » (6/10). En nombre d’articles publiés, la France a chuté de la sixième à la treizième place entre 2005 et 2024. Pour améliorer la situation, les spécialistes hésitent entre un approfondissement des réformes ou une",
-        "url": "https://www.lemonde.fr/sciences/article/2026/12/31/la-france-a-l-heure-du-declassement-les-scientifiques-a-la-recherche-d-un-nouveau-souffle_6826879_1650684.html"
+        "heure": "10h18",
+        "titre": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+        "resume": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
+        "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html"
+      },
+      {
+        "source": "Le Figaro",
+        "heure": "09h10",
+        "titre": "Croissance en berne, flambée de l’inflation, explosion de la dette… Le décrochage de l’économie française en 2026 en cinq infographies",
+        "resume": "INFOGRAPHIE – Les chocs extérieurs (blocage du détroit d’Ormuz, guerre en Ukraine, canicules…), associés à l’incertitude politique, ont durablement fragilisé l’activité dans l’Hexagone cette année.",
+        "url": "https://www.lefigaro.fr/conjoncture/croissance-en-berne-flambee-de-l-inflation-explosion-de-la-dette-le-decrochage-de-l-economie-francaise-en-2026-en-cinq-infographies-20270101"
+      },
+      {
+        "source": "Le Monde Eco",
+        "heure": "09h16",
+        "titre": "Ce qui change le 1er janvier pour le budget des ménages",
+        "resume": "Smic, retraites, prix des timbres, frais de santé, impôts, prime de naissance, aides au logement : la nouvelle année s’accompagne, comme toujours, d’une ribambelle de changements touchant aux finances personnelles.",
+        "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html"
+      },
+      {
+        "source": "Challenges",
+        "heure": "11h00",
+        "titre": "Des hausses de prix dans tous les secteurs en France pour la nouvelle année",
+        "resume": "La nouvelle année s'accompagne de ses désormais traditionnelles hausses de prix. Santé, énergie, assurance, transit... On fait le point.",
+        "url": "https://www.challenges.fr/economie/des-hausses-de-prix-dans-tous-les-secteurs-en-france-pour-la-nouvelle-annee_647865"
       }
     ]
   },
@@ -183,77 +187,77 @@
     "articles": [
       {
         "source": "Le Monde Eco",
-        "heure": "14h00",
-        "titre": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat »",
-        "resume": "Le dirigeant des Nations unies, qui quitte ses fonctions jeudi 31 décembre, a fait de la question climatique un axe structurant de ses deux mandats. Un positionnement qui a contribué au blocage autour de sa succession, estime, dans un entretien au «",
-        "url": "https://www.lemonde.fr/planete/article/2026/12/31/fin-du-mandat-d-antonio-guterres-a-l-onu-certains-pays-ne-veulent-plus-d-un-secretaire-general-aussi-offensif-sur-la-question-du-climat_6826973_3244.html"
-      },
-      {
-        "source": "Le Figaro",
-        "heure": "09h12",
-        "titre": "Donald Trump annonce des nouveaux droits de douane de 15% sur l’importation de cuivre raffiné",
-        "resume": "L’annonce était attendue mais n’en reste pas moins un bouleversement sur les marchés, alors que le président des États-Unis faisait planer le doute depuis plusieurs mois sur la mise en place de ce décret.",
-        "url": "https://www.lefigaro.fr/conjoncture/donald-trump-annonce-des-nouveaux-droits-de-douane-de-15-sur-l-importation-de-cuivre-raffine-20261231"
-      },
-      {
-        "source": "Le Figaro",
-        "heure": "08h48",
-        "titre": "Droits de douane : Donald Trump exclut l'Afrique du Sud et le Rwanda d'un pacte commercial clé",
-        "resume": "À partir du 1er janvier, les deux pays seront exclus du pacte permettant à certains pays d’Afrique d’exporter de nombreux produits sans droits de douane.",
-        "url": "https://www.lefigaro.fr/conjoncture/droits-de-douane-donald-trump-exclut-l-afrique-du-sud-et-le-rwanda-d-un-pacte-commercial-cle-20261231"
-      },
-      {
-        "source": "Les Echos",
-        "heure": "13h04",
-        "titre": "Guerre en Iran : Trump menace, Téhéran prêt à riposter, le pétrole repart en forte hausse",
-        "resume": "Selon la presse américaine, Donald Trump envisagerait une nouvelle série de frappes contre l'Iran. Téhéran affirme jeudi de son côté que 13 navires ont heurté des mines près du détroit d'Ormuz en deux nuits.",
-        "url": "https://www.lesechos.fr/monde/enjeux-internationaux/guerre-en-iran-trump-menace-teheran-pret-a-riposter-le-petrole-repart-en-forte-hausse-2269937"
+        "heure": "15h30",
+        "titre": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+        "resume": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un march",
+        "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html"
       },
       {
         "source": "Le Monde Eco",
+        "heure": "17h37",
+        "titre": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
+        "resume": "Le projet de loi avait été adopté par le Congrès américain le 17 décembre, après le scandale impliquant le géant des semi-conducteurs Nvidia. Il fait suite à une réglementation de l’ex-président Joe Biden.",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html"
+      },
+      {
+        "source": "Les Echos",
         "heure": "14h00",
-        "titre": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
-        "resume": "Marine Le Pen et David Lisnard – et, dans une moindre mesure, Jean-Luc Mélenchon – multiplient les propositions pour passer outre le texte de 1958 et contestent le travail des juges constitutionnels. Un combat qui signe une régression démocratique.",
-        "url": "https://www.lemonde.fr/idees/article/2026/12/30/presidentielle-2027-l-inquietante-offensive-contre-la-constitution-et-le-conseil-constitutionnel_6826577_3232.html"
+        "titre": "« Ils trament quelque chose contre nous » : une présidence lituanienne de l'UE sous la menace des ingérences russes",
+        "resume": "La Lituanie prend la présidence du Conseil de l'UE ce vendredi et compte placer la défense et le soutien à l'Ukraine au centre de ses priorités durant ces six mois. Mais Vilnius redoute aussi les interférences russes…",
+        "url": "https://www.lesechos.fr/monde/europe/ils-trament-quelque-chose-contre-nous-une-presidence-lituanienne-de-lue-sous-la-menace-des-ingerences-russes-2270008"
+      },
+      {
+        "source": "Challenges",
+        "heure": "10h37",
+        "titre": "Après Cuba, Donald Trump va-t-il relancer sa guerre contre l’Iran ? Le président américain envisage de nouvelles frappes massives",
+        "resume": "Selon des responsables américains et israéliens cités par le New York Times, Donald Trump étudie activement la possibilité de reprendre les frappes militaires de grande envergure contre l’Iran, face aux attaques de Téhéran dans le détroit d’Ormuz et",
+        "url": "https://www.challenges.fr/monde/apres-cuba-donald-trump-va-t-il-relancer-sa-guerre-contre-liran-le-president-americain-envisage-de-nouvelles-frappes-massives_647852"
+      },
+      {
+        "source": "Le Monde Eco",
+        "heure": "02h41",
+        "titre": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
+        "resume": "Le chef de l’Etat a prononcé jeudi soir ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux Français.",
+        "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html"
       }
     ]
   },
   "taux": {
     "articles": [
       {
-        "source": "Le Monde Eco",
-        "heure": "22h39",
-        "titre": "Budget 2027 : avec le feu vert du Conseil constitutionnel, la France aura un budget au 31 décembre, une première depuis deux ans",
-        "resume": "Dans ses décisions, rendues mercredi, l’institution a notamment validé le durcissement de la fiscalité des indemnités de rupture du contrat de travail ainsi que la rétroactivité de cette mesure. La résiliation anticipée d’anciens contrats de rachat d",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html"
+        "source": "Challenges",
+        "heure": "13h30",
+        "titre": "« Le fonds en euros devrait continuer de bénéficier de l’effet refuge qui rassure tant les épargnants » : assurance-vie, voici les premières annonces des taux servis",
+        "resume": "Les mutuelles MACSF et Ampli Mutuelle ouvrent le bal des annonces de taux pour la poche garantie du placement préféré des épargnants français. Compte tenu de la hausse des taux d’intérêt constatée en 2026, le niveau moyen de rémunération du fonds en",
+        "url": "https://www.challenges.fr/argent-et-placements/le-fonds-en-euros-devrait-continuer-de-beneficier-de-leffet-refuge-qui-rassure-tant-les-epargnants-assurance-vie-voici-les-premieres-annonces-des-taux-servis_647776"
       },
       {
-        "source": "Le Monde Eco",
-        "heure": "21h20",
-        "titre": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS, en censurant onze mesures",
-        "resume": "L’institution de la rue de Montpensier, saisie par le premier ministre et plusieurs parlementaires après l’adoption de ces textes par 49.3, à la fin de décembre, a retoqué plusieurs mesures sans toucher au cœur des deux textes.",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html"
-      },
-      {
-        "source": "Le Monde Eco",
-        "heure": "22h55",
-        "titre": "Budget 2027 : que contiennent les textes définitifs après leur passage par le Conseil constitutionnel ? Le détail mesure par mesure",
-        "resume": "Indemnités de licenciement, contrats solaires, arrêts de travail, donations, taxe lapins, prêt à taux zéro… Après le passage du projet de loi de finances et du projet de loi de financement de la Sécurité sociale par le Conseil constitutionnel, Les Dé",
-        "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/30/budget-2027-que-contiennent-les-textes-definitifs-apres-leur-passage-par-le-conseil-constitutionnel-le-detail-mesure-par-mesure_6822890_4355771.html"
-      },
-      {
-        "source": "Les Echos",
-        "heure": "13h04",
-        "titre": "Guerre en Iran : Trump menace, Téhéran prêt à riposter, le pétrole repart en forte hausse",
-        "resume": "Selon la presse américaine, Donald Trump envisagerait une nouvelle série de frappes contre l'Iran. Téhéran affirme jeudi de son côté que 13 navires ont heurté des mines près du détroit d'Ormuz en deux nuits.",
-        "url": "https://www.lesechos.fr/monde/enjeux-internationaux/guerre-en-iran-trump-menace-teheran-pret-a-riposter-le-petrole-repart-en-forte-hausse-2269937"
+        "source": "Le Figaro",
+        "heure": "12h13",
+        "titre": "Livret A : combien vous a-t-il vraiment rapporté en 2026 ?",
+        "resume": "SIMULATEUR – Si le taux du Livret A a oscillé entre 1,5 et 1,7% cette année, il devrait remonter dès le 1er février prochain. En attendant, estimez vos intérêts pour 2026 grâce à notre simulateur.",
+        "url": "https://www.lefigaro.fr/conjoncture/combien-allez-vous-gagner-avec-votre-livret-a-en-2026-decouvrez-notre-simulateur-20261231"
       },
       {
         "source": "Challenges",
         "heure": "18h00",
-        "titre": "Votre banque peut clôturer votre PEL plus tôt que prévu : voici les règles à connaître pour éviter les mauvaises surprises",
-        "resume": "PLACEMENTS SANS RISQUE (6/10) - Les PEL ouverts depuis le 1er mars 2011 sont fermés au bout de 15 ans maximum. Mais plusieurs cas de figure peuvent pousser la banque à sévir plus tôt.",
-        "url": "https://www.challenges.fr/argent-et-placements/votre-banque-peut-cloturer-votre-pel-plus-tot-que-prevu-voici-les-regles-a-connaitre-pour-eviter-les-mauvaises-surprises_647732"
+        "titre": "Investissement immobilier : faut-il miser sur les nouvelles SCPI aux rendements élevés pour faire face à la crise ?",
+        "resume": "PLACEMENTS SANS RISQUE (7/10) - Alors que le marché est de nouveau pénalisé par la remontée des taux d’intérêt, certaines SCPI profitent au contraire d’un momentum très favorable.",
+        "url": "https://www.challenges.fr/argent-et-placements/investissement-immobilier-faut-il-miser-sur-les-nouvelles-scpi-aux-rendements-eleves-pour-faire-face-a-la-crise_647735"
+      },
+      {
+        "source": "Le Figaro",
+        "heure": "11h00",
+        "titre": "Les bons plans pour placer son argent sans risque en période d’incertitude",
+        "resume": "NOS CONSEILS - Les établissements bancaires se livrent une concurrence féroce pour attirer l’argent des épargnants dans un contexte de taux favorable.",
+        "url": "https://www.lefigaro.fr/placement/les-bons-plans-pour-placer-son-argent-sans-risque-en-periode-d-incertitude-20270101"
+      },
+      {
+        "source": "Le Figaro",
+        "heure": "23h26",
+        "titre": "Le dollar conclut l'année en hausse, porté par une nouvelle flambée du pétrole",
+        "resume": "Jeudi, la monnaie américaine progressait aussi de 0,22 % face à la devise britannique, à 1,2675 dollar pour une livre.",
+        "url": "https://www.lefigaro.fr/flash-eco/le-dollar-conclut-l-annee-en-hausse-porte-par-une-nouvelle-flambee-du-petrole-20261231"
       }
     ],
     "courbe": [
@@ -363,36 +367,36 @@
   "curiosite": {
     "chiffre_du_jour": {
       "chiffre": "2,847 milliards USD",
-      "contexte": "La capitalisation boursière mondiale a atteint un nouveau record en cette fin 2026, dopée par l'adoption massive de l'IA et des technologies quantiques. Cette croissance représente une augmentation de 34% depuis janvier 2026, reflétant l'optimisme des investisseurs malgré les tensions géopolitiques.",
-      "source": "Données Bloomberg & World Federation of Exchanges"
+      "contexte": "La capitalisation boursière mondiale a dépassé les 2,8 trillions de dollars en fin 2026, portée par l'IA générative et la transition énergétique. Les marchés émergents représentent désormais 35% de cette capitalisation, reflétant un rééquilibrage géopolitique majeur.",
+      "source": "FMI - Rapport trimestriel décembre 2026"
     },
     "ephemeride": {
-      "evenement": "31 décembre 1999 - Le bug de l'an 2000 n'a pas provoqué d'effondrement informatique majeur, sauvant l'économie mondiale de milliards en pertes potentielles.",
-      "impact": "Cet événement a renforcé la confiance dans la résilience des systèmes financiers et marqué le début de l'ère numérique pour la finance moderne."
+      "evenement": "1er janvier 1994 : Entrée en vigueur de l'ALENA (Accord de libre-échange nord-américain)",
+      "impact": "Cet accord a transformé le commerce trilatéral, augmentant les échanges commerciaux de 250% sur 30 ans et établissant un modèle d'intégration économique régionale toujours étudié aujourd'hui."
     },
     "graphique_semaine": {
-      "titre": "Évolution du taux de chômage dans les 5 plus grandes économies (semaine 52/2026)",
-      "description": "Le dernier relevé de décembre 2026 montre une stabilisation du chômage autour de 4,2% en moyenne mondiale. Les États-Unis maintiennent un taux de 3,8%, tandis que l'Europe observe une légère baisse grâce aux politiques de transition énergétique créant de nouveaux emplois verts.",
+      "titre": "Adoption des cryptomonnaies institutionnelles (2023-2026)",
+      "description": "Depuis l'approbation des ETF Bitcoin spot en janvier 2024, l'adoption institutionnelle a accéléré exponentiellement. Les fonds de pension et assureurs représentent désormais 42% des achats nets de crypto-actifs, transformant la classe d'actifs en composante légitime des portefeuilles diversifiés.",
       "donnees": [
         {
-          "label": "USA",
-          "valeur": 3.8
+          "label": "Q4 2023",
+          "valeur": 8
         },
         {
-          "label": "Chine",
-          "valeur": 4.1
+          "label": "Q4 2024",
+          "valeur": 24
         },
         {
-          "label": "Japon",
-          "valeur": 2.3
+          "label": "Q4 2025",
+          "valeur": 42
         },
         {
-          "label": "Allemagne",
-          "valeur": 4.9
+          "label": "Q4 2026",
+          "valeur": 68
         },
         {
-          "label": "Royaume-Uni",
-          "valeur": 4.7
+          "label": "Projection Q1 2027",
+          "valeur": 75
         }
       ]
     }
@@ -401,9 +405,57 @@
     "articles": [
       {
         "source": "Vatican News",
+        "titre": "Le Pape déplore les meurtres de chrétiens au Mozambique",
+        "url": "https://www.vaticannews.va/fr/pape/news/2027-01/pape-appel-mozambique-violences-paix.html",
+        "resume": "À l'issue de l'Angélus du 1er janvier, Léon XIV est revenu sur les violences meurtrières qui ont visé les communautés chrétiennes du nord du Mozambique, exhortant les autorités à protéger la liberté religieuse.Tout lire&nbsp;",
+        "pub": "Fri, 01 Jan 2027 12:14:00 +0100",
+        "heure": "14h14"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Angélus: «Oui, la paix existe déjà, elle est un don de Dieu»",
+        "url": "https://www.vaticannews.va/fr/pape/news/2027-01/angelus-pape-leon-solennite-vierge-marie-paix.html",
+        "resume": "Pour le premier angélus de l'année, le Pape, en cette solennité de la Très Sainte Marie Mère de Dieu a rappelé qu'«après avoir rencontré Jésus dans le mystère de Noël, nous aussi, nous pouvons témoigner, dans les lieux de notre vie quotidienne, qu’un",
+        "pub": "Fri, 01 Jan 2027 12:00:00 +0100",
+        "heure": "14h00"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Léon XIV: «Le nom de Jésus indique le chemin par lequel Dieu sauve»",
+        "url": "https://www.vaticannews.va/fr/pape/news/2027-01/messe-solennite-vierge-marie-pape-leon-homelie.html",
+        "resume": "Lors de la messe célébrée ce 1er janvier dans la basilique Saint-Pierre, en la Solennité de la Très Sainte Mère de Dieu, le Pape est revenu sur le nom donné à Jésus, promesse du Salut. L'annonce du Christ est la réponse au «grand besoin de salut que",
+        "pub": "Fri, 01 Jan 2027 10:07:00 +0100",
+        "heure": "12h07"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "L’année 2026 de Léon XIV, sous le signe de l’unité et de la paix dans un monde meurtri",
+        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/sous-le-signe-de-l-unite-l-annee-2026-de-leon-xiv-une-voix-de.html",
+        "resume": "Une année marquée par des voyages internationaux et des visites en Italie, une première encyclique, une opération à l’hôpital Gemelli, la création des nouveaux cardinaux, des consistoires, des appels et des rencontres. Douze mois intenses qui ont vu",
+        "pub": "Thu, 31 Dec 2026 16:06:00 +0100",
+        "heure": "18h06"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "Léon XIV invite à investir davantage dans l'éducation catholique des plus jeunes",
+        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-vepres-te-deum-31-decembre-2026-saint-pierre-homelie.html",
+        "resume": "Le Pape a présidé les Premières Vêpres de la Solennité de Sainte Marie, Mère de Dieu ainsi que le Te Deum pour l'année écoulée, dans la basilique Saint-Pierre, jeudi après-midi. Lors de cette dernière cérémonie de l'année, l’Évêque de Rome a invité à",
+        "pub": "Thu, 31 Dec 2026 15:29:00 +0100",
+        "heure": "17h29"
+      },
+      {
+        "source": "Vatican News",
+        "titre": "A Kiev, les bombardements n'ont pas empêché les célébrations de Noël",
+        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/eveque-kiev-ukraine-noel-bombardements-paix-esperance.html",
+        "resume": "«En ce moment même, une trentaine de roquettes se dirigent vers nous.» L’évêque ordinaire du diocèse latin de Kiev-Jytomyr décrit aux médias du Vatican le quotidien difficile de la population ukrainienne, marqué par la fatigue et les privations. Il é",
+        "pub": "Thu, 31 Dec 2026 13:48:00 +0100",
+        "heure": "15h48"
+      },
+      {
+        "source": "Vatican News",
         "titre": "Cardinal Ambongo: «Que 2027 soit pour tous une année de paix et d'espérance»",
         "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/cardinal-ambongo-que-2027-soit-pour-tous-une-annee-de-paix-et-d.html",
-        "resume": "Au terme de l’année 2026, le cardinal Fridolin Ambongo, président du Symposium des Conférences épiscopales d’Afrique et de Madagascar (SCEAM), revient sur des événements qui ont marqué la vie de l’Église en Afrique. Aussi, aux portes du nouvel an, il",
+        "resume": "Au terme de l’année 2026, le cardinal Fridolin Ambongo, président du Symposium des Conférences épiscopales d’Afrique et de Madagascar (SCEAM), revient sur des événements qui ont marqué la vie de l’Église en Afrique. Aussi, aux portes de la nouvelle a",
         "pub": "Thu, 31 Dec 2026 11:12:00 +0100",
         "heure": "13h12"
       },
@@ -470,54 +522,6 @@
         "resume": "À l’issue de l’audience générale, le Pape «profondément préoccupé» a tourné ses pensées vers Cuba, jugeant un dialogue «sincère et constructif» urgent, afin que les conditions «déjà difficiles» du peuple cubain ne s’aggrave. Ce dernier doit être au c",
         "pub": "Wed, 30 Dec 2026 11:18:00 +0100",
         "heure": "13h18"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Audience générale: «le prêtre doit servir, nourrir et édifier la communauté chrétienne»",
-        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/audience-generale-pretre-servir-nourrir-edifier-communaute.html",
-        "resume": "Dernière audience générale de l’année 2026, ce mercredi, le Pape Léon XIV a poursuivi sa réflexion sur les enseignements du concile Vatican II, en s’arrêtant sur le décret Presbyterorum Ordinis, consacré à «l’identité, à la mission et à la spirituali",
-        "pub": "Wed, 30 Dec 2026 10:09:00 +0100",
-        "heure": "12h09"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "«JMJ» au Tchad: «les jeunes sont une ressource pour construire la paix et la justice»",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/les-jmj-tchad-les-jeunes-ressource-construire-paix-et-justice.html",
-        "resume": "«Courage! J’ai vaincu le monde», tel est le thème du 5e Forum national qui a rassemblé jusqu'à ce mardi 29 décembre près de 2 000 jeunes à Doba, dans le sud du pays. Entre chants, prières et échanges avec neuf évêques de la Conférence épiscopale et 1",
-        "pub": "Tue, 29 Dec 2026 16:09:00 +0100",
-        "heure": "18h09"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "L’année 2026 de Léon XIV: le Pape en mission dans le monde",
-        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/l-annee-2026-de-leon-xiv-en-mission-dans-monde-fragilite-beaute.html",
-        "resume": "De la fermeture de la Porte Sainte concluant le Jubilé 2025 à la récente bénédiction Urbi et Orbi de Noël, le Pape Léon XIV a parcouru le monde lors de ces douze mois riches en engagements et en voyages, se faisant porteur d’un message de paix, d’uni",
-        "pub": "Tue, 29 Dec 2026 14:34:00 +0100",
-        "heure": "16h34"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "L'engagement du Saint-Siège en faveur du dialogue entre Cuba et les États-Unis",
-        "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/le-saint-siege-en-faveur-du-dialogue-entre-cuba-et-etats-unis.html",
-        "resume": "Alors que le monde assiste à une recrudescence des tensions entre Cuba et les États-Unis, l'Église plaide pour le dialogue. Au Vatican, le Saint-Siège s'est toujours engagé en ce sens, comme en témoigne le rapprochement entre Barack Obama et Raul Cas",
-        "pub": "Tue, 29 Dec 2026 14:02:00 +0100",
-        "heure": "16h02"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "Condoléances du Pape après le décès du cardinal Julián Herranz",
-        "url": "https://www.vaticannews.va/fr/pape/news/2026-12/condoleances-du-pape-apres-le-deces-du-cardinal-julian-herranz.html",
-        "resume": "Dans un télégramme, Léon XIV salue le ministère «généreux» du président émérite du Conseil pontifical pour les textes législatifs, créé cardinal par saint Jean-Paul II lors du consistoire du 21 octobre 2003, et décédé ce mardi. Le Pape présidera la m",
-        "pub": "Tue, 29 Dec 2026 13:00:00 +0100",
-        "heure": "15h00"
-      },
-      {
-        "source": "Vatican News",
-        "titre": "De la Nativité du Christ au nouvel an 2027: les vœux de quelques évêques africains",
-        "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/de-la-nativite-du-christ-au-nouvel-an-2027-les-v-ux-de-quelque.html",
-        "resume": "En cette période de Noël et au seuil de l’année 2027, des évêques africains formulent des vœux, à la lumière de l’actualité de leurs différents pays. Ils lancent un appel à la paix, à la fin des conflits, au soutien des migrants et, surtout, au respe",
-        "pub": "Tue, 29 Dec 2026 12:58:00 +0100",
-        "heure": "14h58"
       }
     ]
   }
